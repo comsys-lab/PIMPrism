@@ -1,0 +1,133 @@
+# LPDDR5-AiM at 8-bit elements.  See the format block below.
+#
+# LPDDR5-AiM.  One complete file per device: nothing here is merged with or
+# inherited from another file, so reading this one file tells you the whole device.
+#
+# Notation:
+#   * t-prefixed entries are absolute times in nanoseconds; the loader converts them
+#     with this device's tCK using the JEDEC rounding rule.
+#   * n-prefixed entries are counts of CK cycles, because JEDEC defines them that way
+#     (mode-register settings, burst length, preamble) and a nanosecond figure would
+#     not survive a change of device.
+#   * The six entries JEDEC defines as "the larger of a cycle floor and an absolute
+#     time" are written as the larger value in nanoseconds; the cycle floor is recorded
+#     in the source column below.
+#
+# density is per channel, not per die.  The sanity check multiplies rank,
+# bankgroup, bank, row, column and DQ and leaves channel out.
+
+Frontend:
+  impl: AiMWrapper
+
+MemorySystem:
+  impl: AiMSystem
+
+  DRAM:
+    impl: AiM_Unified
+
+    # Where this device differs from the others in kind rather than in
+    # value.  LPDDR5-AiM sends a WCK2CK sync command before a column command that
+    # drives the DQ pins; GDDR6-AiM and HBM3-AiM do not.
+    model:
+      cas_sync: true
+
+    # the number format.  MXFP8 (E4M3) -- 8-bit elements, one block of
+    # 32 filling one column access exactly.  Everything else in this file is
+    # ndp_pim_lpddr5_aim.yaml; only this block differs, and tests/run_format_runs.sh
+    # refuses to run if the rest has drifted away from that file.
+    #
+    # Why a second file rather than an edit in place: the per-format figures for the
+    # kernels outside 02_GEMV come from the full-system path, which reads the device
+    # file named in configs/riscv64_ndp_pim_e8.cfg.  Measuring a width by editing the
+    # device file left nothing in the repository that could produce the figure again.
+    #
+    # The placements follow one decision: the weight side keeps its
+    # scales in a column of the same row (placement 2), the activation side has the
+    # host write them into the global buffer (placement 4).
+    format:
+      element_bits: 8
+      block_size: 32
+      scale_bits: 8
+      scale_placement: 2
+      exponent_bits: 4
+      mantissa_bits: 3
+      overflow_mode: 1
+      scale_is_power_of_two: 1
+      scale_apply_cycles: 0
+      activation_scale_from_host: 1
+      lanes: 16
+      accumulator_mantissa_bits: 24
+    org:
+      channel: 16
+      rank: 1
+      bankgroup: 4
+      bank: 4
+      row: 131072
+      column: 1024
+      dq: 16
+      channel_width: 16
+      density: 32768          # Mb per channel = 1 * 4 * 4 * 131072 * 1024 * 16 / 2^20
+      prefetch_size: 16
+    timing:
+      rate: 6400              # MT/s
+      tCK_ps: 1250            # WCK:CK = 4:1, so this is not rate/2
+
+      # --- absolute times -----------------------------------------------------
+      tRCDRD: 18.75
+      tRCDWR: 18.75           # LPDDR5-AiM does not distinguish read from write here
+      tRPab: 21.25
+      tRPpb: 18.75
+      tRAS: 42.5
+      tRC: 61.25              # nRAS + nRPpb
+      tWR: 35
+      tRTPS: 5
+      tRTPL: 5                # LPDDR5-AiM does not distinguish the two bankgroup cases
+      tFAW: 20
+      tRFCab: 330             # was filled from the 32 Gb row of the refresh table
+      tRFCpb: 160             # "
+      tREFI: 3906             # "
+      tPBR2PBR: 90            # "
+      tPBR2ACT: 8             # "
+      tCCDS: 5                # larger of the 4-cycle floor and 5 ns
+      tCCDL: 5                # "
+      tRRDS: 5                # "
+      tRRDL: 5                # "
+      tWTRS: 6.25             # "
+      tWTRL: 12.5             # "
+
+      # AiM compute offsets: this device's tRCD plus the compute overhead of the
+      # command, the overhead carried in nanoseconds.
+      tRCDRDMAC: 28.75        # 18.75 + MAC 10
+      tRCDRDAF: 43.75         # 18.75 + AF 25
+      tRCDRDCP: 33.75         # 18.75 + bank->GB 15
+      tRCDWRCP: 28.75         # 18.75 + GB->bank 10
+      tRCDEWMUL: 12.5         # absolute, not tRCD plus anything
+
+      # --- cycle counts -------------------------------------------------------
+      nBL16: 2
+      nCL: 20
+      nCWL: 11
+      nPPD: 2
+      nCS: 2
+      nCLREG: 0
+      nCLGB: 1
+      nCWLREG: 1
+      nCWLGB: 1
+      nWPRE: 1
+      nBTA: 1                 # bus turnaround constant split out of RD -> WR
+
+      # --- entries this device does not have ------------------------
+      nREFISB: 0
+      nRREFD: 0
+      nRTW: 0
+
+  Controller:
+    impl: AiMController
+    Scheduler:
+      impl: FRFCFS
+    RefreshManager:
+      impl: AllBank
+    plugins:
+
+  AddrMapper:
+    impl: ChRaBaRoCo

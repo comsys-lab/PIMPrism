@@ -1,0 +1,15 @@
+{
+  "int8_reconvert2": "int8_reconvert2",
+  "int8_reuse2": "int8_reuse2",
+  "mxfp4_64": "mxfp4_64",
+  "mxint8_32": "mxint8_32.retry1",
+  "nvfp4_16": "nvfp4_16",
+  "profile_0": "profile_0.retry2",
+  "profile_1": "profile_1.retry2",
+  "profile_2": "profile_2",
+  "profile_3": "profile_3",
+  "profile_4": "profile_4",
+  "profile_5": "profile_5.retry1",
+  "profile_6": "profile_6",
+  "profile_7": "profile_7"
+}

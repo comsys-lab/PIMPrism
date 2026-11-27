@@ -1,0 +1,120 @@
+# GDDR6-AiM, e4 lanes=16, driven from a request trace instead of from the core model.
+
+Frontend:
+  impl: AiMPacketTrace
+  clock_ratio: 1
+  path: REPLACED_AT_RUN_TIME
+  gap: 0
+  AddrMapper:
+    impl: ChRaBaRoCo
+
+MemorySystem:
+  impl: AiMSystem
+
+  DRAM:
+    impl: AiM_Unified
+
+    model:
+      act_phases: 1
+      cas_sync: false
+
+    # the number format.  MXFP4 (4-bit elements, 16 lanes -> 4-pass In-Memory Format Conversion).
+    format:
+      element_bits: 4
+      block_size: 32
+      scale_bits: 8
+      scale_placement: 2
+      exponent_bits: 2
+      mantissa_bits: 1
+      overflow_mode: 1
+      scale_is_power_of_two: 1
+      scale_apply_cycles: 0
+      activation_scale_from_host: 1
+      lanes: 16
+      accumulator_mantissa_bits: 24
+    org:
+      channel: 16
+      rank: 1                 # the unified hierarchy always has a rank
+      bankgroup: 4
+      bank: 4
+      row: 16384
+      column: 1024
+      dq: 16
+      channel_width: 16
+      density: 4096            # Mb per channel = 1 * 4 * 4 * 16384 * 1024 * 16 / 2^20
+      prefetch_size: 16
+    timing:
+      rate: 16000             # MT/s.  The inherited preset wrote 2000, which
+                              # does not hold with the two values below: rate x tCK_ps
+                              # gives 1 transfer per CK, and one BL16 burst would then
+                              # occupy 16 CK, not the 2 recorded in nBL16.  16000 is the
+                              # value at which all three agree -- 8 transfers per CK,
+                              # 16 / 8 = 2 -- and it is GDDR6's own per-pin rate at
+                              # WCK:CK = 4:1 with tCK 500 ps.  The entry feeds nothing
+                              # but the tCK_ps fallback, which this file does not use,
+                              # so no measured value moves.
+      tCK_ps: 500
+
+      # --- absolute times -----------------------------------------------------
+      tRCDRD: 18.0
+      tRCDWR: 14.0
+      tRPab: 16.0             # GDDR6-AiM has one nRP; both halves carry it
+      tRPpb: 16.0
+      tRAS: 27.0
+      tRC: 44.5
+      tWR: 16.5
+      tRTPS: 6.0              # GDDR6-AiM has one nRTP; both halves carry it
+      tRTPL: 6.0
+      tRFCab: 105.0
+      tRFCpb: 52.5
+      tREFI: 1666.5
+      tRREFD: 10.5
+      tFAW: 21.0
+      tCCDS: 1.0
+      tCCDL: 1.0
+      tRRDS: 5.5
+      tRRDL: 5.5
+      tWTRS: 4.5
+      tWTRL: 5.5
+      # LPDDR5-AiM's dedicated per-bank-refresh parameter was chosen for the
+      # ACT -> REFpb pair.  GDDR6-AiM covered that same pair with nRRDL, so its
+      # value moves into this slot rather than a new number being made up.
+      tPBR2ACT: 5.5
+
+      # AiM compute offsets: this device's tRCDRD/tRCDWR plus the compute overhead
+      # in nanoseconds.  The preset's cycle counts already follow that rule
+      # at this tCK -- 18 + MAC 10, 18 + AF 25, 18 + bank->GB 15, 14 + GB->bank 10.
+      tRCDRDMAC: 28.0
+      tRCDRDAF: 43.0
+      tRCDRDCP: 33.0
+      tRCDWRCP: 24.0
+      tRCDEWMUL: 12.5         # absolute, not tRCDRD plus anything
+
+      # --- cycle counts -------------------------------------------------------
+      nBL16: 2
+      nCL: 50
+      nCWL: 6
+      nCLREG: 0
+      nCLGB: 1
+      nCWLREG: 1
+      nCWLGB: 1
+      nWPRE: 1
+      nBTA: 3                 # this device's bus turnaround constant is 3
+
+      # --- entries this device does not have ----------------------------------
+      nPPD: 0
+      nCS: 0
+      nPBR2PBR: 0
+      nREFISB: 0
+      nRTW: 0
+
+  Controller:
+    impl: AiMController
+    Scheduler:
+      impl: FRFCFS
+    RefreshManager:
+      impl: AllBank
+    plugins:
+
+  AddrMapper:
+    impl: ChRaBaRoCo

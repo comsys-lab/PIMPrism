@@ -1,0 +1,98 @@
+{
+  "model_dir": "$PIMPRISM_MODEL_DIR",
+  "corpus_text": "$PIMPRISM_CORPUS_TEXT",
+  "aim_spec": {
+    "lanes": 16,
+    "tree_mantissa_bits": 23,
+    "accumulators": 2,
+    "acc_mantissa_bits": 24
+  },
+  "tokens_512_eval": {
+    "maxlen": 256,
+    "stride": 256,
+    "max_windows": 2,
+    "evaluated_tokens": 512,
+    "baseline_bf16_ppl": 8.26366064107416,
+    "baseline_bf16_nll": 2.111868143081665,
+    "all_32_layers_pim_mac": {
+      "BF16": {
+        "ppl": 8.259284977932605,
+        "nll": 2.1113380193710327,
+        "delta_ppl": -0.004375
+      },
+      "MXFP8-E5M2": {
+        "ppl": 8.761749870104724,
+        "nll": 2.1715242862701416,
+        "delta_ppl": 0.498089
+      },
+      "MXFP6-E3M2": {
+        "ppl": 8.815015468359354,
+        "nll": 2.176456570625305,
+        "delta_ppl": 0.551355
+      }
+    },
+    "rep_5_layers_pim_mac": {
+      "BF16": {
+        "storage_only": 8.2633,
+        "bf16_converted": 8.2633,
+        "pim_mac": 8.2626
+      },
+      "MXINT8": {
+        "storage_only": 8.3038,
+        "bf16_converted": 8.3038,
+        "pim_mac": 8.2675
+      },
+      "MXFP8-E4M3": {
+        "storage_only": 8.3444,
+        "bf16_converted": 8.3444,
+        "pim_mac": 8.4845
+      },
+      "MXFP8-E5M2": {
+        "storage_only": 8.8753,
+        "bf16_converted": 8.8753,
+        "pim_mac": 8.7716
+      },
+      "MXFP6-E2M3": {
+        "storage_only": 8.4297,
+        "bf16_converted": 8.4297,
+        "pim_mac": 8.4463
+      },
+      "MXFP6-E3M2": {
+        "storage_only": 8.6644,
+        "bf16_converted": 8.6644,
+        "pim_mac": 8.795
+      },
+      "MXFP4-E2M1": {
+        "storage_only": 11.8297,
+        "bf16_converted": 11.8297,
+        "pim_mac": 11.8297
+      },
+      "NVFP4": {
+        "storage_only": 10.1348,
+        "bf16_converted": 10.2301,
+        "pim_mac": 9.9236
+      }
+    }
+  },
+  "tokens_2048_eval": {
+    "maxlen": 256,
+    "stride": 256,
+    "max_windows": 8,
+    "evaluated_tokens": 2048,
+    "baseline_bf16_ppl": 9.44748102119068,
+    "baseline_bf16_nll": 2.2457480430603027,
+    "profiles": {
+      "MXFP8-E5M2": {
+        "storage_only_ppl": 10.255686897490465,
+        "nll": 2.327832370996475,
+        "delta_ppl": 0.808206
+      },
+      "MXFP6-E3M2": {
+        "storage_only_ppl": 10.220252218498832,
+        "nll": 2.324371263384819,
+        "delta_ppl": 0.772771
+      }
+    },
+    "e5m2_vs_e3m2_delta": 0.035435
+  }
+}

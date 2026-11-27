@@ -1,0 +1,5 @@
+model,seq_tokens,cent_raw_cycles,pimprism_raw_cycles,raw_error_pct,cent_tmod_count,pimprism_tmod_count,cent_refab_count,pimprism_refab_count,cent_core_cycles,pimprism_core_cycles,core_error_pct,norm_core_cent,norm_core_pimprism,norm_raw_pimprism,source_cent,source_pimprism
+Llama2-7B,1024,49942,49755,0.3744,173,173,0,0,44406,44219,0.4211,1.0,0.995789,0.996256,CENT,PIMPrism
+Llama2-7B,2048,65162,64953,0.3207,189,189,0,0,59114,58905,0.3536,1.0,0.996464,0.996793,CENT,PIMPrism
+Llama-3.1-8B,1024,59005,58579,0.722,229,229,0,0,51677,51251,0.8244,1.0,0.991756,0.99278,CENT,PIMPrism
+Llama-3.1-8B,2048,81473,80977,0.6088,293,293,0,0,72097,71601,0.688,1.0,0.99312,0.993912,CENT,PIMPrism

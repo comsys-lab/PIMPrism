@@ -1,0 +1,28 @@
+dev_key,device,variant,mode,layout,metric,mapping,status,theo_cycles,sim_cycles,norm_sim_vs_theo,error_pct,theo_time_us,sim_time_us,theo_copy_bkgb,sim_copy_bkgb,theo_wr_bias,sim_wr_bias,theo_mac_abk,sim_mac_abk,theo_rd_mac,sim_rd_mac,theo_af_sbk,sim_af_sbk,theo_mac_sbk,sim_mac_sbk,theo_refab,sim_refab,source_ref,source_sim
+lpddr5,LPDDR5-AiM,l0m0,index,index_order,inner_product,expanded_dot,OK,166463,165551,0.9945,0.548,208.079,206.939,32,32,0,0,17168,17168,2146,2146,0,0,0,0,53,52,Analytical,PIMPrism
+lpddr5,LPDDR5-AiM,l0m1,index,index_order,cosine,expanded_dot,OK,164831,164401,0.9974,0.261,206.039,205.501,32,32,0,0,16976,16976,2122,2122,0,0,0,0,52,52,Analytical,PIMPrism
+lpddr5,LPDDR5-AiM,l0m2,index,index_order,euclidean,expanded_dot,OK,165455,165162,0.9982,0.177,206.819,206.452,32,32,2134,2134,17072,17072,2134,2134,0,0,0,0,52,52,Analytical,PIMPrism
+lpddr5,LPDDR5-AiM,l1m0,index,neighbour_major,inner_product,expanded_dot,OK,10903,10783,0.989,1.101,13.629,13.479,32,32,0,0,1568,1568,196,196,0,0,0,0,3,3,Analytical,PIMPrism
+lpddr5,LPDDR5-AiM,l1m1,index,neighbour_major,cosine,expanded_dot,OK,10903,10783,0.989,1.101,13.629,13.479,32,32,0,0,1568,1568,196,196,0,0,0,0,3,3,Analytical,PIMPrism
+lpddr5,LPDDR5-AiM,l1m2,index,neighbour_major,euclidean,expanded_dot,OK,10903,10783,0.989,1.101,13.629,13.479,32,32,196,196,1568,1568,196,196,0,0,0,0,3,3,Analytical,PIMPrism
+lpddr5,LPDDR5-AiM,bfull,exhaustive,index_order,euclidean,expanded_dot,OK,255961,255695,0.999,0.104,319.951,319.619,8,8,6250,6250,50000,50000,6250,6250,0,0,0,0,81,81,Analytical,PIMPrism
+lpddr5,LPDDR5-AiM,bcmp0,exhaustive,index_order,euclidean,expanded_dot,OK,4081,4081,1.0,0.0,5.101,5.101,8,8,100,100,800,800,100,100,0,0,0,0,1,1,Analytical,PIMPrism
+lpddr5,LPDDR5-AiM,bcmp1,exhaustive,index_order,euclidean,squared_diff,OK,173543,173256,0.9983,0.165,216.929,216.57,12800,12800,0,0,0,0,1600,1600,12800,12800,12800,12800,55,55,Analytical,PIMPrism
+hbm3,HBM3-AiM,l0m0,index,index_order,inner_product,expanded_dot,OK,182518,181969,0.997,0.301,114.074,113.731,32,32,0,0,17168,17168,2146,2146,0,0,0,0,58,58,Analytical,PIMPrism
+hbm3,HBM3-AiM,l0m1,index,index_order,cosine,expanded_dot,OK,180553,180006,0.997,0.303,112.846,112.504,32,32,0,0,16976,16976,2122,2122,0,0,0,0,56,56,Analytical,PIMPrism
+hbm3,HBM3-AiM,l0m2,index,index_order,euclidean,expanded_dot,OK,181651,180804,0.9953,0.466,113.532,113.002,32,32,2134,2134,17072,17072,2134,2134,0,0,0,0,58,56,Analytical,PIMPrism
+hbm3,HBM3-AiM,l1m0,index,neighbour_major,inner_product,expanded_dot,OK,14107,14123,1.0011,0.113,8.817,8.827,32,32,0,0,1568,1568,196,196,0,0,0,0,4,4,Analytical,PIMPrism
+hbm3,HBM3-AiM,l1m1,index,neighbour_major,cosine,expanded_dot,OK,14107,14119,1.0009,0.085,8.817,8.824,32,32,0,0,1568,1568,196,196,0,0,0,0,4,4,Analytical,PIMPrism
+hbm3,HBM3-AiM,l1m2,index,neighbour_major,euclidean,expanded_dot,OK,14107,14119,1.0009,0.085,8.817,8.824,32,32,196,196,1568,1568,196,196,0,0,0,0,4,4,Analytical,PIMPrism
+hbm3,HBM3-AiM,bfull,exhaustive,index_order,euclidean,expanded_dot,OK,290053,288693,0.9953,0.469,181.283,180.433,8,8,6250,6250,50000,50000,6250,6250,0,0,0,0,92,92,Analytical,PIMPrism
+hbm3,HBM3-AiM,bcmp0,exhaustive,index_order,euclidean,expanded_dot,OK,4174,4174,1.0,0.0,2.609,2.609,8,8,100,100,800,800,100,100,0,0,0,0,0,0,Analytical,PIMPrism
+hbm3,HBM3-AiM,bcmp1,exhaustive,index_order,euclidean,squared_diff,OK,178767,178929,1.0009,0.091,111.729,111.831,12800,12800,0,0,0,0,1600,1600,12800,12800,12800,12800,56,56,Analytical,PIMPrism
+gddr6,GDDR6-AiM,l0m0,index,index_order,inner_product,expanded_dot,OK,179454,178612,0.9953,0.469,89.727,89.306,32,32,0,0,17168,17168,2146,2146,0,0,0,0,53,53,Analytical,PIMPrism
+gddr6,GDDR6-AiM,l0m1,index,index_order,cosine,expanded_dot,OK,178482,177248,0.9931,0.691,89.241,88.624,32,32,0,0,16976,16976,2122,2122,0,0,0,0,53,53,Analytical,PIMPrism
+gddr6,GDDR6-AiM,l0m2,index,index_order,euclidean,expanded_dot,OK,178576,177538,0.9942,0.581,89.288,88.769,32,32,2134,2134,17072,17072,2134,2134,0,0,0,0,53,53,Analytical,PIMPrism
+gddr6,GDDR6-AiM,l1m0,index,neighbour_major,inner_product,expanded_dot,does not fit,,,,,,,,,,,,,,,,,,,,,Analytical,PIMPrism
+gddr6,GDDR6-AiM,l1m1,index,neighbour_major,cosine,expanded_dot,does not fit,,,,,,,,,,,,,,,,,,,,,Analytical,PIMPrism
+gddr6,GDDR6-AiM,l1m2,index,neighbour_major,euclidean,expanded_dot,does not fit,,,,,,,,,,,,,,,,,,,,,Analytical,PIMPrism
+gddr6,GDDR6-AiM,bfull,exhaustive,index_order,euclidean,expanded_dot,OK,194002,193000,0.9948,0.516,97.001,96.5,8,8,6250,6250,50000,50000,6250,6250,0,0,0,0,58,57,Analytical,PIMPrism
+gddr6,GDDR6-AiM,bcmp0,exhaustive,index_order,euclidean,expanded_dot,OK,2956,2956,1.0,0.0,1.478,1.478,8,8,100,100,800,800,100,100,0,0,0,0,0,0,Analytical,PIMPrism
+gddr6,GDDR6-AiM,bcmp1,exhaustive,index_order,euclidean,squared_diff,OK,87812,87789,0.9997,0.026,43.906,43.895,12800,12800,0,0,0,0,1600,1600,12800,12800,12800,12800,26,26,Analytical,PIMPrism

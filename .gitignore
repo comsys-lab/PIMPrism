@@ -1,0 +1,17 @@
+# Every subtree carries its own .gitignore.  This file holds only the rules that span
+# the whole tree.
+__pycache__/
+*.so
+*.pyc
+
+# Build outputs are regenerated from the sources and therefore not tracked.
+build/
+build_logs/
+
+# Run outputs of the simulation and the emulation.  Several source directories are also
+# named traces/, so only the run output paths are listed here.
+/experiments_hnsw/*/runs/
+/experiments_llm/*/runs/
+/experiments_quest/*/runs/
+/gem5_aim/workload/microbench/*/results/runs/
+m5out/

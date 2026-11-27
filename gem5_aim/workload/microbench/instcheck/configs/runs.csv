@@ -1,0 +1,13 @@
+# One run per line: gem5 riscv-pim.py options and the program's arguments.
+# policy empty = RoRaBaChCo (the default layout headers).
+name,memory,cpu,ab_mode,policy,args,extra
+gddr6-o3,gddr6,o3,baseline,,,
+lpddr5-o3,lpddr5,o3,baseline,,,
+hbm3-o3,hbm3,o3,baseline,,,
+lpddr6-o3,lpddr6,o3,baseline,,,
+ddr5-o3,ddr5,o3,baseline,,,
+gddr7-o3,gddr7,o3,baseline,,,
+hbm4-o3,hbm4,o3,baseline,,,
+gddr6-o3-aim,gddr6,o3,aim,,,
+lpddr5-o3-aim,lpddr5,o3,aim,,,
+hbm3-o3-aim,hbm3,o3,aim,,,

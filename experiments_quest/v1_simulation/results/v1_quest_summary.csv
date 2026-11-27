@@ -1,0 +1,4 @@
+dev_key,device,tCK_ns,theo_cycles_noref,theo_cycles_ref,theo_cycles,sim_cycles,norm_sim_vs_theo,error_pct,signed_error_pct,theo_time_us,sim_time_us,theo_copy_bkgb,sim_copy_bkgb,theo_mac_abk,sim_mac_abk,theo_rd_mac,sim_rd_mac,theo_refab,sim_refab,sim_act16,sim_act,source_ref,source_sim
+lpddr5,LPDDR5-AiM,1.25,103535,10944,114479,114308,0.9985,0.149,-0.149,143.099,142.885,1280,1280,16384,16384,1792,1792,36,36,717,129,Analytical,PIMPrism
+hbm3,HBM3-AiM,0.625,122915,17226,140141,140049,0.9993,0.066,-0.066,87.588,87.531,1280,1280,16384,16384,1792,1792,44,44,632,129,Analytical,PIMPrism
+gddr6,GDDR6-AiM,0.5,109380,10430,119810,119576,0.998,0.195,-0.195,59.905,59.788,1280,1280,16384,16384,1792,1792,35,35,640,131,Analytical,PIMPrism

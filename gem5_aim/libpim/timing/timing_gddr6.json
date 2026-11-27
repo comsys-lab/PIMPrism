@@ -1,0 +1,238 @@
+{
+  "format": 1,
+  "standard": "GDDR6",
+  "presets": {
+    "org": "GDDR6_8Gb_x16",
+    "timing": "GDDR6_14000_1250mV_double",
+    "org_overrides": {},
+    "channels": 16
+  },
+  "clock": {
+    "tCK_ps": 572,
+    "tick_multiplier": 1
+  },
+  "geometry": {
+    "unit": "Channel",
+    "units_per_channel": 1,
+    "banks_per_unit": 16,
+    "bank_groups": 4,
+    "cols_per_row": 64,
+    "col_bytes": 32
+  },
+  "command_cycles": {
+    "ACT": 1,
+    "act_phases": 1,
+    "column": 1,
+    "PREpb": 1,
+    "PREab": 1,
+    "REFab": 1,
+    "ACTab": 1
+  },
+  "read_latency": {
+    "rule": "nCL + nBL",
+    "value": 26
+  },
+  "host": {
+    "rate": 14000,
+    "nBL": 2,
+    "nCL": 24,
+    "nRCDRD": 30,
+    "nRCDWR": 20,
+    "nRP": 30,
+    "nRAS": 60,
+    "nRC": 90,
+    "nWR": 30,
+    "nRTP": 4,
+    "nCWL": 6,
+    "nCCDS": 2,
+    "nCCDL": 4,
+    "nRRDS": 11,
+    "nRRDL": 11,
+    "nWTRS": 10,
+    "nWTRL": 12,
+    "nFAW": 43,
+    "nRREFD": 22,
+    "tCK_ps": 572,
+    "nPPD": 2,
+    "nRTW": 25,
+    "nRFCpb": 105,
+    "nREFI": 3321,
+    "nREFIpb": 207,
+    "nRFCab": 210
+  },
+  "host_overrides": {},
+  "pim": {
+    "nRCD_AB": {
+      "value": 30,
+      "rule": "nRCDRD",
+      "source": "the host value of the per-bank command pair"
+    },
+    "nRCDW_AB": {
+      "value": 20,
+      "rule": "nRCDWR",
+      "source": "the host value of the per-bank command pair"
+    },
+    "nRAS_AB": {
+      "value": 60,
+      "rule": "nRAS",
+      "source": "the host value of the per-bank command pair"
+    },
+    "nRP_AB": {
+      "value": 30,
+      "rule": "nRP",
+      "source": "the host value of the per-bank command pair"
+    },
+    "nRRD_AB": {
+      "value": 11,
+      "rule": "nRRDS",
+      "source": "the host value of the per-bank command pair; the all-bank ACT does not count against tFAW"
+    },
+    "nCCD_AB": {
+      "value": 4,
+      "rule": "nCCDL",
+      "source": "an AB column is spaced as an SB one: same-bank read gap"
+    },
+    "nCCDW_AB": {
+      "value": 4,
+      "rule": "nCCDL",
+      "source": "an AB column is spaced as an SB one: same-bank write gap"
+    },
+    "nAB2PRE_RD": {
+      "value": 4,
+      "rule": "nRTP",
+      "source": "the host value of the per-bank command pair"
+    },
+    "nAB2PRE_WR": {
+      "value": 38,
+      "rule": "nCWL + nBL + nWR",
+      "source": "the host value of the per-bank command pair"
+    },
+    "nCL_GB": {
+      "value": 24,
+      "rule": "nCL",
+      "source": "non-bank commands carry host data: the host latency and tCCD_S"
+    },
+    "nCL_REG": {
+      "value": 24,
+      "rule": "nCL",
+      "source": "non-bank commands carry host data: the host latency and tCCD_S"
+    },
+    "nCWL_GB": {
+      "value": 6,
+      "rule": "nCWL",
+      "source": "non-bank commands carry host data: the host latency and tCCD_S"
+    },
+    "nCWL_REG": {
+      "value": 6,
+      "rule": "nCWL",
+      "source": "non-bank commands carry host data: the host latency and tCCD_S"
+    },
+    "nCCD_NB": {
+      "value": 2,
+      "rule": "nCCDS",
+      "source": "non-bank commands carry host data: the host latency and tCCD_S"
+    },
+    "nEX_AB_RD": {
+      "value": 4,
+      "rule": "nRTP",
+      "source": "a read is done when its data leave the sense amplifiers (tRTP), as nAB2PRE_RD"
+    },
+    "nEX_AB_WR": {
+      "value": 8,
+      "rule": "nCWL + nBL",
+      "source": "a write is done when its data are in the sense amplifiers, without write recovery"
+    },
+    "nSB_RD_DONE": {
+      "value": 4,
+      "rule": "nRTP",
+      "source": "a read is done when its data leave the sense amplifiers (tRTP), as an AB read"
+    },
+    "nSB_WR_DONE": {
+      "value": 8,
+      "rule": "nCWL + nBL",
+      "source": "a write is done when its data are in the sense amplifiers"
+    }
+  },
+  "derived": {
+    "act_phase": 0,
+    "rcd_rd": 30,
+    "rcd_wr": 20,
+    "rcd_ab": 30,
+    "rcdw_ab": 20,
+    "act_to_col_edge": 0,
+    "sb_rd_spacing": 4,
+    "sb_wr_spacing": 4,
+    "pim_branch": 2,
+    "ab_rd_spacing": 4,
+    "ab_wr_spacing": 4,
+    "pair_act": 11,
+    "nb_sync": 0,
+    "nb_spacing": 2,
+    "nb_rd_extra": 0,
+    "burst": 2,
+    "command_slot": 1,
+    "issue_offset": 2
+  },
+  "U_clocks": {
+    "sb_rd": {
+      "1": 34,
+      "2": 38,
+      "64": 286
+    },
+    "sb_rd2": {
+      "1": 45,
+      "2": 49,
+      "64": 297
+    },
+    "sb_wr": {
+      "1": 28,
+      "2": 32,
+      "64": 280
+    },
+    "ab_rd_ideal": {
+      "1": 34,
+      "2": 38,
+      "64": 286
+    },
+    "ab_wr_ideal": {
+      "1": 28,
+      "2": 32,
+      "64": 280
+    },
+    "ab_rd_baseline": {
+      "1": 199,
+      "2": 203,
+      "64": 451
+    },
+    "ab_wr_baseline": {
+      "1": 193,
+      "2": 197,
+      "64": 445
+    },
+    "ab_rd_aespa": {
+      "1": 199,
+      "2": 203,
+      "64": 2124
+    },
+    "ab_ew_aespa": {
+      "1": 199,
+      "2": 203,
+      "64": 1111
+    },
+    "ab_wr_aespa": {
+      "1": 193,
+      "2": 197,
+      "64": 2118
+    },
+    "nb_ld": {
+      "1": 26,
+      "2": 28,
+      "64": 152
+    },
+    "nb_st": {
+      "1": 8,
+      "2": 10,
+      "64": 134
+    }
+  }
+}

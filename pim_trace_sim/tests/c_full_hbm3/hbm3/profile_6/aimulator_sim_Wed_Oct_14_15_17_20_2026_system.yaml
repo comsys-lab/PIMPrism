@@ -1,0 +1,1512 @@
+AiMSystem_Stats:
+  total_simulation_cycles: 423245
+  Channel_0:
+    Requests:
+      CH0_num_Read_reqs: 4628
+      CH0_num_Write_reqs: 4352
+      CH0_num_MAC_SBK_reqs: 0
+      CH0_num_AF_SBK_reqs: 0
+      CH0_num_COPY_BKGB_reqs: 64
+      CH0_num_COPY_GBBK_reqs: 0
+      CH0_num_MAC_4BK_INTRA_BG_reqs: 0
+      CH0_num_AF_4BK_INTRA_BG_reqs: 0
+      CH0_num_EWMUL_reqs: 0
+      CH0_num_EWADD_reqs: 0
+      CH0_num_MAC_ABK_reqs: 8
+      CH0_num_AF_ABK_reqs: 0
+      CH0_num_WR_AFLUT_reqs: 0
+      CH0_num_WR_BK_reqs: 0
+      CH0_num_WR_GB_reqs: 0
+      CH0_num_WR_MAC_reqs: 0
+      CH0_num_WR_BIAS_reqs: 0
+      CH0_num_RD_MAC_reqs: 1
+      CH0_num_RD_AF_reqs: 0
+    CH0_num_rejected_reqs: 0
+  Channel_1:
+    Requests:
+      CH1_num_Read_reqs: 0
+      CH1_num_Write_reqs: 0
+      CH1_num_MAC_SBK_reqs: 0
+      CH1_num_AF_SBK_reqs: 0
+      CH1_num_COPY_BKGB_reqs: 0
+      CH1_num_COPY_GBBK_reqs: 0
+      CH1_num_MAC_4BK_INTRA_BG_reqs: 0
+      CH1_num_AF_4BK_INTRA_BG_reqs: 0
+      CH1_num_EWMUL_reqs: 0
+      CH1_num_EWADD_reqs: 0
+      CH1_num_MAC_ABK_reqs: 0
+      CH1_num_AF_ABK_reqs: 0
+      CH1_num_WR_AFLUT_reqs: 0
+      CH1_num_WR_BK_reqs: 0
+      CH1_num_WR_GB_reqs: 0
+      CH1_num_WR_MAC_reqs: 0
+      CH1_num_WR_BIAS_reqs: 0
+      CH1_num_RD_MAC_reqs: 0
+      CH1_num_RD_AF_reqs: 0
+    CH1_num_rejected_reqs: 0
+  Channel_2:
+    Requests:
+      CH2_num_Read_reqs: 0
+      CH2_num_Write_reqs: 0
+      CH2_num_MAC_SBK_reqs: 0
+      CH2_num_AF_SBK_reqs: 0
+      CH2_num_COPY_BKGB_reqs: 0
+      CH2_num_COPY_GBBK_reqs: 0
+      CH2_num_MAC_4BK_INTRA_BG_reqs: 0
+      CH2_num_AF_4BK_INTRA_BG_reqs: 0
+      CH2_num_EWMUL_reqs: 0
+      CH2_num_EWADD_reqs: 0
+      CH2_num_MAC_ABK_reqs: 0
+      CH2_num_AF_ABK_reqs: 0
+      CH2_num_WR_AFLUT_reqs: 0
+      CH2_num_WR_BK_reqs: 0
+      CH2_num_WR_GB_reqs: 0
+      CH2_num_WR_MAC_reqs: 0
+      CH2_num_WR_BIAS_reqs: 0
+      CH2_num_RD_MAC_reqs: 0
+      CH2_num_RD_AF_reqs: 0
+    CH2_num_rejected_reqs: 0
+  Channel_3:
+    Requests:
+      CH3_num_Read_reqs: 0
+      CH3_num_Write_reqs: 0
+      CH3_num_MAC_SBK_reqs: 0
+      CH3_num_AF_SBK_reqs: 0
+      CH3_num_COPY_BKGB_reqs: 0
+      CH3_num_COPY_GBBK_reqs: 0
+      CH3_num_MAC_4BK_INTRA_BG_reqs: 0
+      CH3_num_AF_4BK_INTRA_BG_reqs: 0
+      CH3_num_EWMUL_reqs: 0
+      CH3_num_EWADD_reqs: 0
+      CH3_num_MAC_ABK_reqs: 0
+      CH3_num_AF_ABK_reqs: 0
+      CH3_num_WR_AFLUT_reqs: 0
+      CH3_num_WR_BK_reqs: 0
+      CH3_num_WR_GB_reqs: 0
+      CH3_num_WR_MAC_reqs: 0
+      CH3_num_WR_BIAS_reqs: 0
+      CH3_num_RD_MAC_reqs: 0
+      CH3_num_RD_AF_reqs: 0
+    CH3_num_rejected_reqs: 0
+  Channel_4:
+    Requests:
+      CH4_num_Read_reqs: 0
+      CH4_num_Write_reqs: 0
+      CH4_num_MAC_SBK_reqs: 0
+      CH4_num_AF_SBK_reqs: 0
+      CH4_num_COPY_BKGB_reqs: 0
+      CH4_num_COPY_GBBK_reqs: 0
+      CH4_num_MAC_4BK_INTRA_BG_reqs: 0
+      CH4_num_AF_4BK_INTRA_BG_reqs: 0
+      CH4_num_EWMUL_reqs: 0
+      CH4_num_EWADD_reqs: 0
+      CH4_num_MAC_ABK_reqs: 0
+      CH4_num_AF_ABK_reqs: 0
+      CH4_num_WR_AFLUT_reqs: 0
+      CH4_num_WR_BK_reqs: 0
+      CH4_num_WR_GB_reqs: 0
+      CH4_num_WR_MAC_reqs: 0
+      CH4_num_WR_BIAS_reqs: 0
+      CH4_num_RD_MAC_reqs: 0
+      CH4_num_RD_AF_reqs: 0
+    CH4_num_rejected_reqs: 0
+  Channel_5:
+    Requests:
+      CH5_num_Read_reqs: 0
+      CH5_num_Write_reqs: 0
+      CH5_num_MAC_SBK_reqs: 0
+      CH5_num_AF_SBK_reqs: 0
+      CH5_num_COPY_BKGB_reqs: 0
+      CH5_num_COPY_GBBK_reqs: 0
+      CH5_num_MAC_4BK_INTRA_BG_reqs: 0
+      CH5_num_AF_4BK_INTRA_BG_reqs: 0
+      CH5_num_EWMUL_reqs: 0
+      CH5_num_EWADD_reqs: 0
+      CH5_num_MAC_ABK_reqs: 0
+      CH5_num_AF_ABK_reqs: 0
+      CH5_num_WR_AFLUT_reqs: 0
+      CH5_num_WR_BK_reqs: 0
+      CH5_num_WR_GB_reqs: 0
+      CH5_num_WR_MAC_reqs: 0
+      CH5_num_WR_BIAS_reqs: 0
+      CH5_num_RD_MAC_reqs: 0
+      CH5_num_RD_AF_reqs: 0
+    CH5_num_rejected_reqs: 0
+  Channel_6:
+    Requests:
+      CH6_num_Read_reqs: 0
+      CH6_num_Write_reqs: 0
+      CH6_num_MAC_SBK_reqs: 0
+      CH6_num_AF_SBK_reqs: 0
+      CH6_num_COPY_BKGB_reqs: 0
+      CH6_num_COPY_GBBK_reqs: 0
+      CH6_num_MAC_4BK_INTRA_BG_reqs: 0
+      CH6_num_AF_4BK_INTRA_BG_reqs: 0
+      CH6_num_EWMUL_reqs: 0
+      CH6_num_EWADD_reqs: 0
+      CH6_num_MAC_ABK_reqs: 0
+      CH6_num_AF_ABK_reqs: 0
+      CH6_num_WR_AFLUT_reqs: 0
+      CH6_num_WR_BK_reqs: 0
+      CH6_num_WR_GB_reqs: 0
+      CH6_num_WR_MAC_reqs: 0
+      CH6_num_WR_BIAS_reqs: 0
+      CH6_num_RD_MAC_reqs: 0
+      CH6_num_RD_AF_reqs: 0
+    CH6_num_rejected_reqs: 0
+  Channel_7:
+    Requests:
+      CH7_num_Read_reqs: 0
+      CH7_num_Write_reqs: 0
+      CH7_num_MAC_SBK_reqs: 0
+      CH7_num_AF_SBK_reqs: 0
+      CH7_num_COPY_BKGB_reqs: 0
+      CH7_num_COPY_GBBK_reqs: 0
+      CH7_num_MAC_4BK_INTRA_BG_reqs: 0
+      CH7_num_AF_4BK_INTRA_BG_reqs: 0
+      CH7_num_EWMUL_reqs: 0
+      CH7_num_EWADD_reqs: 0
+      CH7_num_MAC_ABK_reqs: 0
+      CH7_num_AF_ABK_reqs: 0
+      CH7_num_WR_AFLUT_reqs: 0
+      CH7_num_WR_BK_reqs: 0
+      CH7_num_WR_GB_reqs: 0
+      CH7_num_WR_MAC_reqs: 0
+      CH7_num_WR_BIAS_reqs: 0
+      CH7_num_RD_MAC_reqs: 0
+      CH7_num_RD_AF_reqs: 0
+    CH7_num_rejected_reqs: 0
+  Channel_8:
+    Requests:
+      CH8_num_Read_reqs: 0
+      CH8_num_Write_reqs: 0
+      CH8_num_MAC_SBK_reqs: 0
+      CH8_num_AF_SBK_reqs: 0
+      CH8_num_COPY_BKGB_reqs: 0
+      CH8_num_COPY_GBBK_reqs: 0
+      CH8_num_MAC_4BK_INTRA_BG_reqs: 0
+      CH8_num_AF_4BK_INTRA_BG_reqs: 0
+      CH8_num_EWMUL_reqs: 0
+      CH8_num_EWADD_reqs: 0
+      CH8_num_MAC_ABK_reqs: 0
+      CH8_num_AF_ABK_reqs: 0
+      CH8_num_WR_AFLUT_reqs: 0
+      CH8_num_WR_BK_reqs: 0
+      CH8_num_WR_GB_reqs: 0
+      CH8_num_WR_MAC_reqs: 0
+      CH8_num_WR_BIAS_reqs: 0
+      CH8_num_RD_MAC_reqs: 0
+      CH8_num_RD_AF_reqs: 0
+    CH8_num_rejected_reqs: 0
+  Channel_9:
+    Requests:
+      CH9_num_Read_reqs: 0
+      CH9_num_Write_reqs: 0
+      CH9_num_MAC_SBK_reqs: 0
+      CH9_num_AF_SBK_reqs: 0
+      CH9_num_COPY_BKGB_reqs: 0
+      CH9_num_COPY_GBBK_reqs: 0
+      CH9_num_MAC_4BK_INTRA_BG_reqs: 0
+      CH9_num_AF_4BK_INTRA_BG_reqs: 0
+      CH9_num_EWMUL_reqs: 0
+      CH9_num_EWADD_reqs: 0
+      CH9_num_MAC_ABK_reqs: 0
+      CH9_num_AF_ABK_reqs: 0
+      CH9_num_WR_AFLUT_reqs: 0
+      CH9_num_WR_BK_reqs: 0
+      CH9_num_WR_GB_reqs: 0
+      CH9_num_WR_MAC_reqs: 0
+      CH9_num_WR_BIAS_reqs: 0
+      CH9_num_RD_MAC_reqs: 0
+      CH9_num_RD_AF_reqs: 0
+    CH9_num_rejected_reqs: 0
+  Channel_10:
+    Requests:
+      CH10_num_Read_reqs: 0
+      CH10_num_Write_reqs: 0
+      CH10_num_MAC_SBK_reqs: 0
+      CH10_num_AF_SBK_reqs: 0
+      CH10_num_COPY_BKGB_reqs: 0
+      CH10_num_COPY_GBBK_reqs: 0
+      CH10_num_MAC_4BK_INTRA_BG_reqs: 0
+      CH10_num_AF_4BK_INTRA_BG_reqs: 0
+      CH10_num_EWMUL_reqs: 0
+      CH10_num_EWADD_reqs: 0
+      CH10_num_MAC_ABK_reqs: 0
+      CH10_num_AF_ABK_reqs: 0
+      CH10_num_WR_AFLUT_reqs: 0
+      CH10_num_WR_BK_reqs: 0
+      CH10_num_WR_GB_reqs: 0
+      CH10_num_WR_MAC_reqs: 0
+      CH10_num_WR_BIAS_reqs: 0
+      CH10_num_RD_MAC_reqs: 0
+      CH10_num_RD_AF_reqs: 0
+    CH10_num_rejected_reqs: 0
+  Channel_11:
+    Requests:
+      CH11_num_Read_reqs: 0
+      CH11_num_Write_reqs: 0
+      CH11_num_MAC_SBK_reqs: 0
+      CH11_num_AF_SBK_reqs: 0
+      CH11_num_COPY_BKGB_reqs: 0
+      CH11_num_COPY_GBBK_reqs: 0
+      CH11_num_MAC_4BK_INTRA_BG_reqs: 0
+      CH11_num_AF_4BK_INTRA_BG_reqs: 0
+      CH11_num_EWMUL_reqs: 0
+      CH11_num_EWADD_reqs: 0
+      CH11_num_MAC_ABK_reqs: 0
+      CH11_num_AF_ABK_reqs: 0
+      CH11_num_WR_AFLUT_reqs: 0
+      CH11_num_WR_BK_reqs: 0
+      CH11_num_WR_GB_reqs: 0
+      CH11_num_WR_MAC_reqs: 0
+      CH11_num_WR_BIAS_reqs: 0
+      CH11_num_RD_MAC_reqs: 0
+      CH11_num_RD_AF_reqs: 0
+    CH11_num_rejected_reqs: 0
+  Channel_12:
+    Requests:
+      CH12_num_Read_reqs: 0
+      CH12_num_Write_reqs: 0
+      CH12_num_MAC_SBK_reqs: 0
+      CH12_num_AF_SBK_reqs: 0
+      CH12_num_COPY_BKGB_reqs: 0
+      CH12_num_COPY_GBBK_reqs: 0
+      CH12_num_MAC_4BK_INTRA_BG_reqs: 0
+      CH12_num_AF_4BK_INTRA_BG_reqs: 0
+      CH12_num_EWMUL_reqs: 0
+      CH12_num_EWADD_reqs: 0
+      CH12_num_MAC_ABK_reqs: 0
+      CH12_num_AF_ABK_reqs: 0
+      CH12_num_WR_AFLUT_reqs: 0
+      CH12_num_WR_BK_reqs: 0
+      CH12_num_WR_GB_reqs: 0
+      CH12_num_WR_MAC_reqs: 0
+      CH12_num_WR_BIAS_reqs: 0
+      CH12_num_RD_MAC_reqs: 0
+      CH12_num_RD_AF_reqs: 0
+    CH12_num_rejected_reqs: 0
+  Channel_13:
+    Requests:
+      CH13_num_Read_reqs: 0
+      CH13_num_Write_reqs: 0
+      CH13_num_MAC_SBK_reqs: 0
+      CH13_num_AF_SBK_reqs: 0
+      CH13_num_COPY_BKGB_reqs: 0
+      CH13_num_COPY_GBBK_reqs: 0
+      CH13_num_MAC_4BK_INTRA_BG_reqs: 0
+      CH13_num_AF_4BK_INTRA_BG_reqs: 0
+      CH13_num_EWMUL_reqs: 0
+      CH13_num_EWADD_reqs: 0
+      CH13_num_MAC_ABK_reqs: 0
+      CH13_num_AF_ABK_reqs: 0
+      CH13_num_WR_AFLUT_reqs: 0
+      CH13_num_WR_BK_reqs: 0
+      CH13_num_WR_GB_reqs: 0
+      CH13_num_WR_MAC_reqs: 0
+      CH13_num_WR_BIAS_reqs: 0
+      CH13_num_RD_MAC_reqs: 0
+      CH13_num_RD_AF_reqs: 0
+    CH13_num_rejected_reqs: 0
+  Channel_14:
+    Requests:
+      CH14_num_Read_reqs: 0
+      CH14_num_Write_reqs: 0
+      CH14_num_MAC_SBK_reqs: 0
+      CH14_num_AF_SBK_reqs: 0
+      CH14_num_COPY_BKGB_reqs: 0
+      CH14_num_COPY_GBBK_reqs: 0
+      CH14_num_MAC_4BK_INTRA_BG_reqs: 0
+      CH14_num_AF_4BK_INTRA_BG_reqs: 0
+      CH14_num_EWMUL_reqs: 0
+      CH14_num_EWADD_reqs: 0
+      CH14_num_MAC_ABK_reqs: 0
+      CH14_num_AF_ABK_reqs: 0
+      CH14_num_WR_AFLUT_reqs: 0
+      CH14_num_WR_BK_reqs: 0
+      CH14_num_WR_GB_reqs: 0
+      CH14_num_WR_MAC_reqs: 0
+      CH14_num_WR_BIAS_reqs: 0
+      CH14_num_RD_MAC_reqs: 0
+      CH14_num_RD_AF_reqs: 0
+    CH14_num_rejected_reqs: 0
+  Channel_15:
+    Requests:
+      CH15_num_Read_reqs: 556
+      CH15_num_Write_reqs: 0
+      CH15_num_MAC_SBK_reqs: 0
+      CH15_num_AF_SBK_reqs: 0
+      CH15_num_COPY_BKGB_reqs: 0
+      CH15_num_COPY_GBBK_reqs: 0
+      CH15_num_MAC_4BK_INTRA_BG_reqs: 0
+      CH15_num_AF_4BK_INTRA_BG_reqs: 0
+      CH15_num_EWMUL_reqs: 0
+      CH15_num_EWADD_reqs: 0
+      CH15_num_MAC_ABK_reqs: 0
+      CH15_num_AF_ABK_reqs: 0
+      CH15_num_WR_AFLUT_reqs: 0
+      CH15_num_WR_BK_reqs: 0
+      CH15_num_WR_GB_reqs: 0
+      CH15_num_WR_MAC_reqs: 0
+      CH15_num_WR_BIAS_reqs: 0
+      CH15_num_RD_MAC_reqs: 0
+      CH15_num_RD_AF_reqs: 0
+    CH15_num_rejected_reqs: 0
+  DRAM:
+    impl: AiM_Unified
+  AddrMapper:
+    impl: ChRaBaRoCo
+
+
+  Controller:
+    impl: AiMController
+    id: Channel 0
+    Commands:
+      CH0_num_ACT-1_commands: 4354
+      CH0_num_ACT-2_commands: 0
+      CH0_num_PRE_commands: 4290
+      CH0_num_PREA_commands: 56
+      CH0_num_CASRD_commands: 0
+      CH0_num_CASWR_commands: 0
+      CH0_num_RD16_commands: 4628
+      CH0_num_WR16_commands: 4352
+      CH0_num_RD16A_commands: 0
+      CH0_num_WR16A_commands: 0
+      CH0_num_REFab_commands: 134
+      CH0_num_REFpb_commands: 0
+      CH0_num_REFab_end_commands: 0
+      CH0_num_REFp2b_commands: 0
+      CH0_num_RFMab_commands: 0
+      CH0_num_RFMpb_commands: 0
+      CH0_num_MACSB_commands: 0
+      CH0_num_AFSB_commands: 0
+      CH0_num_RDCP_commands: 64
+      CH0_num_WRCP_commands: 0
+      CH0_num_ACT4_BG-1_commands: 0
+      CH0_num_ACT4_BG-2_commands: 0
+      CH0_num_PRE4_BG_commands: 0
+      CH0_num_MAC4B_INTRA_commands: 0
+      CH0_num_AF4B_INTRA_commands: 0
+      CH0_num_EWMUL_commands: 0
+      CH0_num_EWADD_commands: 0
+      CH0_num_ACT16-1_commands: 1
+      CH0_num_ACT16-2_commands: 0
+      CH0_num_MACAB_commands: 8
+      CH0_num_AFAB_commands: 0
+      CH0_num_WRAFLUT_commands: 0
+      CH0_num_WRBK_commands: 0
+      CH0_num_WRGB_commands: 0
+      CH0_num_WRMAC_commands: 0
+      CH0_num_WRBIAS_commands: 0
+      CH0_num_RDMAC_commands: 1
+      CH0_num_RDAF_commands: 0
+    Cycles:
+      CH0_AiM_MAC_SBK_cycles: 0
+      CH0_AiM_AF_SBK_cycles: 0
+      CH0_AiM_COPY_BKGB_cycles: 128
+      CH0_AiM_COPY_GBBK_cycles: 0
+      CH0_AiM_MAC_4BK_INTRA_BG_cycles: 0
+      CH0_AiM_AF_4BK_INTRA_BG_cycles: 0
+      CH0_AiM_EWMUL_cycles: 0
+      CH0_AiM_EWADD_cycles: 0
+      CH0_AiM_MAC_ABK_cycles: 79
+      CH0_AiM_AF_ABK_cycles: 0
+      CH0_AiM_WR_AFLUT_cycles: 0
+      CH0_AiM_WR_BK_cycles: 0
+      CH0_AiM_WR_GB_cycles: 0
+      CH0_AiM_WR_MAC_cycles: 0
+      CH0_AiM_WR_BIAS_cycles: 0
+      CH0_AiM_RD_MAC_cycles: 3
+      CH0_AiM_RD_AF_cycles: 0
+      CH0_idle_cycles: 95710
+      CH0_stall_cycles: 309647
+      CH0_active_cycles: 270920
+      CH0_precharged_cycles: 152325
+      CH0_refresh_cycles: 2408
+    Scheduler:
+      impl: FRFCFS
+    RefreshManager:
+      impl: AllBank
+
+
+
+  Controller:
+    impl: AiMController
+    id: Channel 1
+    Commands:
+      CH1_num_ACT-1_commands: 0
+      CH1_num_ACT-2_commands: 0
+      CH1_num_PRE_commands: 0
+      CH1_num_PREA_commands: 0
+      CH1_num_CASRD_commands: 0
+      CH1_num_CASWR_commands: 0
+      CH1_num_RD16_commands: 0
+      CH1_num_WR16_commands: 0
+      CH1_num_RD16A_commands: 0
+      CH1_num_WR16A_commands: 0
+      CH1_num_REFab_commands: 134
+      CH1_num_REFpb_commands: 0
+      CH1_num_REFab_end_commands: 0
+      CH1_num_REFp2b_commands: 0
+      CH1_num_RFMab_commands: 0
+      CH1_num_RFMpb_commands: 0
+      CH1_num_MACSB_commands: 0
+      CH1_num_AFSB_commands: 0
+      CH1_num_RDCP_commands: 0
+      CH1_num_WRCP_commands: 0
+      CH1_num_ACT4_BG-1_commands: 0
+      CH1_num_ACT4_BG-2_commands: 0
+      CH1_num_PRE4_BG_commands: 0
+      CH1_num_MAC4B_INTRA_commands: 0
+      CH1_num_AF4B_INTRA_commands: 0
+      CH1_num_EWMUL_commands: 0
+      CH1_num_EWADD_commands: 0
+      CH1_num_ACT16-1_commands: 0
+      CH1_num_ACT16-2_commands: 0
+      CH1_num_MACAB_commands: 0
+      CH1_num_AFAB_commands: 0
+      CH1_num_WRAFLUT_commands: 0
+      CH1_num_WRBK_commands: 0
+      CH1_num_WRGB_commands: 0
+      CH1_num_WRMAC_commands: 0
+      CH1_num_WRBIAS_commands: 0
+      CH1_num_RDMAC_commands: 0
+      CH1_num_RDAF_commands: 0
+    Cycles:
+      CH1_AiM_MAC_SBK_cycles: 0
+      CH1_AiM_AF_SBK_cycles: 0
+      CH1_AiM_COPY_BKGB_cycles: 0
+      CH1_AiM_COPY_GBBK_cycles: 0
+      CH1_AiM_MAC_4BK_INTRA_BG_cycles: 0
+      CH1_AiM_AF_4BK_INTRA_BG_cycles: 0
+      CH1_AiM_EWMUL_cycles: 0
+      CH1_AiM_EWADD_cycles: 0
+      CH1_AiM_MAC_ABK_cycles: 0
+      CH1_AiM_AF_ABK_cycles: 0
+      CH1_AiM_WR_AFLUT_cycles: 0
+      CH1_AiM_WR_BK_cycles: 0
+      CH1_AiM_WR_GB_cycles: 0
+      CH1_AiM_WR_MAC_cycles: 0
+      CH1_AiM_WR_BIAS_cycles: 0
+      CH1_AiM_RD_MAC_cycles: 0
+      CH1_AiM_RD_AF_cycles: 0
+      CH1_idle_cycles: 423111
+      CH1_stall_cycles: 0
+      CH1_active_cycles: 0
+      CH1_precharged_cycles: 423245
+      CH1_refresh_cycles: 67
+    Scheduler:
+      impl: FRFCFS
+    RefreshManager:
+      impl: AllBank
+
+
+
+  Controller:
+    impl: AiMController
+    id: Channel 2
+    Commands:
+      CH2_num_ACT-1_commands: 0
+      CH2_num_ACT-2_commands: 0
+      CH2_num_PRE_commands: 0
+      CH2_num_PREA_commands: 0
+      CH2_num_CASRD_commands: 0
+      CH2_num_CASWR_commands: 0
+      CH2_num_RD16_commands: 0
+      CH2_num_WR16_commands: 0
+      CH2_num_RD16A_commands: 0
+      CH2_num_WR16A_commands: 0
+      CH2_num_REFab_commands: 134
+      CH2_num_REFpb_commands: 0
+      CH2_num_REFab_end_commands: 0
+      CH2_num_REFp2b_commands: 0
+      CH2_num_RFMab_commands: 0
+      CH2_num_RFMpb_commands: 0
+      CH2_num_MACSB_commands: 0
+      CH2_num_AFSB_commands: 0
+      CH2_num_RDCP_commands: 0
+      CH2_num_WRCP_commands: 0
+      CH2_num_ACT4_BG-1_commands: 0
+      CH2_num_ACT4_BG-2_commands: 0
+      CH2_num_PRE4_BG_commands: 0
+      CH2_num_MAC4B_INTRA_commands: 0
+      CH2_num_AF4B_INTRA_commands: 0
+      CH2_num_EWMUL_commands: 0
+      CH2_num_EWADD_commands: 0
+      CH2_num_ACT16-1_commands: 0
+      CH2_num_ACT16-2_commands: 0
+      CH2_num_MACAB_commands: 0
+      CH2_num_AFAB_commands: 0
+      CH2_num_WRAFLUT_commands: 0
+      CH2_num_WRBK_commands: 0
+      CH2_num_WRGB_commands: 0
+      CH2_num_WRMAC_commands: 0
+      CH2_num_WRBIAS_commands: 0
+      CH2_num_RDMAC_commands: 0
+      CH2_num_RDAF_commands: 0
+    Cycles:
+      CH2_AiM_MAC_SBK_cycles: 0
+      CH2_AiM_AF_SBK_cycles: 0
+      CH2_AiM_COPY_BKGB_cycles: 0
+      CH2_AiM_COPY_GBBK_cycles: 0
+      CH2_AiM_MAC_4BK_INTRA_BG_cycles: 0
+      CH2_AiM_AF_4BK_INTRA_BG_cycles: 0
+      CH2_AiM_EWMUL_cycles: 0
+      CH2_AiM_EWADD_cycles: 0
+      CH2_AiM_MAC_ABK_cycles: 0
+      CH2_AiM_AF_ABK_cycles: 0
+      CH2_AiM_WR_AFLUT_cycles: 0
+      CH2_AiM_WR_BK_cycles: 0
+      CH2_AiM_WR_GB_cycles: 0
+      CH2_AiM_WR_MAC_cycles: 0
+      CH2_AiM_WR_BIAS_cycles: 0
+      CH2_AiM_RD_MAC_cycles: 0
+      CH2_AiM_RD_AF_cycles: 0
+      CH2_idle_cycles: 423111
+      CH2_stall_cycles: 0
+      CH2_active_cycles: 0
+      CH2_precharged_cycles: 423245
+      CH2_refresh_cycles: 67
+    Scheduler:
+      impl: FRFCFS
+    RefreshManager:
+      impl: AllBank
+
+
+
+  Controller:
+    impl: AiMController
+    id: Channel 3
+    Commands:
+      CH3_num_ACT-1_commands: 0
+      CH3_num_ACT-2_commands: 0
+      CH3_num_PRE_commands: 0
+      CH3_num_PREA_commands: 0
+      CH3_num_CASRD_commands: 0
+      CH3_num_CASWR_commands: 0
+      CH3_num_RD16_commands: 0
+      CH3_num_WR16_commands: 0
+      CH3_num_RD16A_commands: 0
+      CH3_num_WR16A_commands: 0
+      CH3_num_REFab_commands: 134
+      CH3_num_REFpb_commands: 0
+      CH3_num_REFab_end_commands: 0
+      CH3_num_REFp2b_commands: 0
+      CH3_num_RFMab_commands: 0
+      CH3_num_RFMpb_commands: 0
+      CH3_num_MACSB_commands: 0
+      CH3_num_AFSB_commands: 0
+      CH3_num_RDCP_commands: 0
+      CH3_num_WRCP_commands: 0
+      CH3_num_ACT4_BG-1_commands: 0
+      CH3_num_ACT4_BG-2_commands: 0
+      CH3_num_PRE4_BG_commands: 0
+      CH3_num_MAC4B_INTRA_commands: 0
+      CH3_num_AF4B_INTRA_commands: 0
+      CH3_num_EWMUL_commands: 0
+      CH3_num_EWADD_commands: 0
+      CH3_num_ACT16-1_commands: 0
+      CH3_num_ACT16-2_commands: 0
+      CH3_num_MACAB_commands: 0
+      CH3_num_AFAB_commands: 0
+      CH3_num_WRAFLUT_commands: 0
+      CH3_num_WRBK_commands: 0
+      CH3_num_WRGB_commands: 0
+      CH3_num_WRMAC_commands: 0
+      CH3_num_WRBIAS_commands: 0
+      CH3_num_RDMAC_commands: 0
+      CH3_num_RDAF_commands: 0
+    Cycles:
+      CH3_AiM_MAC_SBK_cycles: 0
+      CH3_AiM_AF_SBK_cycles: 0
+      CH3_AiM_COPY_BKGB_cycles: 0
+      CH3_AiM_COPY_GBBK_cycles: 0
+      CH3_AiM_MAC_4BK_INTRA_BG_cycles: 0
+      CH3_AiM_AF_4BK_INTRA_BG_cycles: 0
+      CH3_AiM_EWMUL_cycles: 0
+      CH3_AiM_EWADD_cycles: 0
+      CH3_AiM_MAC_ABK_cycles: 0
+      CH3_AiM_AF_ABK_cycles: 0
+      CH3_AiM_WR_AFLUT_cycles: 0
+      CH3_AiM_WR_BK_cycles: 0
+      CH3_AiM_WR_GB_cycles: 0
+      CH3_AiM_WR_MAC_cycles: 0
+      CH3_AiM_WR_BIAS_cycles: 0
+      CH3_AiM_RD_MAC_cycles: 0
+      CH3_AiM_RD_AF_cycles: 0
+      CH3_idle_cycles: 423111
+      CH3_stall_cycles: 0
+      CH3_active_cycles: 0
+      CH3_precharged_cycles: 423245
+      CH3_refresh_cycles: 67
+    Scheduler:
+      impl: FRFCFS
+    RefreshManager:
+      impl: AllBank
+
+
+
+  Controller:
+    impl: AiMController
+    id: Channel 4
+    Commands:
+      CH4_num_ACT-1_commands: 0
+      CH4_num_ACT-2_commands: 0
+      CH4_num_PRE_commands: 0
+      CH4_num_PREA_commands: 0
+      CH4_num_CASRD_commands: 0
+      CH4_num_CASWR_commands: 0
+      CH4_num_RD16_commands: 0
+      CH4_num_WR16_commands: 0
+      CH4_num_RD16A_commands: 0
+      CH4_num_WR16A_commands: 0
+      CH4_num_REFab_commands: 134
+      CH4_num_REFpb_commands: 0
+      CH4_num_REFab_end_commands: 0
+      CH4_num_REFp2b_commands: 0
+      CH4_num_RFMab_commands: 0
+      CH4_num_RFMpb_commands: 0
+      CH4_num_MACSB_commands: 0
+      CH4_num_AFSB_commands: 0
+      CH4_num_RDCP_commands: 0
+      CH4_num_WRCP_commands: 0
+      CH4_num_ACT4_BG-1_commands: 0
+      CH4_num_ACT4_BG-2_commands: 0
+      CH4_num_PRE4_BG_commands: 0
+      CH4_num_MAC4B_INTRA_commands: 0
+      CH4_num_AF4B_INTRA_commands: 0
+      CH4_num_EWMUL_commands: 0
+      CH4_num_EWADD_commands: 0
+      CH4_num_ACT16-1_commands: 0
+      CH4_num_ACT16-2_commands: 0
+      CH4_num_MACAB_commands: 0
+      CH4_num_AFAB_commands: 0
+      CH4_num_WRAFLUT_commands: 0
+      CH4_num_WRBK_commands: 0
+      CH4_num_WRGB_commands: 0
+      CH4_num_WRMAC_commands: 0
+      CH4_num_WRBIAS_commands: 0
+      CH4_num_RDMAC_commands: 0
+      CH4_num_RDAF_commands: 0
+    Cycles:
+      CH4_AiM_MAC_SBK_cycles: 0
+      CH4_AiM_AF_SBK_cycles: 0
+      CH4_AiM_COPY_BKGB_cycles: 0
+      CH4_AiM_COPY_GBBK_cycles: 0
+      CH4_AiM_MAC_4BK_INTRA_BG_cycles: 0
+      CH4_AiM_AF_4BK_INTRA_BG_cycles: 0
+      CH4_AiM_EWMUL_cycles: 0
+      CH4_AiM_EWADD_cycles: 0
+      CH4_AiM_MAC_ABK_cycles: 0
+      CH4_AiM_AF_ABK_cycles: 0
+      CH4_AiM_WR_AFLUT_cycles: 0
+      CH4_AiM_WR_BK_cycles: 0
+      CH4_AiM_WR_GB_cycles: 0
+      CH4_AiM_WR_MAC_cycles: 0
+      CH4_AiM_WR_BIAS_cycles: 0
+      CH4_AiM_RD_MAC_cycles: 0
+      CH4_AiM_RD_AF_cycles: 0
+      CH4_idle_cycles: 423111
+      CH4_stall_cycles: 0
+      CH4_active_cycles: 0
+      CH4_precharged_cycles: 423245
+      CH4_refresh_cycles: 67
+    Scheduler:
+      impl: FRFCFS
+    RefreshManager:
+      impl: AllBank
+
+
+
+  Controller:
+    impl: AiMController
+    id: Channel 5
+    Commands:
+      CH5_num_ACT-1_commands: 0
+      CH5_num_ACT-2_commands: 0
+      CH5_num_PRE_commands: 0
+      CH5_num_PREA_commands: 0
+      CH5_num_CASRD_commands: 0
+      CH5_num_CASWR_commands: 0
+      CH5_num_RD16_commands: 0
+      CH5_num_WR16_commands: 0
+      CH5_num_RD16A_commands: 0
+      CH5_num_WR16A_commands: 0
+      CH5_num_REFab_commands: 134
+      CH5_num_REFpb_commands: 0
+      CH5_num_REFab_end_commands: 0
+      CH5_num_REFp2b_commands: 0
+      CH5_num_RFMab_commands: 0
+      CH5_num_RFMpb_commands: 0
+      CH5_num_MACSB_commands: 0
+      CH5_num_AFSB_commands: 0
+      CH5_num_RDCP_commands: 0
+      CH5_num_WRCP_commands: 0
+      CH5_num_ACT4_BG-1_commands: 0
+      CH5_num_ACT4_BG-2_commands: 0
+      CH5_num_PRE4_BG_commands: 0
+      CH5_num_MAC4B_INTRA_commands: 0
+      CH5_num_AF4B_INTRA_commands: 0
+      CH5_num_EWMUL_commands: 0
+      CH5_num_EWADD_commands: 0
+      CH5_num_ACT16-1_commands: 0
+      CH5_num_ACT16-2_commands: 0
+      CH5_num_MACAB_commands: 0
+      CH5_num_AFAB_commands: 0
+      CH5_num_WRAFLUT_commands: 0
+      CH5_num_WRBK_commands: 0
+      CH5_num_WRGB_commands: 0
+      CH5_num_WRMAC_commands: 0
+      CH5_num_WRBIAS_commands: 0
+      CH5_num_RDMAC_commands: 0
+      CH5_num_RDAF_commands: 0
+    Cycles:
+      CH5_AiM_MAC_SBK_cycles: 0
+      CH5_AiM_AF_SBK_cycles: 0
+      CH5_AiM_COPY_BKGB_cycles: 0
+      CH5_AiM_COPY_GBBK_cycles: 0
+      CH5_AiM_MAC_4BK_INTRA_BG_cycles: 0
+      CH5_AiM_AF_4BK_INTRA_BG_cycles: 0
+      CH5_AiM_EWMUL_cycles: 0
+      CH5_AiM_EWADD_cycles: 0
+      CH5_AiM_MAC_ABK_cycles: 0
+      CH5_AiM_AF_ABK_cycles: 0
+      CH5_AiM_WR_AFLUT_cycles: 0
+      CH5_AiM_WR_BK_cycles: 0
+      CH5_AiM_WR_GB_cycles: 0
+      CH5_AiM_WR_MAC_cycles: 0
+      CH5_AiM_WR_BIAS_cycles: 0
+      CH5_AiM_RD_MAC_cycles: 0
+      CH5_AiM_RD_AF_cycles: 0
+      CH5_idle_cycles: 423111
+      CH5_stall_cycles: 0
+      CH5_active_cycles: 0
+      CH5_precharged_cycles: 423245
+      CH5_refresh_cycles: 67
+    Scheduler:
+      impl: FRFCFS
+    RefreshManager:
+      impl: AllBank
+
+
+
+  Controller:
+    impl: AiMController
+    id: Channel 6
+    Commands:
+      CH6_num_ACT-1_commands: 0
+      CH6_num_ACT-2_commands: 0
+      CH6_num_PRE_commands: 0
+      CH6_num_PREA_commands: 0
+      CH6_num_CASRD_commands: 0
+      CH6_num_CASWR_commands: 0
+      CH6_num_RD16_commands: 0
+      CH6_num_WR16_commands: 0
+      CH6_num_RD16A_commands: 0
+      CH6_num_WR16A_commands: 0
+      CH6_num_REFab_commands: 134
+      CH6_num_REFpb_commands: 0
+      CH6_num_REFab_end_commands: 0
+      CH6_num_REFp2b_commands: 0
+      CH6_num_RFMab_commands: 0
+      CH6_num_RFMpb_commands: 0
+      CH6_num_MACSB_commands: 0
+      CH6_num_AFSB_commands: 0
+      CH6_num_RDCP_commands: 0
+      CH6_num_WRCP_commands: 0
+      CH6_num_ACT4_BG-1_commands: 0
+      CH6_num_ACT4_BG-2_commands: 0
+      CH6_num_PRE4_BG_commands: 0
+      CH6_num_MAC4B_INTRA_commands: 0
+      CH6_num_AF4B_INTRA_commands: 0
+      CH6_num_EWMUL_commands: 0
+      CH6_num_EWADD_commands: 0
+      CH6_num_ACT16-1_commands: 0
+      CH6_num_ACT16-2_commands: 0
+      CH6_num_MACAB_commands: 0
+      CH6_num_AFAB_commands: 0
+      CH6_num_WRAFLUT_commands: 0
+      CH6_num_WRBK_commands: 0
+      CH6_num_WRGB_commands: 0
+      CH6_num_WRMAC_commands: 0
+      CH6_num_WRBIAS_commands: 0
+      CH6_num_RDMAC_commands: 0
+      CH6_num_RDAF_commands: 0
+    Cycles:
+      CH6_AiM_MAC_SBK_cycles: 0
+      CH6_AiM_AF_SBK_cycles: 0
+      CH6_AiM_COPY_BKGB_cycles: 0
+      CH6_AiM_COPY_GBBK_cycles: 0
+      CH6_AiM_MAC_4BK_INTRA_BG_cycles: 0
+      CH6_AiM_AF_4BK_INTRA_BG_cycles: 0
+      CH6_AiM_EWMUL_cycles: 0
+      CH6_AiM_EWADD_cycles: 0
+      CH6_AiM_MAC_ABK_cycles: 0
+      CH6_AiM_AF_ABK_cycles: 0
+      CH6_AiM_WR_AFLUT_cycles: 0
+      CH6_AiM_WR_BK_cycles: 0
+      CH6_AiM_WR_GB_cycles: 0
+      CH6_AiM_WR_MAC_cycles: 0
+      CH6_AiM_WR_BIAS_cycles: 0
+      CH6_AiM_RD_MAC_cycles: 0
+      CH6_AiM_RD_AF_cycles: 0
+      CH6_idle_cycles: 423111
+      CH6_stall_cycles: 0
+      CH6_active_cycles: 0
+      CH6_precharged_cycles: 423245
+      CH6_refresh_cycles: 67
+    Scheduler:
+      impl: FRFCFS
+    RefreshManager:
+      impl: AllBank
+
+
+
+  Controller:
+    impl: AiMController
+    id: Channel 7
+    Commands:
+      CH7_num_ACT-1_commands: 0
+      CH7_num_ACT-2_commands: 0
+      CH7_num_PRE_commands: 0
+      CH7_num_PREA_commands: 0
+      CH7_num_CASRD_commands: 0
+      CH7_num_CASWR_commands: 0
+      CH7_num_RD16_commands: 0
+      CH7_num_WR16_commands: 0
+      CH7_num_RD16A_commands: 0
+      CH7_num_WR16A_commands: 0
+      CH7_num_REFab_commands: 134
+      CH7_num_REFpb_commands: 0
+      CH7_num_REFab_end_commands: 0
+      CH7_num_REFp2b_commands: 0
+      CH7_num_RFMab_commands: 0
+      CH7_num_RFMpb_commands: 0
+      CH7_num_MACSB_commands: 0
+      CH7_num_AFSB_commands: 0
+      CH7_num_RDCP_commands: 0
+      CH7_num_WRCP_commands: 0
+      CH7_num_ACT4_BG-1_commands: 0
+      CH7_num_ACT4_BG-2_commands: 0
+      CH7_num_PRE4_BG_commands: 0
+      CH7_num_MAC4B_INTRA_commands: 0
+      CH7_num_AF4B_INTRA_commands: 0
+      CH7_num_EWMUL_commands: 0
+      CH7_num_EWADD_commands: 0
+      CH7_num_ACT16-1_commands: 0
+      CH7_num_ACT16-2_commands: 0
+      CH7_num_MACAB_commands: 0
+      CH7_num_AFAB_commands: 0
+      CH7_num_WRAFLUT_commands: 0
+      CH7_num_WRBK_commands: 0
+      CH7_num_WRGB_commands: 0
+      CH7_num_WRMAC_commands: 0
+      CH7_num_WRBIAS_commands: 0
+      CH7_num_RDMAC_commands: 0
+      CH7_num_RDAF_commands: 0
+    Cycles:
+      CH7_AiM_MAC_SBK_cycles: 0
+      CH7_AiM_AF_SBK_cycles: 0
+      CH7_AiM_COPY_BKGB_cycles: 0
+      CH7_AiM_COPY_GBBK_cycles: 0
+      CH7_AiM_MAC_4BK_INTRA_BG_cycles: 0
+      CH7_AiM_AF_4BK_INTRA_BG_cycles: 0
+      CH7_AiM_EWMUL_cycles: 0
+      CH7_AiM_EWADD_cycles: 0
+      CH7_AiM_MAC_ABK_cycles: 0
+      CH7_AiM_AF_ABK_cycles: 0
+      CH7_AiM_WR_AFLUT_cycles: 0
+      CH7_AiM_WR_BK_cycles: 0
+      CH7_AiM_WR_GB_cycles: 0
+      CH7_AiM_WR_MAC_cycles: 0
+      CH7_AiM_WR_BIAS_cycles: 0
+      CH7_AiM_RD_MAC_cycles: 0
+      CH7_AiM_RD_AF_cycles: 0
+      CH7_idle_cycles: 423111
+      CH7_stall_cycles: 0
+      CH7_active_cycles: 0
+      CH7_precharged_cycles: 423245
+      CH7_refresh_cycles: 67
+    Scheduler:
+      impl: FRFCFS
+    RefreshManager:
+      impl: AllBank
+
+
+
+  Controller:
+    impl: AiMController
+    id: Channel 8
+    Commands:
+      CH8_num_ACT-1_commands: 0
+      CH8_num_ACT-2_commands: 0
+      CH8_num_PRE_commands: 0
+      CH8_num_PREA_commands: 0
+      CH8_num_CASRD_commands: 0
+      CH8_num_CASWR_commands: 0
+      CH8_num_RD16_commands: 0
+      CH8_num_WR16_commands: 0
+      CH8_num_RD16A_commands: 0
+      CH8_num_WR16A_commands: 0
+      CH8_num_REFab_commands: 134
+      CH8_num_REFpb_commands: 0
+      CH8_num_REFab_end_commands: 0
+      CH8_num_REFp2b_commands: 0
+      CH8_num_RFMab_commands: 0
+      CH8_num_RFMpb_commands: 0
+      CH8_num_MACSB_commands: 0
+      CH8_num_AFSB_commands: 0
+      CH8_num_RDCP_commands: 0
+      CH8_num_WRCP_commands: 0
+      CH8_num_ACT4_BG-1_commands: 0
+      CH8_num_ACT4_BG-2_commands: 0
+      CH8_num_PRE4_BG_commands: 0
+      CH8_num_MAC4B_INTRA_commands: 0
+      CH8_num_AF4B_INTRA_commands: 0
+      CH8_num_EWMUL_commands: 0
+      CH8_num_EWADD_commands: 0
+      CH8_num_ACT16-1_commands: 0
+      CH8_num_ACT16-2_commands: 0
+      CH8_num_MACAB_commands: 0
+      CH8_num_AFAB_commands: 0
+      CH8_num_WRAFLUT_commands: 0
+      CH8_num_WRBK_commands: 0
+      CH8_num_WRGB_commands: 0
+      CH8_num_WRMAC_commands: 0
+      CH8_num_WRBIAS_commands: 0
+      CH8_num_RDMAC_commands: 0
+      CH8_num_RDAF_commands: 0
+    Cycles:
+      CH8_AiM_MAC_SBK_cycles: 0
+      CH8_AiM_AF_SBK_cycles: 0
+      CH8_AiM_COPY_BKGB_cycles: 0
+      CH8_AiM_COPY_GBBK_cycles: 0
+      CH8_AiM_MAC_4BK_INTRA_BG_cycles: 0
+      CH8_AiM_AF_4BK_INTRA_BG_cycles: 0
+      CH8_AiM_EWMUL_cycles: 0
+      CH8_AiM_EWADD_cycles: 0
+      CH8_AiM_MAC_ABK_cycles: 0
+      CH8_AiM_AF_ABK_cycles: 0
+      CH8_AiM_WR_AFLUT_cycles: 0
+      CH8_AiM_WR_BK_cycles: 0
+      CH8_AiM_WR_GB_cycles: 0
+      CH8_AiM_WR_MAC_cycles: 0
+      CH8_AiM_WR_BIAS_cycles: 0
+      CH8_AiM_RD_MAC_cycles: 0
+      CH8_AiM_RD_AF_cycles: 0
+      CH8_idle_cycles: 423111
+      CH8_stall_cycles: 0
+      CH8_active_cycles: 0
+      CH8_precharged_cycles: 423245
+      CH8_refresh_cycles: 67
+    Scheduler:
+      impl: FRFCFS
+    RefreshManager:
+      impl: AllBank
+
+
+
+  Controller:
+    impl: AiMController
+    id: Channel 9
+    Commands:
+      CH9_num_ACT-1_commands: 0
+      CH9_num_ACT-2_commands: 0
+      CH9_num_PRE_commands: 0
+      CH9_num_PREA_commands: 0
+      CH9_num_CASRD_commands: 0
+      CH9_num_CASWR_commands: 0
+      CH9_num_RD16_commands: 0
+      CH9_num_WR16_commands: 0
+      CH9_num_RD16A_commands: 0
+      CH9_num_WR16A_commands: 0
+      CH9_num_REFab_commands: 134
+      CH9_num_REFpb_commands: 0
+      CH9_num_REFab_end_commands: 0
+      CH9_num_REFp2b_commands: 0
+      CH9_num_RFMab_commands: 0
+      CH9_num_RFMpb_commands: 0
+      CH9_num_MACSB_commands: 0
+      CH9_num_AFSB_commands: 0
+      CH9_num_RDCP_commands: 0
+      CH9_num_WRCP_commands: 0
+      CH9_num_ACT4_BG-1_commands: 0
+      CH9_num_ACT4_BG-2_commands: 0
+      CH9_num_PRE4_BG_commands: 0
+      CH9_num_MAC4B_INTRA_commands: 0
+      CH9_num_AF4B_INTRA_commands: 0
+      CH9_num_EWMUL_commands: 0
+      CH9_num_EWADD_commands: 0
+      CH9_num_ACT16-1_commands: 0
+      CH9_num_ACT16-2_commands: 0
+      CH9_num_MACAB_commands: 0
+      CH9_num_AFAB_commands: 0
+      CH9_num_WRAFLUT_commands: 0
+      CH9_num_WRBK_commands: 0
+      CH9_num_WRGB_commands: 0
+      CH9_num_WRMAC_commands: 0
+      CH9_num_WRBIAS_commands: 0
+      CH9_num_RDMAC_commands: 0
+      CH9_num_RDAF_commands: 0
+    Cycles:
+      CH9_AiM_MAC_SBK_cycles: 0
+      CH9_AiM_AF_SBK_cycles: 0
+      CH9_AiM_COPY_BKGB_cycles: 0
+      CH9_AiM_COPY_GBBK_cycles: 0
+      CH9_AiM_MAC_4BK_INTRA_BG_cycles: 0
+      CH9_AiM_AF_4BK_INTRA_BG_cycles: 0
+      CH9_AiM_EWMUL_cycles: 0
+      CH9_AiM_EWADD_cycles: 0
+      CH9_AiM_MAC_ABK_cycles: 0
+      CH9_AiM_AF_ABK_cycles: 0
+      CH9_AiM_WR_AFLUT_cycles: 0
+      CH9_AiM_WR_BK_cycles: 0
+      CH9_AiM_WR_GB_cycles: 0
+      CH9_AiM_WR_MAC_cycles: 0
+      CH9_AiM_WR_BIAS_cycles: 0
+      CH9_AiM_RD_MAC_cycles: 0
+      CH9_AiM_RD_AF_cycles: 0
+      CH9_idle_cycles: 423111
+      CH9_stall_cycles: 0
+      CH9_active_cycles: 0
+      CH9_precharged_cycles: 423245
+      CH9_refresh_cycles: 67
+    Scheduler:
+      impl: FRFCFS
+    RefreshManager:
+      impl: AllBank
+
+
+
+  Controller:
+    impl: AiMController
+    id: Channel 10
+    Commands:
+      CH10_num_ACT-1_commands: 0
+      CH10_num_ACT-2_commands: 0
+      CH10_num_PRE_commands: 0
+      CH10_num_PREA_commands: 0
+      CH10_num_CASRD_commands: 0
+      CH10_num_CASWR_commands: 0
+      CH10_num_RD16_commands: 0
+      CH10_num_WR16_commands: 0
+      CH10_num_RD16A_commands: 0
+      CH10_num_WR16A_commands: 0
+      CH10_num_REFab_commands: 134
+      CH10_num_REFpb_commands: 0
+      CH10_num_REFab_end_commands: 0
+      CH10_num_REFp2b_commands: 0
+      CH10_num_RFMab_commands: 0
+      CH10_num_RFMpb_commands: 0
+      CH10_num_MACSB_commands: 0
+      CH10_num_AFSB_commands: 0
+      CH10_num_RDCP_commands: 0
+      CH10_num_WRCP_commands: 0
+      CH10_num_ACT4_BG-1_commands: 0
+      CH10_num_ACT4_BG-2_commands: 0
+      CH10_num_PRE4_BG_commands: 0
+      CH10_num_MAC4B_INTRA_commands: 0
+      CH10_num_AF4B_INTRA_commands: 0
+      CH10_num_EWMUL_commands: 0
+      CH10_num_EWADD_commands: 0
+      CH10_num_ACT16-1_commands: 0
+      CH10_num_ACT16-2_commands: 0
+      CH10_num_MACAB_commands: 0
+      CH10_num_AFAB_commands: 0
+      CH10_num_WRAFLUT_commands: 0
+      CH10_num_WRBK_commands: 0
+      CH10_num_WRGB_commands: 0
+      CH10_num_WRMAC_commands: 0
+      CH10_num_WRBIAS_commands: 0
+      CH10_num_RDMAC_commands: 0
+      CH10_num_RDAF_commands: 0
+    Cycles:
+      CH10_AiM_MAC_SBK_cycles: 0
+      CH10_AiM_AF_SBK_cycles: 0
+      CH10_AiM_COPY_BKGB_cycles: 0
+      CH10_AiM_COPY_GBBK_cycles: 0
+      CH10_AiM_MAC_4BK_INTRA_BG_cycles: 0
+      CH10_AiM_AF_4BK_INTRA_BG_cycles: 0
+      CH10_AiM_EWMUL_cycles: 0
+      CH10_AiM_EWADD_cycles: 0
+      CH10_AiM_MAC_ABK_cycles: 0
+      CH10_AiM_AF_ABK_cycles: 0
+      CH10_AiM_WR_AFLUT_cycles: 0
+      CH10_AiM_WR_BK_cycles: 0
+      CH10_AiM_WR_GB_cycles: 0
+      CH10_AiM_WR_MAC_cycles: 0
+      CH10_AiM_WR_BIAS_cycles: 0
+      CH10_AiM_RD_MAC_cycles: 0
+      CH10_AiM_RD_AF_cycles: 0
+      CH10_idle_cycles: 423111
+      CH10_stall_cycles: 0
+      CH10_active_cycles: 0
+      CH10_precharged_cycles: 423245
+      CH10_refresh_cycles: 67
+    Scheduler:
+      impl: FRFCFS
+    RefreshManager:
+      impl: AllBank
+
+
+
+  Controller:
+    impl: AiMController
+    id: Channel 11
+    Commands:
+      CH11_num_ACT-1_commands: 0
+      CH11_num_ACT-2_commands: 0
+      CH11_num_PRE_commands: 0
+      CH11_num_PREA_commands: 0
+      CH11_num_CASRD_commands: 0
+      CH11_num_CASWR_commands: 0
+      CH11_num_RD16_commands: 0
+      CH11_num_WR16_commands: 0
+      CH11_num_RD16A_commands: 0
+      CH11_num_WR16A_commands: 0
+      CH11_num_REFab_commands: 134
+      CH11_num_REFpb_commands: 0
+      CH11_num_REFab_end_commands: 0
+      CH11_num_REFp2b_commands: 0
+      CH11_num_RFMab_commands: 0
+      CH11_num_RFMpb_commands: 0
+      CH11_num_MACSB_commands: 0
+      CH11_num_AFSB_commands: 0
+      CH11_num_RDCP_commands: 0
+      CH11_num_WRCP_commands: 0
+      CH11_num_ACT4_BG-1_commands: 0
+      CH11_num_ACT4_BG-2_commands: 0
+      CH11_num_PRE4_BG_commands: 0
+      CH11_num_MAC4B_INTRA_commands: 0
+      CH11_num_AF4B_INTRA_commands: 0
+      CH11_num_EWMUL_commands: 0
+      CH11_num_EWADD_commands: 0
+      CH11_num_ACT16-1_commands: 0
+      CH11_num_ACT16-2_commands: 0
+      CH11_num_MACAB_commands: 0
+      CH11_num_AFAB_commands: 0
+      CH11_num_WRAFLUT_commands: 0
+      CH11_num_WRBK_commands: 0
+      CH11_num_WRGB_commands: 0
+      CH11_num_WRMAC_commands: 0
+      CH11_num_WRBIAS_commands: 0
+      CH11_num_RDMAC_commands: 0
+      CH11_num_RDAF_commands: 0
+    Cycles:
+      CH11_AiM_MAC_SBK_cycles: 0
+      CH11_AiM_AF_SBK_cycles: 0
+      CH11_AiM_COPY_BKGB_cycles: 0
+      CH11_AiM_COPY_GBBK_cycles: 0
+      CH11_AiM_MAC_4BK_INTRA_BG_cycles: 0
+      CH11_AiM_AF_4BK_INTRA_BG_cycles: 0
+      CH11_AiM_EWMUL_cycles: 0
+      CH11_AiM_EWADD_cycles: 0
+      CH11_AiM_MAC_ABK_cycles: 0
+      CH11_AiM_AF_ABK_cycles: 0
+      CH11_AiM_WR_AFLUT_cycles: 0
+      CH11_AiM_WR_BK_cycles: 0
+      CH11_AiM_WR_GB_cycles: 0
+      CH11_AiM_WR_MAC_cycles: 0
+      CH11_AiM_WR_BIAS_cycles: 0
+      CH11_AiM_RD_MAC_cycles: 0
+      CH11_AiM_RD_AF_cycles: 0
+      CH11_idle_cycles: 423111
+      CH11_stall_cycles: 0
+      CH11_active_cycles: 0
+      CH11_precharged_cycles: 423245
+      CH11_refresh_cycles: 67
+    Scheduler:
+      impl: FRFCFS
+    RefreshManager:
+      impl: AllBank
+
+
+
+  Controller:
+    impl: AiMController
+    id: Channel 12
+    Commands:
+      CH12_num_ACT-1_commands: 0
+      CH12_num_ACT-2_commands: 0
+      CH12_num_PRE_commands: 0
+      CH12_num_PREA_commands: 0
+      CH12_num_CASRD_commands: 0
+      CH12_num_CASWR_commands: 0
+      CH12_num_RD16_commands: 0
+      CH12_num_WR16_commands: 0
+      CH12_num_RD16A_commands: 0
+      CH12_num_WR16A_commands: 0
+      CH12_num_REFab_commands: 134
+      CH12_num_REFpb_commands: 0
+      CH12_num_REFab_end_commands: 0
+      CH12_num_REFp2b_commands: 0
+      CH12_num_RFMab_commands: 0
+      CH12_num_RFMpb_commands: 0
+      CH12_num_MACSB_commands: 0
+      CH12_num_AFSB_commands: 0
+      CH12_num_RDCP_commands: 0
+      CH12_num_WRCP_commands: 0
+      CH12_num_ACT4_BG-1_commands: 0
+      CH12_num_ACT4_BG-2_commands: 0
+      CH12_num_PRE4_BG_commands: 0
+      CH12_num_MAC4B_INTRA_commands: 0
+      CH12_num_AF4B_INTRA_commands: 0
+      CH12_num_EWMUL_commands: 0
+      CH12_num_EWADD_commands: 0
+      CH12_num_ACT16-1_commands: 0
+      CH12_num_ACT16-2_commands: 0
+      CH12_num_MACAB_commands: 0
+      CH12_num_AFAB_commands: 0
+      CH12_num_WRAFLUT_commands: 0
+      CH12_num_WRBK_commands: 0
+      CH12_num_WRGB_commands: 0
+      CH12_num_WRMAC_commands: 0
+      CH12_num_WRBIAS_commands: 0
+      CH12_num_RDMAC_commands: 0
+      CH12_num_RDAF_commands: 0
+    Cycles:
+      CH12_AiM_MAC_SBK_cycles: 0
+      CH12_AiM_AF_SBK_cycles: 0
+      CH12_AiM_COPY_BKGB_cycles: 0
+      CH12_AiM_COPY_GBBK_cycles: 0
+      CH12_AiM_MAC_4BK_INTRA_BG_cycles: 0
+      CH12_AiM_AF_4BK_INTRA_BG_cycles: 0
+      CH12_AiM_EWMUL_cycles: 0
+      CH12_AiM_EWADD_cycles: 0
+      CH12_AiM_MAC_ABK_cycles: 0
+      CH12_AiM_AF_ABK_cycles: 0
+      CH12_AiM_WR_AFLUT_cycles: 0
+      CH12_AiM_WR_BK_cycles: 0
+      CH12_AiM_WR_GB_cycles: 0
+      CH12_AiM_WR_MAC_cycles: 0
+      CH12_AiM_WR_BIAS_cycles: 0
+      CH12_AiM_RD_MAC_cycles: 0
+      CH12_AiM_RD_AF_cycles: 0
+      CH12_idle_cycles: 423111
+      CH12_stall_cycles: 0
+      CH12_active_cycles: 0
+      CH12_precharged_cycles: 423245
+      CH12_refresh_cycles: 67
+    Scheduler:
+      impl: FRFCFS
+    RefreshManager:
+      impl: AllBank
+
+
+
+  Controller:
+    impl: AiMController
+    id: Channel 13
+    Commands:
+      CH13_num_ACT-1_commands: 0
+      CH13_num_ACT-2_commands: 0
+      CH13_num_PRE_commands: 0
+      CH13_num_PREA_commands: 0
+      CH13_num_CASRD_commands: 0
+      CH13_num_CASWR_commands: 0
+      CH13_num_RD16_commands: 0
+      CH13_num_WR16_commands: 0
+      CH13_num_RD16A_commands: 0
+      CH13_num_WR16A_commands: 0
+      CH13_num_REFab_commands: 134
+      CH13_num_REFpb_commands: 0
+      CH13_num_REFab_end_commands: 0
+      CH13_num_REFp2b_commands: 0
+      CH13_num_RFMab_commands: 0
+      CH13_num_RFMpb_commands: 0
+      CH13_num_MACSB_commands: 0
+      CH13_num_AFSB_commands: 0
+      CH13_num_RDCP_commands: 0
+      CH13_num_WRCP_commands: 0
+      CH13_num_ACT4_BG-1_commands: 0
+      CH13_num_ACT4_BG-2_commands: 0
+      CH13_num_PRE4_BG_commands: 0
+      CH13_num_MAC4B_INTRA_commands: 0
+      CH13_num_AF4B_INTRA_commands: 0
+      CH13_num_EWMUL_commands: 0
+      CH13_num_EWADD_commands: 0
+      CH13_num_ACT16-1_commands: 0
+      CH13_num_ACT16-2_commands: 0
+      CH13_num_MACAB_commands: 0
+      CH13_num_AFAB_commands: 0
+      CH13_num_WRAFLUT_commands: 0
+      CH13_num_WRBK_commands: 0
+      CH13_num_WRGB_commands: 0
+      CH13_num_WRMAC_commands: 0
+      CH13_num_WRBIAS_commands: 0
+      CH13_num_RDMAC_commands: 0
+      CH13_num_RDAF_commands: 0
+    Cycles:
+      CH13_AiM_MAC_SBK_cycles: 0
+      CH13_AiM_AF_SBK_cycles: 0
+      CH13_AiM_COPY_BKGB_cycles: 0
+      CH13_AiM_COPY_GBBK_cycles: 0
+      CH13_AiM_MAC_4BK_INTRA_BG_cycles: 0
+      CH13_AiM_AF_4BK_INTRA_BG_cycles: 0
+      CH13_AiM_EWMUL_cycles: 0
+      CH13_AiM_EWADD_cycles: 0
+      CH13_AiM_MAC_ABK_cycles: 0
+      CH13_AiM_AF_ABK_cycles: 0
+      CH13_AiM_WR_AFLUT_cycles: 0
+      CH13_AiM_WR_BK_cycles: 0
+      CH13_AiM_WR_GB_cycles: 0
+      CH13_AiM_WR_MAC_cycles: 0
+      CH13_AiM_WR_BIAS_cycles: 0
+      CH13_AiM_RD_MAC_cycles: 0
+      CH13_AiM_RD_AF_cycles: 0
+      CH13_idle_cycles: 423111
+      CH13_stall_cycles: 0
+      CH13_active_cycles: 0
+      CH13_precharged_cycles: 423245
+      CH13_refresh_cycles: 67
+    Scheduler:
+      impl: FRFCFS
+    RefreshManager:
+      impl: AllBank
+
+
+
+  Controller:
+    impl: AiMController
+    id: Channel 14
+    Commands:
+      CH14_num_ACT-1_commands: 0
+      CH14_num_ACT-2_commands: 0
+      CH14_num_PRE_commands: 0
+      CH14_num_PREA_commands: 0
+      CH14_num_CASRD_commands: 0
+      CH14_num_CASWR_commands: 0
+      CH14_num_RD16_commands: 0
+      CH14_num_WR16_commands: 0
+      CH14_num_RD16A_commands: 0
+      CH14_num_WR16A_commands: 0
+      CH14_num_REFab_commands: 134
+      CH14_num_REFpb_commands: 0
+      CH14_num_REFab_end_commands: 0
+      CH14_num_REFp2b_commands: 0
+      CH14_num_RFMab_commands: 0
+      CH14_num_RFMpb_commands: 0
+      CH14_num_MACSB_commands: 0
+      CH14_num_AFSB_commands: 0
+      CH14_num_RDCP_commands: 0
+      CH14_num_WRCP_commands: 0
+      CH14_num_ACT4_BG-1_commands: 0
+      CH14_num_ACT4_BG-2_commands: 0
+      CH14_num_PRE4_BG_commands: 0
+      CH14_num_MAC4B_INTRA_commands: 0
+      CH14_num_AF4B_INTRA_commands: 0
+      CH14_num_EWMUL_commands: 0
+      CH14_num_EWADD_commands: 0
+      CH14_num_ACT16-1_commands: 0
+      CH14_num_ACT16-2_commands: 0
+      CH14_num_MACAB_commands: 0
+      CH14_num_AFAB_commands: 0
+      CH14_num_WRAFLUT_commands: 0
+      CH14_num_WRBK_commands: 0
+      CH14_num_WRGB_commands: 0
+      CH14_num_WRMAC_commands: 0
+      CH14_num_WRBIAS_commands: 0
+      CH14_num_RDMAC_commands: 0
+      CH14_num_RDAF_commands: 0
+    Cycles:
+      CH14_AiM_MAC_SBK_cycles: 0
+      CH14_AiM_AF_SBK_cycles: 0
+      CH14_AiM_COPY_BKGB_cycles: 0
+      CH14_AiM_COPY_GBBK_cycles: 0
+      CH14_AiM_MAC_4BK_INTRA_BG_cycles: 0
+      CH14_AiM_AF_4BK_INTRA_BG_cycles: 0
+      CH14_AiM_EWMUL_cycles: 0
+      CH14_AiM_EWADD_cycles: 0
+      CH14_AiM_MAC_ABK_cycles: 0
+      CH14_AiM_AF_ABK_cycles: 0
+      CH14_AiM_WR_AFLUT_cycles: 0
+      CH14_AiM_WR_BK_cycles: 0
+      CH14_AiM_WR_GB_cycles: 0
+      CH14_AiM_WR_MAC_cycles: 0
+      CH14_AiM_WR_BIAS_cycles: 0
+      CH14_AiM_RD_MAC_cycles: 0
+      CH14_AiM_RD_AF_cycles: 0
+      CH14_idle_cycles: 423111
+      CH14_stall_cycles: 0
+      CH14_active_cycles: 0
+      CH14_precharged_cycles: 423245
+      CH14_refresh_cycles: 67
+    Scheduler:
+      impl: FRFCFS
+    RefreshManager:
+      impl: AllBank
+
+
+
+  Controller:
+    impl: AiMController
+    id: Channel 15
+    Commands:
+      CH15_num_ACT-1_commands: 177
+      CH15_num_ACT-2_commands: 0
+      CH15_num_PRE_commands: 167
+      CH15_num_PREA_commands: 9
+      CH15_num_CASRD_commands: 0
+      CH15_num_CASWR_commands: 0
+      CH15_num_RD16_commands: 556
+      CH15_num_WR16_commands: 0
+      CH15_num_RD16A_commands: 0
+      CH15_num_WR16A_commands: 0
+      CH15_num_REFab_commands: 134
+      CH15_num_REFpb_commands: 0
+      CH15_num_REFab_end_commands: 0
+      CH15_num_REFp2b_commands: 0
+      CH15_num_RFMab_commands: 0
+      CH15_num_RFMpb_commands: 0
+      CH15_num_MACSB_commands: 0
+      CH15_num_AFSB_commands: 0
+      CH15_num_RDCP_commands: 0
+      CH15_num_WRCP_commands: 0
+      CH15_num_ACT4_BG-1_commands: 0
+      CH15_num_ACT4_BG-2_commands: 0
+      CH15_num_PRE4_BG_commands: 0
+      CH15_num_MAC4B_INTRA_commands: 0
+      CH15_num_AF4B_INTRA_commands: 0
+      CH15_num_EWMUL_commands: 0
+      CH15_num_EWADD_commands: 0
+      CH15_num_ACT16-1_commands: 0
+      CH15_num_ACT16-2_commands: 0
+      CH15_num_MACAB_commands: 0
+      CH15_num_AFAB_commands: 0
+      CH15_num_WRAFLUT_commands: 0
+      CH15_num_WRBK_commands: 0
+      CH15_num_WRGB_commands: 0
+      CH15_num_WRMAC_commands: 0
+      CH15_num_WRBIAS_commands: 0
+      CH15_num_RDMAC_commands: 0
+      CH15_num_RDAF_commands: 0
+    Cycles:
+      CH15_AiM_MAC_SBK_cycles: 0
+      CH15_AiM_AF_SBK_cycles: 0
+      CH15_AiM_COPY_BKGB_cycles: 0
+      CH15_AiM_COPY_GBBK_cycles: 0
+      CH15_AiM_MAC_4BK_INTRA_BG_cycles: 0
+      CH15_AiM_AF_4BK_INTRA_BG_cycles: 0
+      CH15_AiM_EWMUL_cycles: 0
+      CH15_AiM_EWADD_cycles: 0
+      CH15_AiM_MAC_ABK_cycles: 0
+      CH15_AiM_AF_ABK_cycles: 0
+      CH15_AiM_WR_AFLUT_cycles: 0
+      CH15_AiM_WR_BK_cycles: 0
+      CH15_AiM_WR_GB_cycles: 0
+      CH15_AiM_WR_MAC_cycles: 0
+      CH15_AiM_WR_BIAS_cycles: 0
+      CH15_AiM_RD_MAC_cycles: 0
+      CH15_AiM_RD_AF_cycles: 0
+      CH15_idle_cycles: 411288
+      CH15_stall_cycles: 10914
+      CH15_active_cycles: 25055
+      CH15_precharged_cycles: 398190
+      CH15_refresh_cycles: 342
+    Scheduler:
+      impl: FRFCFS
+    RefreshManager:
+      impl: AllBank
+
+
+

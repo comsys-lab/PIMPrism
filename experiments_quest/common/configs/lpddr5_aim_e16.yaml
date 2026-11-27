@@ -1,0 +1,134 @@
+# LPDDR5-AiM, BF16, driven from a request trace instead of from the core model.
+#
+# This is the main measurement path.  The full-system path hands the
+# device one request at a time and waits for it, so requests there never overlap and
+# the time it reports is close to the sum of the per-request latencies.  Here the
+# trace frontend offers the next request as soon as the memory system takes the last
+# one, which is the overlapping case, and the `gap` entry below spaces them back out so
+# that the sensitivity to the spacing can be reported next to the figure.
+#
+# Run it with tests/run_trace_path.sh.  That script builds the guest trace kernel from
+# this same file, so the addresses in the trace and the organization the device sees
+# cannot disagree, and it fills in the `path` entry; nothing else is overridden.
+#
+# Everything below the frontend is copied from
+# src/AiMulator/configs/ndp_pim_lpddr5_aim.yaml apart from the format block, which is
+# what differs between the three widths.  run_trace_path.sh compares the copy against
+# that file and refuses to run if they have drifted apart.
+
+Frontend:
+  impl: AiMPacketTrace
+  clock_ratio: 1
+  # Filled in by tests/run_trace_path.sh with the trace it just generated.
+  path: REPLACED_AT_RUN_TIME
+  # Ticks to wait after a request has been taken before the next one is offered.  0 is
+  # the overlapping case and the recorded figure; the script sweeps it to 8.
+  gap: 0
+  AddrMapper:
+    impl: ChRaBaRoCo
+
+MemorySystem:
+  impl: AiMSystem
+
+  DRAM:
+    impl: AiM_Unified
+
+    # Where this device differs from the others in kind rather than in
+    # value.  LPDDR5-AiM sends a WCK2CK sync command before a column command that
+    # drives the DQ pins; GDDR6-AiM and HBM3-AiM do not.
+    model:
+      cas_sync: true
+
+    # the number format.  BF16 -- the device's own compute unit, and the comparison base.
+    # Every entry is documented in src/AiMulator/configs/ndp_pim_lpddr5_aim.yaml; only
+    # the values differ.  The placements follow one decision:
+    # the weight side keeps its scales in a column of the same row (placement 2) and
+    # the activation side has the host write them into the global buffer (placement 4),
+    # which costs no bank access.
+    format:
+      element_bits: 16
+      block_size: 0
+      scale_bits: 0
+      scale_placement: 2
+      exponent_bits: 8
+      mantissa_bits: 7
+      overflow_mode: 1
+      scale_is_power_of_two: 0
+      scale_apply_cycles: 0
+      activation_scale_from_host: 0
+      lanes: 16
+      accumulator_mantissa_bits: 24
+    org:
+      channel: 16
+      rank: 1
+      bankgroup: 4
+      bank: 4
+      row: 131072
+      column: 1024
+      dq: 16
+      channel_width: 16
+      density: 32768          # Mb per channel = 1 * 4 * 4 * 131072 * 1024 * 16 / 2^20
+      prefetch_size: 16
+    timing:
+      rate: 6400              # MT/s
+      tCK_ps: 1250            # WCK:CK = 4:1, so this is not rate/2
+
+      # --- absolute times -----------------------------------------------------
+      tRCDRD: 18.75
+      tRCDWR: 18.75           # LPDDR5-AiM does not distinguish read from write here
+      tRPab: 21.25
+      tRPpb: 18.75
+      tRAS: 42.5
+      tRC: 61.25              # nRAS + nRPpb
+      tWR: 35
+      tRTPS: 5
+      tRTPL: 5                # LPDDR5-AiM does not distinguish the two bankgroup cases
+      tFAW: 20
+      tRFCab: 330             # was filled from the 32 Gb row of the refresh table
+      tRFCpb: 160             # "
+      tREFI: 3906             # "
+      tPBR2PBR: 90            # "
+      tPBR2ACT: 8             # "
+      tCCDS: 5                # larger of the 4-cycle floor and 5 ns
+      tCCDL: 5                # "
+      tRRDS: 5                # "
+      tRRDL: 5                # "
+      tWTRS: 6.25             # "
+      tWTRL: 12.5             # "
+
+      # AiM compute offsets: this device's tRCD plus the compute overhead of the
+      # command, the overhead carried in nanoseconds.
+      tRCDRDMAC: 28.75        # 18.75 + MAC 10
+      tRCDRDAF: 43.75         # 18.75 + AF 25
+      tRCDRDCP: 33.75         # 18.75 + bank->GB 15
+      tRCDWRCP: 28.75         # 18.75 + GB->bank 10
+      tRCDEWMUL: 12.5         # absolute, not tRCD plus anything
+
+      # --- cycle counts -------------------------------------------------------
+      nBL16: 2
+      nCL: 20
+      nCWL: 11
+      nPPD: 2
+      nCS: 2
+      nCLREG: 0
+      nCLGB: 1
+      nCWLREG: 1
+      nCWLGB: 1
+      nWPRE: 1
+      nBTA: 1                 # bus turnaround constant split out of RD -> WR
+
+      # --- entries this device does not have ------------------------
+      nREFISB: 0
+      nRREFD: 0
+      nRTW: 0
+
+  Controller:
+    impl: AiMController
+    Scheduler:
+      impl: FRFCFS
+    RefreshManager:
+      impl: AllBank
+    plugins:
+
+  AddrMapper:
+    impl: ChRaBaRoCo

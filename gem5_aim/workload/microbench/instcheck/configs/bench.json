@@ -1,0 +1,5 @@
+{
+  "program": "instcheck",
+  "sources": ["src/instcheck.c"],
+  "speedups": []
+}

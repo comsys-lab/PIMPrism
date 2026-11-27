@@ -1,0 +1,263 @@
+# HBM3-AiM.  One complete file per device: nothing here is merged with or
+# inherited from another file, so reading this one file tells you the whole device.
+#
+# Notation:
+#   * t-prefixed entries are absolute times in nanoseconds; the loader converts them
+#     with this device's tCK using the JEDEC rounding rule.
+#   * n-prefixed entries are counts of CK cycles.  Which of the two an entry uses
+#     follows the unit JESD238B.01 Table 93 defines it in -- that table gives tRTP,
+#     tWTR_S/L, tCCD_S, tPPD, RL and WL in nCK, and tRCD, tRP, tRAS, tWR, tRRD_S/L,
+#     tFAW, tRFC and tREFI in ns ("tWR is defined in ns", Table 93 NOTE 20).
+#
+# density is per channel, not per die -- which is also the standard's own
+# convention (Table 93 NOTE 22: "Density is given per channel").
+#
+# WHERE EVERY VALUE COMES FROM: a single source decision.  That
+# decision sets nine source rules and applies them to all forty-two entries rather
+# than choosing a source per entry.  The tags below name the rule:
+#
+#   [R1] the standard's normative value          [R5] pipeline stage count, carried
+#   [R2] the standard's example value            [R6] another parameter covers the pair
+#   [R3] the standard is blank -> AttAcc          [R8] the standard does not split it
+#   [R4] AiM-specific -> from GDDR6-AiM       [R9] derived
+#
+# [R3] = AttAcc (ASPLOS'24) HBM3_6.4Gbps preset, pim_ramulator_src/HBM3-PIM.cpp.  Those
+# eleven are estimates: AttAcc converted DRAMsim3's HBM2 absolute times to the HBM3
+# clock because no public HBM3 vendor data exists.  The repository's own HBM3 model is
+# not used at all -- its preset is HBM2's, value for value.  Ramulator 2.1's
+# HBM3_6400Mbps preset is not used either: its row timings carry a
+# "=== Ramulator Guesstimate ===" comment and disagree with the standard's example
+# tRC / tRAS / tRP by 7 / 15 / 8 percent.
+#
+# ORGANIZATION: candidate (b) -- HBM3's published widths.  A 32-byte
+# column access follows from a 32-bit pseudochannel and a burst of 8 rather than from
+# assuming a 128-bit channel that is HBM2's width.
+#
+# TWO DEVIATIONS FROM THE UPSTREAM ORGANIZATION PRESETS, BOTH DELIBERATE:
+#   * column 512 with a 32-bit pseudochannel makes a 2 KB row, where upstream's HBM3
+#     presets use column 256 for a 1 KB row per pseudochannel.  (The row count is
+#     2^15, set from the 16 Gb/channel density; it does not affect row size.)  The three devices have to open the
+#     same number of rows for the same kernel, which is what makes the PIM command
+#     count comparison a structural check rather than a coincidence.
+#   * channel_width is the 32-bit pseudochannel, not the 64-bit channel.  The address
+#     mapper reads prefetch_size * channel_width / 8 as one column access, and a
+#     pseudochannel is an independent access path here (it sits on the rank level).
+
+Frontend:
+  impl: AiMWrapper
+
+MemorySystem:
+  impl: AiMSystem
+
+  DRAM:
+    impl: AiM_Unified
+
+    model:
+      act_phases: 1
+      cas_sync: false
+      # This device's rank level carries a pseudo channel, and the standard
+      # gives each pseudo channel its own 32 DQ (3.1.2, DWORD0 and DWORD1).  So the
+      # three column constraints that model one DQ bus shared by two ranks do not
+      # hold between them, and this device does not register them.  LPDDR5-AiM and
+      # GDDR6-AiM leave the entry out and keep the constraints.
+      rank_shares_dq: false
+
+    # the number format.  Bits per element.  tools/def.h used to divide the
+    # byte size of one column access by 2 to get the element count, and that 2 was
+    # the only place the element width was fixed at 2 bytes.  prefetch_size and dq
+    # under org set the byte size of one column access; this entry sets how many
+    # elements fit in it.
+    #
+    # The AiM compute unit is BF16, so 16 is this device's figure.  The MX element
+    # types are 8, 6 and 4 bits; 6 does not divide a 32-byte column access evenly
+    # and needs the padding rule,
+    # so the generator rejects a width that does not divide it.
+    format:
+      element_bits: 16
+      # the block scale.  block_size is the number of elements that share
+      # one scale and scale_bits is the width of that scale; both are 0 for a format
+      # without a shared scale, which is this device's figure.  The OCP MX formats
+      # use 32 and 8.  The guest fetches one scale column per block_size * (scales
+      # per column access) elements, so these two entries decide how many extra
+      # column accesses a MAC sequence needs.
+      block_size: 0
+      scale_bits: 0
+      # where the block scale lives:
+      #   1  in the same column access as its elements (needs room left by padding)
+      #   2  in a column of the same row as the elements
+      #   3  in a row of its own
+      # Ignored when scale_bits is 0.
+      scale_placement: 2
+      # the element's own fields and the rules for converting into it.
+      # Only the emulator reads these; the simulator never does, so two formats of the
+      # same width (E4M3 and E5M2, say) give identical simulation results and
+      # different numeric results.
+      #
+      # The three field widths must add up to element_bits, counting the sign bit:
+      # 1 + exponent_bits + mantissa_bits == element_bits.  An integer element type
+      # has exponent_bits 0.  This device's compute unit is BF16, so 8 and 7.
+      exponent_bits: 8
+      mantissa_bits: 7
+      # How a value that does not fit the element format is converted (OCP FP8
+      # specification, table 3).  1 saturates to the largest normal value, 2 produces
+      # an infinity or a NaN.  An implementation has to support both.
+      overflow_mode: 1
+      # Whether the block scale is a power of two.  MX uses an exponent-only scale, so
+      # applying it is a shift.  NVFP4 uses a floating-point scale, which needs a
+      # multiply.  0 when there is no block scale.
+      scale_is_power_of_two: 0
+      # cycles the compute command spends applying the block scale.
+      # The scale is a power of two for MX, so the hardware cost is one shift stage at
+      # the accumulator's input; no public source gives its length, so this is 0 until
+      # one does.  Read only when scale_bits is not 0.
+      scale_apply_cycles: 0
+      # where the activation side's block scales come from.  0 reads
+      # them out of a bank like the weight side does; 1 has the host write them into
+      # the global buffer, which is placement option 4 and costs no
+      # bank access.  Read only when scale_bits is not 0.
+      activation_scale_from_host: 0
+      # multipliers in one bank's compute unit.  The AiM paper gives
+      # sixteen, one per element of a column access at a 16-bit element width, and the
+      # decision is to keep that count rather than widen the unit, so a
+      # narrower element makes the compute command go round more than once.  The device
+      # model used to carry this as an internal default, which left the device file
+      # silent about a figure every format comparison depends on.
+      lanes: 16
+      # the accumulator's mantissa width, in bits.  Only the emulator
+      # reads it; the simulator never does.  A separate decision closed it
+      # at 24 bits, measured by varying the width from 8 to 24, and that decision was
+      # likewise only in the emulator's own default until now.
+      accumulator_mantissa_bits: 24
+    org:
+      channel: 16
+      rank: 2                 # pseudochannel, placed on the rank level
+      bankgroup: 4
+      bank: 4
+      row: 32768
+      column: 512
+      dq: 32                  # one pseudochannel
+      channel_width: 32
+      density: 16384          # Mb per channel = 2 * 4 * 4 * 32768 * 512 * 32 / 2^20
+                              #
+                              # 16 Gb per channel, which is the 16Gb/die 16-High
+                              # row of the standard's refresh table -- a row that carries
+                              # numbers.  At 32 Gb/channel every refresh value had to be
+                              # borrowed from a different row because the standard prints
+                              # TBD there.  Only the row count changes, so a row is still
+                              # 2 KB, the column address is still 6 bits and one column
+                              # access is still 32 bytes; the three devices therefore
+                              # still open the same number of rows for the same kernel.
+      prefetch_size: 8        # 8 * 32 bits = 32 bytes per column access
+
+    timing:
+      rate: 6400              # [R1] Table 92 speed bin
+      tCK_ps: 625             # [R1] Table 92.  Deriving tCK from rate gives 312
+
+      # --- absolute times -----------------------------------------------------
+      tRAS: 33                # [R2] Table 84.  Table 93's min cell is blank (its max
+                              #      cell carries 9 x tREFI only)                   -> 53
+      tRPab: 15               # [R2] Table 84, and [R8]: the standard has one tRP
+      tRPpb: 15               # [R8]                                                -> 24
+      tRC: 48                 # [R9] tRAS + tRPpb = 33 + 15, which is
+                              #      also Table 84's own value                      -> 77
+      tRCDRD: 14.375          # [R3] 23 CK
+      tRCDWR: 14.375          # [R3] 23 CK -- AttAcc does not distinguish the two
+      tWR: 16.25              # [R3] 26 CK
+      tRRDS: 1.25             # [R3] 2 CK
+      tRRDL: 2.5              # [R3] 4 CK
+      tFAW: 30                # [R3] 48 CK
+      tCCDL: 2.5              # [R1] Table 93 Max(4, 2.5ns/tCK) nCK (NOTE 13, 14) -> 4
+      tRREFD: 8               # [R1] Table 93 MAX(3 x tCK, 8) ns                  -> 13
+      tREFI: 3900             # [R1] Table 93, 3.9 us (max)                     -> 6240
+      tRFCab: 450             # [R2] Table 84's density rows, 16Gb/die 16-High,
+                              #      16 Gb/channel.  Table 93 names tRFCab as the
+                              #      parameter for REFRESH -> REFRESH and the pairs
+                              #      around it but states no value.  The next row up,
+                              #      24 Gb/channel, is TBD -- which is why this file puts
+                              #      this device at 16 Gb/channel                   -> 720
+      tRFCpb: 200             # [R2] Table 84.  Not exercised: refresh here is
+                              #      all-bank                                       -> 320
+      tREFISB: 60.9375        # [R1] Table 93 tREFIpb = tREFI / 64 for 16-High
+                              #      (NOTE 24: tREFI/N, N = no. of banks).  Not
+                              #      exercised either, for the same reason        -> 98
+
+      # AiM compute offsets: this device's tRCDRD/tRCDWR plus the compute overhead of
+      # the command, the overhead carried in nanoseconds.  [R4]
+      #
+      # These five cannot come from the standard or from AttAcc.  AttAcc's PIM command
+      # set is MACAB / MACSB / MACPB / WRGB / MVSB / MVGB / SFM -- it has no activation
+      # function command and no element-wise multiply or add -- and it spaces ACT_AB to
+      # MAC_AB by nRCDRD alone, i.e. with no compute overhead at all.  The AiM compute
+      # circuit's overhead exists in the AiM reference implementation (GDDR6-AiM), so
+      # DRAM-standard entries come from the DRAM sources and AiM-specific entries come
+      # from the AiM source.  That boundary is why this device has three sources, not
+      # two.
+      #
+      # The compute circuit is taken to run on CK, so what
+      # carries over is the overhead in nanoseconds.  This device is the first where
+      # that choice shows -- LPDDR5-AiM and GDDR6-AiM both have WCK:CK = 4:1, which
+      # makes preserving nanoseconds and preserving WCK cycles the same arithmetic, and
+      # HBM3 is 2:1.  The MAC overhead is 16 CK here under this reading and would be
+      # 40 CK under the WCK reading, which would also send LPDDR5-AiM's 8 CK back to
+      # 20 CK and move every cycle comparison between the three devices.
+      tRCDRDMAC: 24.375       # 14.375 + MAC 10          -> 39 CK, i.e. tRCDRD + 16
+      tRCDRDAF: 39.375        # 14.375 + AF 25           -> 63 CK
+      tRCDRDCP: 29.375        # 14.375 + bank->GB 15     -> 47 CK
+      tRCDWRCP: 24.375        # 14.375 + GB->bank 10     -> 39 CK
+      tRCDEWMUL: 12.5         # absolute, not tRCDRD plus anything  -> 20 CK
+
+      # --- cycle counts -------------------------------------------------------
+      nBL16: 2                # [R1] BL8 over 4 transfers per CK at 6400 MT/s.  The name
+                              #      is LPDDR5-AiM's and does not describe this
+                              #      device's burst length; a note records that
+      nCCDS: 2                # [R1] Table 93, 2 nCK (NOTE 15, 16)
+      nCL: 23                 # [R3].  Inside the standard's RL range of 4-90 nCK (MR1)
+      nCWL: 7                 # [R3].  Inside the standard's WL range of 4-19 nCK (MR2)
+      nRTPS: 10               # [R3] + [R8]: the standard has one tRTP, defined as the
+      nRTPL: 10               #      READ to PRECHARGE delay for the *same bank*, so the
+                              #      same-bank value 10 goes in both halves.  AttAcc
+                              #      carries 7 and 10, a split inherited from DRAMsim3's
+                              #      HBM2 configuration that HBM3 does not have
+      nWTRS: 10               # [R3]
+      nWTRL: 13               # [R3]
+      nPPD: 2                 # [R1] Table 93, 2 nCK
+      nBTA: 0                 # [R9] Table 93 NOTE 18 defines
+                              #   tRTW(min) = (RL + BL/4 - WL + 0.5) x tCK + DQS-DQ skew
+                              # With RL = nCL = 23, BL/4 = 2, WL = nCWL = 7 that is 18.5
+                              # plus a sub-cycle skew term, so 19 CK after round-up.
+                              # This device model builds the interval as
+                              #   nCL + nBL16 + nBTA - nCWL + nWPRE = 19 + nBTA,
+                              # so nBTA = 0 is the value the standard's expression gives.
+                              # LPDDR5-AiM's 1 and GDDR6-AiM's 3 remain unsourced.
+      nCLREG: 0               # [R5] pipeline stage counts, carried from LPDDR5-AiM and
+      nCLGB: 1                #      GDDR6-AiM, which agree.  Cycle counts rather than
+      nCWLREG: 1              #      nanoseconds because a stage is one clock and the
+      nCWLGB: 1               #      count does not shrink when the clock speeds up
+      nWPRE: 1
+
+      # --- covered by another parameter, so written as 0 [R6] ------------------
+      nRTW: 0                 # Table 93 NOTE 18: "tRTW is not a DRAM device limit but
+                              # determined by the system bus turnaround time."  No
+                              # device value exists; no constraint here reads it, and
+                              # AttAcc leaves it unused for the same reason
+      nPBR2ACT: 0             # Table 93 covers that pair with tRREFD, "PER BANK REFRESH
+                              # to ACTIVATE (different bank) command delay"
+      nPBR2PBR: 0             # Table 93 covers that pair with tRRD_S/L, "ACTIVATE to
+                              # ACTIVATE or PER BANK REFRESH bank B command delay"
+      nCS: 0                  # No counterpart.  HBM3's column delay between separate
+                              # access paths is tCCD_R, which NOTE 17 defines between
+                              # stack IDs (SID); rank here is the pseudochannel.
+                              # this device no longer registers the three
+                              # sibling-rank column constraints at all, so nothing
+                              # reads this entry here.
+
+  Controller:
+    impl: AiMController
+    Scheduler:
+      impl: FRFCFS
+    RefreshManager:
+      impl: AllBank
+    plugins:
+
+  AddrMapper:
+    impl: ChRaBaRoCo

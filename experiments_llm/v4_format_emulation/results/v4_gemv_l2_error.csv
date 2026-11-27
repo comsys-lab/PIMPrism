@@ -1,0 +1,64 @@
+op,label,out_dim,in_dim,n_tokens,profile,format,bf16_converted_l2_pct,pim_mac_l2_pct,source
+q_proj,query projection,4096,4096,16,BF16,BF16,0.0528,0.0528,Emulator
+q_proj,query projection,4096,4096,16,INT8,INT8,0.2088,0.2088,Emulator
+q_proj,query projection,4096,4096,16,MXINT8,MXINT8,0.1766,0.1766,Emulator
+q_proj,query projection,4096,4096,16,E4M3,MXFP8-E4M3,1.4176,1.4176,Emulator
+q_proj,query projection,4096,4096,16,E5M2,MXFP8-E5M2,2.1178,2.1178,Emulator
+q_proj,query projection,4096,4096,16,E2M3,MXFP6-E2M3,0.9234,0.9234,Emulator
+q_proj,query projection,4096,4096,16,E3M2,MXFP6-E3M2,2.1178,2.1178,Emulator
+q_proj,query projection,4096,4096,16,E2M1,MXFP4-E2M1,5.7401,5.7401,Emulator
+q_proj,query projection,4096,4096,16,NVFP4,NVFP4,1.6668,1.6668,Emulator
+k_proj,key projection,1024,4096,16,BF16,BF16,0.0657,0.0657,Emulator
+k_proj,key projection,1024,4096,16,INT8,INT8,0.3001,0.3001,Emulator
+k_proj,key projection,1024,4096,16,MXINT8,MXINT8,0.2248,0.2248,Emulator
+k_proj,key projection,1024,4096,16,E4M3,MXFP8-E4M3,1.6169,1.6169,Emulator
+k_proj,key projection,1024,4096,16,E5M2,MXFP8-E5M2,2.4319,2.4319,Emulator
+k_proj,key projection,1024,4096,16,E2M3,MXFP6-E2M3,1.1434,1.1434,Emulator
+k_proj,key projection,1024,4096,16,E3M2,MXFP6-E3M2,2.432,2.432,Emulator
+k_proj,key projection,1024,4096,16,E2M1,MXFP4-E2M1,6.3557,6.3557,Emulator
+k_proj,key projection,1024,4096,16,NVFP4,NVFP4,2.0174,2.0174,Emulator
+v_proj,value projection,1024,4096,16,BF16,BF16,0.1514,0.1514,Emulator
+v_proj,value projection,1024,4096,16,INT8,INT8,1.986,1.986,Emulator
+v_proj,value projection,1024,4096,16,MXINT8,MXINT8,1.596,1.596,Emulator
+v_proj,value projection,1024,4096,16,E4M3,MXFP8-E4M3,2.6296,2.6296,Emulator
+v_proj,value projection,1024,4096,16,E5M2,MXFP8-E5M2,5.0017,5.0017,Emulator
+v_proj,value projection,1024,4096,16,E2M3,MXFP6-E2M3,3.7233,3.7233,Emulator
+v_proj,value projection,1024,4096,16,E3M2,MXFP6-E3M2,5.0006,5.0006,Emulator
+v_proj,value projection,1024,4096,16,E2M1,MXFP4-E2M1,14.854,14.854,Emulator
+v_proj,value projection,1024,4096,16,NVFP4,NVFP4,11.9853,11.9853,Emulator
+o_proj,output projection,4096,4096,16,BF16,BF16,0.0979,0.0979,Emulator
+o_proj,output projection,4096,4096,16,INT8,INT8,0.6454,0.6454,Emulator
+o_proj,output projection,4096,4096,16,MXINT8,MXINT8,0.4685,0.4685,Emulator
+o_proj,output projection,4096,4096,16,E4M3,MXFP8-E4M3,1.9035,1.9035,Emulator
+o_proj,output projection,4096,4096,16,E5M2,MXFP8-E5M2,3.1986,3.1986,Emulator
+o_proj,output projection,4096,4096,16,E2M3,MXFP6-E2M3,1.6685,1.6685,Emulator
+o_proj,output projection,4096,4096,16,E3M2,MXFP6-E3M2,3.1981,3.1981,Emulator
+o_proj,output projection,4096,4096,16,E2M1,MXFP4-E2M1,8.1325,8.1325,Emulator
+o_proj,output projection,4096,4096,16,NVFP4,NVFP4,4.943,4.943,Emulator
+gate_proj,FFN gate projection,14336,4096,16,BF16,BF16,0.1162,0.1162,Emulator
+gate_proj,FFN gate projection,14336,4096,16,INT8,INT8,0.708,0.708,Emulator
+gate_proj,FFN gate projection,14336,4096,16,MXINT8,MXINT8,0.6091,0.6091,Emulator
+gate_proj,FFN gate projection,14336,4096,16,E4M3,MXFP8-E4M3,2.2295,2.2295,Emulator
+gate_proj,FFN gate projection,14336,4096,16,E5M2,MXFP8-E5M2,3.9124,3.9124,Emulator
+gate_proj,FFN gate projection,14336,4096,16,E2M3,MXFP6-E2M3,2.0236,2.0236,Emulator
+gate_proj,FFN gate projection,14336,4096,16,E3M2,MXFP6-E3M2,3.9122,3.9122,Emulator
+gate_proj,FFN gate projection,14336,4096,16,E2M1,MXFP4-E2M1,8.6652,8.6652,Emulator
+gate_proj,FFN gate projection,14336,4096,16,NVFP4,NVFP4,6.6115,6.6115,Emulator
+up_proj,FFN up projection,14336,4096,16,BF16,BF16,0.1365,0.1365,Emulator
+up_proj,FFN up projection,14336,4096,16,INT8,INT8,0.8034,0.8034,Emulator
+up_proj,FFN up projection,14336,4096,16,MXINT8,MXINT8,0.7097,0.7097,Emulator
+up_proj,FFN up projection,14336,4096,16,E4M3,MXFP8-E4M3,2.5842,2.5842,Emulator
+up_proj,FFN up projection,14336,4096,16,E5M2,MXFP8-E5M2,4.5303,4.5303,Emulator
+up_proj,FFN up projection,14336,4096,16,E2M3,MXFP6-E2M3,2.3723,2.3723,Emulator
+up_proj,FFN up projection,14336,4096,16,E3M2,MXFP6-E3M2,4.5305,4.5305,Emulator
+up_proj,FFN up projection,14336,4096,16,E2M1,MXFP4-E2M1,9.8979,9.8979,Emulator
+up_proj,FFN up projection,14336,4096,16,NVFP4,NVFP4,7.8088,7.8088,Emulator
+down_proj,FFN down projection,4096,14336,16,BF16,BF16,0.0968,0.0968,Emulator
+down_proj,FFN down projection,4096,14336,16,INT8,INT8,0.7925,0.7925,Emulator
+down_proj,FFN down projection,4096,14336,16,MXINT8,MXINT8,0.626,0.626,Emulator
+down_proj,FFN down projection,4096,14336,16,E4M3,MXFP8-E4M3,3.0578,3.0578,Emulator
+down_proj,FFN down projection,4096,14336,16,E5M2,MXFP8-E5M2,5.1818,5.1818,Emulator
+down_proj,FFN down projection,4096,14336,16,E2M3,MXFP6-E2M3,2.9475,2.9475,Emulator
+down_proj,FFN down projection,4096,14336,16,E3M2,MXFP6-E3M2,5.1822,5.1822,Emulator
+down_proj,FFN down projection,4096,14336,16,E2M1,MXFP4-E2M1,10.4008,10.4008,Emulator
+down_proj,FFN down projection,4096,14336,16,NVFP4,NVFP4,3.8935,3.8935,Emulator

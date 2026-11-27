@@ -1,0 +1,44 @@
+{
+  "device": "ndp_pim_lpddr5_aim",
+  "config": "src/AiMulator/configs/ndp_pim_lpddr5_aim.yaml",
+  "config_sha256": "8d244c7b414f8a9940b967b5523d1a6f2635cce7b464d0475f8cea6d21d36fef",
+  "mapper": "ChRaBaRoCo",
+  "org": {
+    "channel": 16,
+    "rank": 1,
+    "bankgroup": 4,
+    "bank": 4,
+    "row": 131072,
+    "column": 1024,
+    "dq": 16,
+    "channel_width": 16,
+    "density": 32768,
+    "prefetch_size": 16
+  },
+  "address_bits": 36,
+  "field_bits": {
+    "offset": 5,
+    "column": 6,
+    "row": 17,
+    "bank": 2,
+    "bankgroup": 2,
+    "rank": 0,
+    "channel": 4
+  },
+  "field_starts": {
+    "offset": 0,
+    "column": 5,
+    "row": 11,
+    "bank": 28,
+    "bankgroup": 30,
+    "rank": 32,
+    "channel": 32
+  },
+  "access_bytes": 32,
+  "columns_per_row": 64,
+  "row_bytes": 2048,
+  "capacity_bytes": 68719476736,
+  "tCK_ps": 1250,
+  "element_bits": 16,
+  "lanes": 16
+}

@@ -1,0 +1,730 @@
+{
+  "BF16": {
+    "label": "BF16",
+    "dataset": "BIGANN (N=10,000, dim=128, Q=100)",
+    "cycles_per_batch": 64,
+    "records": [
+      {
+        "ef_search": 10,
+        "recall_at_1": 0.93,
+        "recall_at_10": 0.866,
+        "recall_at_10_exact": 0.869,
+        "distances_per_query": 340.96,
+        "batches_per_query": 13.94,
+        "expansions_per_query": 0.73,
+        "cycles_per_query": 903.84,
+        "qps": 1106390.5115949726,
+        "same_results_with_exact": 0.984
+      },
+      {
+        "ef_search": 16,
+        "recall_at_1": 0.97,
+        "recall_at_10": 0.93,
+        "recall_at_10_exact": 0.935,
+        "distances_per_query": 421.78,
+        "batches_per_query": 16.04,
+        "expansions_per_query": 0.89,
+        "cycles_per_query": 1040.8,
+        "qps": 960799.3850883936,
+        "same_results_with_exact": 0.984
+      },
+      {
+        "ef_search": 32,
+        "recall_at_1": 0.97,
+        "recall_at_10": 0.963,
+        "recall_at_10_exact": 0.976,
+        "distances_per_query": 607.62,
+        "batches_per_query": 23.28,
+        "expansions_per_query": 1.5,
+        "cycles_per_query": 1513.92,
+        "qps": 660536.8843796237,
+        "same_results_with_exact": 0.985
+      },
+      {
+        "ef_search": 64,
+        "recall_at_1": 0.99,
+        "recall_at_10": 0.982,
+        "recall_at_10_exact": 0.995,
+        "distances_per_query": 911.06,
+        "batches_per_query": 32.88,
+        "expansions_per_query": 2.69,
+        "cycles_per_query": 2147.36,
+        "qps": 465688.10073764995,
+        "same_results_with_exact": 0.985
+      },
+      {
+        "ef_search": 128,
+        "recall_at_1": 0.99,
+        "recall_at_10": 0.986,
+        "recall_at_10_exact": 1.0,
+        "distances_per_query": 1388.64,
+        "batches_per_query": 51.0,
+        "expansions_per_query": 5.07,
+        "cycles_per_query": 3345.12,
+        "qps": 298942.9377720381,
+        "same_results_with_exact": 0.986
+      },
+      {
+        "ef_search": 256,
+        "recall_at_1": 0.99,
+        "recall_at_10": 0.986,
+        "recall_at_10_exact": 1.0,
+        "distances_per_query": 2117.48,
+        "batches_per_query": 78.49,
+        "expansions_per_query": 9.45,
+        "cycles_per_query": 5174.56,
+        "qps": 193253.14616121948,
+        "same_results_with_exact": 0.986
+      },
+      {
+        "ef_search": 512,
+        "recall_at_1": 0.99,
+        "recall_at_10": 0.986,
+        "recall_at_10_exact": 1.0,
+        "distances_per_query": 3219.7,
+        "batches_per_query": 118.83,
+        "expansions_per_query": 17.73,
+        "cycles_per_query": 7888.8,
+        "qps": 126761.99168441334,
+        "same_results_with_exact": 0.986
+      }
+    ]
+  },
+  "MXINT8": {
+    "label": "MXINT8",
+    "dataset": "BIGANN (N=10,000, dim=128, Q=100)",
+    "cycles_per_batch": 48,
+    "records": [
+      {
+        "ef_search": 10,
+        "recall_at_1": 0.9,
+        "recall_at_10": 0.862,
+        "recall_at_10_exact": 0.869,
+        "distances_per_query": 340.55,
+        "batches_per_query": 13.67,
+        "expansions_per_query": 0.72,
+        "cycles_per_query": 667.68,
+        "qps": 1497723.4603402829,
+        "same_results_with_exact": 0.962
+      },
+      {
+        "ef_search": 16,
+        "recall_at_1": 0.94,
+        "recall_at_10": 0.922,
+        "recall_at_10_exact": 0.935,
+        "distances_per_query": 422.47,
+        "batches_per_query": 15.95,
+        "expansions_per_query": 0.89,
+        "cycles_per_query": 779.84,
+        "qps": 1282314.3208863356,
+        "same_results_with_exact": 0.975
+      },
+      {
+        "ef_search": 32,
+        "recall_at_1": 0.94,
+        "recall_at_10": 0.959,
+        "recall_at_10_exact": 0.976,
+        "distances_per_query": 607.28,
+        "batches_per_query": 22.97,
+        "expansions_per_query": 1.49,
+        "cycles_per_query": 1126.4,
+        "qps": 887784.0909090908,
+        "same_results_with_exact": 0.98
+      },
+      {
+        "ef_search": 64,
+        "recall_at_1": 0.96,
+        "recall_at_10": 0.977,
+        "recall_at_10_exact": 0.995,
+        "distances_per_query": 910.59,
+        "batches_per_query": 32.75,
+        "expansions_per_query": 2.69,
+        "cycles_per_query": 1615.04,
+        "qps": 619179.7107192392,
+        "same_results_with_exact": 0.982
+      },
+      {
+        "ef_search": 128,
+        "recall_at_1": 0.96,
+        "recall_at_10": 0.981,
+        "recall_at_10_exact": 1.0,
+        "distances_per_query": 1389.14,
+        "batches_per_query": 51.24,
+        "expansions_per_query": 5.05,
+        "cycles_per_query": 2540.32,
+        "qps": 393651.19355041883,
+        "same_results_with_exact": 0.981
+      },
+      {
+        "ef_search": 256,
+        "recall_at_1": 0.96,
+        "recall_at_10": 0.981,
+        "recall_at_10_exact": 1.0,
+        "distances_per_query": 2118.45,
+        "batches_per_query": 78.26,
+        "expansions_per_query": 9.44,
+        "cycles_per_query": 3907.52,
+        "qps": 255916.7963311768,
+        "same_results_with_exact": 0.981
+      },
+      {
+        "ef_search": 512,
+        "recall_at_1": 0.96,
+        "recall_at_10": 0.981,
+        "recall_at_10_exact": 1.0,
+        "distances_per_query": 3221.56,
+        "batches_per_query": 118.84,
+        "expansions_per_query": 17.67,
+        "cycles_per_query": 5987.04,
+        "qps": 167027.4459499185,
+        "same_results_with_exact": 0.981
+      }
+    ]
+  },
+  "E4M3": {
+    "label": "MXFP8-E4M3",
+    "dataset": "BIGANN (N=10,000, dim=128, Q=100)",
+    "cycles_per_batch": 48,
+    "records": [
+      {
+        "ef_search": 10,
+        "recall_at_1": 0.79,
+        "recall_at_10": 0.806,
+        "recall_at_10_exact": 0.869,
+        "distances_per_query": 339.07,
+        "batches_per_query": 12.68,
+        "expansions_per_query": 0.68,
+        "cycles_per_query": 619.52,
+        "qps": 1614152.8925619835,
+        "same_results_with_exact": 0.86
+      },
+      {
+        "ef_search": 16,
+        "recall_at_1": 0.77,
+        "recall_at_10": 0.86,
+        "recall_at_10_exact": 0.935,
+        "distances_per_query": 427.71,
+        "batches_per_query": 17.06,
+        "expansions_per_query": 0.95,
+        "cycles_per_query": 834.08,
+        "qps": 1198925.762516785,
+        "same_results_with_exact": 0.875
+      },
+      {
+        "ef_search": 32,
+        "recall_at_1": 0.78,
+        "recall_at_10": 0.875,
+        "recall_at_10_exact": 0.976,
+        "distances_per_query": 612.41,
+        "batches_per_query": 23.24,
+        "expansions_per_query": 1.52,
+        "cycles_per_query": 1139.84,
+        "qps": 877316.114542392,
+        "same_results_with_exact": 0.886
+      },
+      {
+        "ef_search": 64,
+        "recall_at_1": 0.79,
+        "recall_at_10": 0.884,
+        "recall_at_10_exact": 0.995,
+        "distances_per_query": 919.13,
+        "batches_per_query": 33.68,
+        "expansions_per_query": 2.72,
+        "cycles_per_query": 1660.16,
+        "qps": 602351.5805705474,
+        "same_results_with_exact": 0.886
+      },
+      {
+        "ef_search": 128,
+        "recall_at_1": 0.79,
+        "recall_at_10": 0.885,
+        "recall_at_10_exact": 1.0,
+        "distances_per_query": 1407.57,
+        "batches_per_query": 52.75,
+        "expansions_per_query": 5.09,
+        "cycles_per_query": 2613.44,
+        "qps": 382637.4433696584,
+        "same_results_with_exact": 0.885
+      },
+      {
+        "ef_search": 256,
+        "recall_at_1": 0.79,
+        "recall_at_10": 0.884,
+        "recall_at_10_exact": 1.0,
+        "distances_per_query": 2149.6,
+        "batches_per_query": 79.75,
+        "expansions_per_query": 9.46,
+        "cycles_per_query": 3979.36,
+        "qps": 251296.6909251739,
+        "same_results_with_exact": 0.884
+      },
+      {
+        "ef_search": 512,
+        "recall_at_1": 0.79,
+        "recall_at_10": 0.884,
+        "recall_at_10_exact": 1.0,
+        "distances_per_query": 3268.83,
+        "batches_per_query": 121.39,
+        "expansions_per_query": 17.65,
+        "cycles_per_query": 6109.12,
+        "qps": 163689.69671572992,
+        "same_results_with_exact": 0.884
+      }
+    ]
+  },
+  "E5M2": {
+    "label": "MXFP8-E5M2",
+    "dataset": "BIGANN (N=10,000, dim=128, Q=100)",
+    "cycles_per_batch": 48,
+    "records": [
+      {
+        "ef_search": 10,
+        "recall_at_1": 0.73,
+        "recall_at_10": 0.787,
+        "recall_at_10_exact": 0.869,
+        "distances_per_query": 340.78,
+        "batches_per_query": 13.1,
+        "expansions_per_query": 0.71,
+        "cycles_per_query": 640.16,
+        "qps": 1562109.4726318421,
+        "same_results_with_exact": 0.836
+      },
+      {
+        "ef_search": 16,
+        "recall_at_1": 0.76,
+        "recall_at_10": 0.836,
+        "recall_at_10_exact": 0.935,
+        "distances_per_query": 425.95,
+        "batches_per_query": 15.5,
+        "expansions_per_query": 0.88,
+        "cycles_per_query": 758.08,
+        "qps": 1319121.9924018572,
+        "same_results_with_exact": 0.853
+      },
+      {
+        "ef_search": 32,
+        "recall_at_1": 0.76,
+        "recall_at_10": 0.852,
+        "recall_at_10_exact": 0.976,
+        "distances_per_query": 614.43,
+        "batches_per_query": 23.21,
+        "expansions_per_query": 1.48,
+        "cycles_per_query": 1137.76,
+        "qps": 878919.9831247363,
+        "same_results_with_exact": 0.862
+      },
+      {
+        "ef_search": 64,
+        "recall_at_1": 0.77,
+        "recall_at_10": 0.861,
+        "recall_at_10_exact": 0.995,
+        "distances_per_query": 918.11,
+        "batches_per_query": 32.62,
+        "expansions_per_query": 2.68,
+        "cycles_per_query": 1608.64,
+        "qps": 621643.1271135866,
+        "same_results_with_exact": 0.862
+      },
+      {
+        "ef_search": 128,
+        "recall_at_1": 0.77,
+        "recall_at_10": 0.861,
+        "recall_at_10_exact": 1.0,
+        "distances_per_query": 1410.17,
+        "batches_per_query": 51.62,
+        "expansions_per_query": 5.06,
+        "cycles_per_query": 2558.72,
+        "qps": 390820.4102051026,
+        "same_results_with_exact": 0.861
+      },
+      {
+        "ef_search": 256,
+        "recall_at_1": 0.77,
+        "recall_at_10": 0.861,
+        "recall_at_10_exact": 1.0,
+        "distances_per_query": 2157.43,
+        "batches_per_query": 79.22,
+        "expansions_per_query": 9.46,
+        "cycles_per_query": 3953.92,
+        "qps": 252913.5642602784,
+        "same_results_with_exact": 0.861
+      },
+      {
+        "ef_search": 512,
+        "recall_at_1": 0.77,
+        "recall_at_10": 0.861,
+        "recall_at_10_exact": 1.0,
+        "distances_per_query": 3267.41,
+        "batches_per_query": 121.48,
+        "expansions_per_query": 17.64,
+        "cycles_per_query": 6113.28,
+        "qps": 163578.3082077052,
+        "same_results_with_exact": 0.861
+      }
+    ]
+  },
+  "E2M3": {
+    "label": "MXFP6-E2M3",
+    "dataset": "BIGANN (N=10,000, dim=128, Q=100)",
+    "cycles_per_batch": 44,
+    "records": [
+      {
+        "ef_search": 10,
+        "recall_at_1": 0.82,
+        "recall_at_10": 0.832,
+        "recall_at_10_exact": 0.869,
+        "distances_per_query": 340.06,
+        "batches_per_query": 12.97,
+        "expansions_per_query": 0.71,
+        "cycles_per_query": 582.04,
+        "qps": 1718094.9762902895,
+        "same_results_with_exact": 0.897
+      },
+      {
+        "ef_search": 16,
+        "recall_at_1": 0.82,
+        "recall_at_10": 0.883,
+        "recall_at_10_exact": 0.935,
+        "distances_per_query": 423.26,
+        "batches_per_query": 16.19,
+        "expansions_per_query": 0.92,
+        "cycles_per_query": 727.08,
+        "qps": 1375364.47158497,
+        "same_results_with_exact": 0.912
+      },
+      {
+        "ef_search": 32,
+        "recall_at_1": 0.84,
+        "recall_at_10": 0.91,
+        "recall_at_10_exact": 0.976,
+        "distances_per_query": 612.3,
+        "batches_per_query": 23.0,
+        "expansions_per_query": 1.49,
+        "cycles_per_query": 1035.84,
+        "qps": 965400.061785604,
+        "same_results_with_exact": 0.913
+      },
+      {
+        "ef_search": 64,
+        "recall_at_1": 0.85,
+        "recall_at_10": 0.913,
+        "recall_at_10_exact": 0.995,
+        "distances_per_query": 912.5,
+        "batches_per_query": 32.97,
+        "expansions_per_query": 2.67,
+        "cycles_per_query": 1493.4,
+        "qps": 669612.9637069773,
+        "same_results_with_exact": 0.914
+      },
+      {
+        "ef_search": 128,
+        "recall_at_1": 0.85,
+        "recall_at_10": 0.915,
+        "recall_at_10_exact": 1.0,
+        "distances_per_query": 1395.57,
+        "batches_per_query": 51.42,
+        "expansions_per_query": 5.03,
+        "cycles_per_query": 2342.96,
+        "qps": 426810.5302694028,
+        "same_results_with_exact": 0.915
+      },
+      {
+        "ef_search": 256,
+        "recall_at_1": 0.85,
+        "recall_at_10": 0.915,
+        "recall_at_10_exact": 1.0,
+        "distances_per_query": 2133.16,
+        "batches_per_query": 78.74,
+        "expansions_per_query": 9.48,
+        "cycles_per_query": 3616.24,
+        "qps": 276530.3187841515,
+        "same_results_with_exact": 0.915
+      },
+      {
+        "ef_search": 512,
+        "recall_at_1": 0.85,
+        "recall_at_10": 0.915,
+        "recall_at_10_exact": 1.0,
+        "distances_per_query": 3238.52,
+        "batches_per_query": 119.7,
+        "expansions_per_query": 17.68,
+        "cycles_per_query": 5549.68,
+        "qps": 180190.5695463522,
+        "same_results_with_exact": 0.915
+      }
+    ]
+  },
+  "E3M2": {
+    "label": "MXFP6-E3M2",
+    "dataset": "BIGANN (N=10,000, dim=128, Q=100)",
+    "cycles_per_batch": 44,
+    "records": [
+      {
+        "ef_search": 10,
+        "recall_at_1": 0.73,
+        "recall_at_10": 0.787,
+        "recall_at_10_exact": 0.869,
+        "distances_per_query": 340.78,
+        "batches_per_query": 13.1,
+        "expansions_per_query": 0.71,
+        "cycles_per_query": 587.76,
+        "qps": 1701374.7107662992,
+        "same_results_with_exact": 0.836
+      },
+      {
+        "ef_search": 16,
+        "recall_at_1": 0.76,
+        "recall_at_10": 0.836,
+        "recall_at_10_exact": 0.935,
+        "distances_per_query": 425.95,
+        "batches_per_query": 15.5,
+        "expansions_per_query": 0.88,
+        "cycles_per_query": 696.08,
+        "qps": 1436616.4808642685,
+        "same_results_with_exact": 0.853
+      },
+      {
+        "ef_search": 32,
+        "recall_at_1": 0.76,
+        "recall_at_10": 0.852,
+        "recall_at_10_exact": 0.976,
+        "distances_per_query": 614.43,
+        "batches_per_query": 23.21,
+        "expansions_per_query": 1.48,
+        "cycles_per_query": 1044.92,
+        "qps": 957011.0630478888,
+        "same_results_with_exact": 0.862
+      },
+      {
+        "ef_search": 64,
+        "recall_at_1": 0.77,
+        "recall_at_10": 0.861,
+        "recall_at_10_exact": 0.995,
+        "distances_per_query": 918.11,
+        "batches_per_query": 32.62,
+        "expansions_per_query": 2.68,
+        "cycles_per_query": 1478.16,
+        "qps": 676516.7505547437,
+        "same_results_with_exact": 0.862
+      },
+      {
+        "ef_search": 128,
+        "recall_at_1": 0.77,
+        "recall_at_10": 0.861,
+        "recall_at_10_exact": 1.0,
+        "distances_per_query": 1410.17,
+        "batches_per_query": 51.62,
+        "expansions_per_query": 5.06,
+        "cycles_per_query": 2352.24,
+        "qps": 425126.6877529504,
+        "same_results_with_exact": 0.861
+      },
+      {
+        "ef_search": 256,
+        "recall_at_1": 0.77,
+        "recall_at_10": 0.861,
+        "recall_at_10_exact": 1.0,
+        "distances_per_query": 2157.43,
+        "batches_per_query": 79.22,
+        "expansions_per_query": 9.46,
+        "cycles_per_query": 3637.04,
+        "qps": 274948.85951213073,
+        "same_results_with_exact": 0.861
+      },
+      {
+        "ef_search": 512,
+        "recall_at_1": 0.77,
+        "recall_at_10": 0.861,
+        "recall_at_10_exact": 1.0,
+        "distances_per_query": 3267.41,
+        "batches_per_query": 121.48,
+        "expansions_per_query": 17.64,
+        "cycles_per_query": 5627.36,
+        "qps": 177703.22140399762,
+        "same_results_with_exact": 0.861
+      }
+    ]
+  },
+  "E2M1": {
+    "label": "MXFP4-E2M1",
+    "dataset": "BIGANN (N=10,000, dim=128, Q=100)",
+    "cycles_per_batch": 40,
+    "records": [
+      {
+        "ef_search": 10,
+        "recall_at_1": 0.57,
+        "recall_at_10": 0.655,
+        "recall_at_10_exact": 0.869,
+        "distances_per_query": 352.91,
+        "batches_per_query": 13.66,
+        "expansions_per_query": 0.7,
+        "cycles_per_query": 557.6,
+        "qps": 1793400.286944046,
+        "same_results_with_exact": 0.654
+      },
+      {
+        "ef_search": 16,
+        "recall_at_1": 0.57,
+        "recall_at_10": 0.681,
+        "recall_at_10_exact": 0.935,
+        "distances_per_query": 437.77,
+        "batches_per_query": 16.5,
+        "expansions_per_query": 0.9,
+        "cycles_per_query": 674.4,
+        "qps": 1482799.5255041518,
+        "same_results_with_exact": 0.687
+      },
+      {
+        "ef_search": 32,
+        "recall_at_1": 0.57,
+        "recall_at_10": 0.693,
+        "recall_at_10_exact": 0.976,
+        "distances_per_query": 626.65,
+        "batches_per_query": 23.77,
+        "expansions_per_query": 1.48,
+        "cycles_per_query": 974.48,
+        "qps": 1026188.3260816025,
+        "same_results_with_exact": 0.696
+      },
+      {
+        "ef_search": 64,
+        "recall_at_1": 0.57,
+        "recall_at_10": 0.699,
+        "recall_at_10_exact": 0.995,
+        "distances_per_query": 946.1,
+        "batches_per_query": 35.02,
+        "expansions_per_query": 2.7,
+        "cycles_per_query": 1444.0,
+        "qps": 692520.7756232687,
+        "same_results_with_exact": 0.701
+      },
+      {
+        "ef_search": 128,
+        "recall_at_1": 0.57,
+        "recall_at_10": 0.697,
+        "recall_at_10_exact": 1.0,
+        "distances_per_query": 1458.95,
+        "batches_per_query": 55.91,
+        "expansions_per_query": 5.12,
+        "cycles_per_query": 2318.32,
+        "qps": 431346.8373649884,
+        "same_results_with_exact": 0.697
+      },
+      {
+        "ef_search": 256,
+        "recall_at_1": 0.57,
+        "recall_at_10": 0.697,
+        "recall_at_10_exact": 1.0,
+        "distances_per_query": 2247.68,
+        "batches_per_query": 85.92,
+        "expansions_per_query": 9.57,
+        "cycles_per_query": 3589.92,
+        "qps": 278557.7394482328,
+        "same_results_with_exact": 0.697
+      },
+      {
+        "ef_search": 512,
+        "recall_at_1": 0.57,
+        "recall_at_10": 0.698,
+        "recall_at_10_exact": 1.0,
+        "distances_per_query": 3429.27,
+        "batches_per_query": 132.18,
+        "expansions_per_query": 17.95,
+        "cycles_per_query": 5574.4,
+        "qps": 179391.5040183697,
+        "same_results_with_exact": 0.698
+      }
+    ]
+  },
+  "NVFP4": {
+    "label": "NVFP4",
+    "dataset": "BIGANN (N=10,000, dim=128, Q=100)",
+    "cycles_per_batch": 40,
+    "records": [
+      {
+        "ef_search": 10,
+        "recall_at_1": 0.71,
+        "recall_at_10": 0.778,
+        "recall_at_10_exact": 0.869,
+        "distances_per_query": 339.39,
+        "batches_per_query": 11.88,
+        "expansions_per_query": 0.63,
+        "cycles_per_query": 485.28,
+        "qps": 2060666.0072535444,
+        "same_results_with_exact": 0.825
+      },
+      {
+        "ef_search": 16,
+        "recall_at_1": 0.68,
+        "recall_at_10": 0.801,
+        "recall_at_10_exact": 0.935,
+        "distances_per_query": 423.85,
+        "batches_per_query": 15.42,
+        "expansions_per_query": 0.86,
+        "cycles_per_query": 630.56,
+        "qps": 1585891.9056077139,
+        "same_results_with_exact": 0.827
+      },
+      {
+        "ef_search": 32,
+        "recall_at_1": 0.68,
+        "recall_at_10": 0.827,
+        "recall_at_10_exact": 0.976,
+        "distances_per_query": 609.39,
+        "batches_per_query": 22.79,
+        "expansions_per_query": 1.48,
+        "cycles_per_query": 935.28,
+        "qps": 1069198.5287828245,
+        "same_results_with_exact": 0.831
+      },
+      {
+        "ef_search": 64,
+        "recall_at_1": 0.68,
+        "recall_at_10": 0.831,
+        "recall_at_10_exact": 0.995,
+        "distances_per_query": 912.64,
+        "batches_per_query": 32.18,
+        "expansions_per_query": 2.67,
+        "cycles_per_query": 1329.92,
+        "qps": 751924.9278152069,
+        "same_results_with_exact": 0.832
+      },
+      {
+        "ef_search": 128,
+        "recall_at_1": 0.68,
+        "recall_at_10": 0.834,
+        "recall_at_10_exact": 1.0,
+        "distances_per_query": 1401.95,
+        "batches_per_query": 50.77,
+        "expansions_per_query": 5.02,
+        "cycles_per_query": 2111.12,
+        "qps": 473682.2160748797,
+        "same_results_with_exact": 0.834
+      },
+      {
+        "ef_search": 256,
+        "recall_at_1": 0.68,
+        "recall_at_10": 0.834,
+        "recall_at_10_exact": 1.0,
+        "distances_per_query": 2146.11,
+        "batches_per_query": 77.81,
+        "expansions_per_query": 9.35,
+        "cycles_per_query": 3262.0,
+        "qps": 306560.39239730226,
+        "same_results_with_exact": 0.834
+      },
+      {
+        "ef_search": 512,
+        "recall_at_1": 0.68,
+        "recall_at_10": 0.834,
+        "recall_at_10_exact": 1.0,
+        "distances_per_query": 3248.43,
+        "batches_per_query": 118.76,
+        "expansions_per_query": 17.52,
+        "cycles_per_query": 5030.72,
+        "qps": 198778.7036448063,
+        "same_results_with_exact": 0.834
+      }
+    ]
+  }
+}

@@ -1,0 +1,622 @@
+{
+  "passkey_retrieval": {
+    "BF16": {
+      "2048": {
+        "budget_16": {
+          "passkey_accuracy": 8.0,
+          "page_agreement": 0.995,
+          "score_relative_error": 0.00021260605717543513
+        },
+        "budget_32": {
+          "passkey_accuracy": 14.000000000000002,
+          "page_agreement": 0.9975,
+          "score_relative_error": 0.00021260605717543513
+        },
+        "budget_64": {
+          "passkey_accuracy": 38.0,
+          "page_agreement": 0.999375,
+          "score_relative_error": 0.00021260605717543513
+        }
+      },
+      "4096": {
+        "budget_16": {
+          "passkey_accuracy": 2.0,
+          "page_agreement": 0.9925,
+          "score_relative_error": 0.0001997834478970617
+        },
+        "budget_32": {
+          "passkey_accuracy": 2.0,
+          "page_agreement": 0.996875,
+          "score_relative_error": 0.0001997834478970617
+        },
+        "budget_64": {
+          "passkey_accuracy": 8.0,
+          "page_agreement": 0.995,
+          "score_relative_error": 0.0001997834478970617
+        }
+      },
+      "8192": {
+        "budget_16": {
+          "passkey_accuracy": 2.0,
+          "page_agreement": 0.995,
+          "score_relative_error": 0.00021717282652389258
+        },
+        "budget_32": {
+          "passkey_accuracy": 4.0,
+          "page_agreement": 0.995625,
+          "score_relative_error": 0.00021717282652389258
+        },
+        "budget_64": {
+          "passkey_accuracy": 6.0,
+          "page_agreement": 0.996875,
+          "score_relative_error": 0.00021717282652389258
+        }
+      }
+    },
+    "MXINT8": {
+      "2048": {
+        "budget_16": {
+          "passkey_accuracy": 8.0,
+          "page_agreement": 0.9825,
+          "score_relative_error": 0.0008990854839794338
+        },
+        "budget_32": {
+          "passkey_accuracy": 14.000000000000002,
+          "page_agreement": 0.99,
+          "score_relative_error": 0.0008990854839794338
+        },
+        "budget_64": {
+          "passkey_accuracy": 38.0,
+          "page_agreement": 0.991875,
+          "score_relative_error": 0.0008990854839794338
+        }
+      },
+      "4096": {
+        "budget_16": {
+          "passkey_accuracy": 2.0,
+          "page_agreement": 0.98125,
+          "score_relative_error": 0.0008136603864841163
+        },
+        "budget_32": {
+          "passkey_accuracy": 2.0,
+          "page_agreement": 0.98625,
+          "score_relative_error": 0.0008136603864841163
+        },
+        "budget_64": {
+          "passkey_accuracy": 8.0,
+          "page_agreement": 0.985625,
+          "score_relative_error": 0.0008136603864841163
+        }
+      },
+      "8192": {
+        "budget_16": {
+          "passkey_accuracy": 2.0,
+          "page_agreement": 0.98625,
+          "score_relative_error": 0.0009494309197179973
+        },
+        "budget_32": {
+          "passkey_accuracy": 4.0,
+          "page_agreement": 0.984375,
+          "score_relative_error": 0.0009494309197179973
+        },
+        "budget_64": {
+          "passkey_accuracy": 6.0,
+          "page_agreement": 0.9828125,
+          "score_relative_error": 0.0009494309197179973
+        }
+      }
+    },
+    "E4M3": {
+      "2048": {
+        "budget_16": {
+          "passkey_accuracy": 8.0,
+          "page_agreement": 0.92375,
+          "score_relative_error": 0.005229060538113117
+        },
+        "budget_32": {
+          "passkey_accuracy": 12.0,
+          "page_agreement": 0.948125,
+          "score_relative_error": 0.005229060538113117
+        },
+        "budget_64": {
+          "passkey_accuracy": 38.0,
+          "page_agreement": 0.961875,
+          "score_relative_error": 0.005229060538113117
+        }
+      },
+      "4096": {
+        "budget_16": {
+          "passkey_accuracy": 2.0,
+          "page_agreement": 0.91375,
+          "score_relative_error": 0.005541617050766945
+        },
+        "budget_32": {
+          "passkey_accuracy": 2.0,
+          "page_agreement": 0.924375,
+          "score_relative_error": 0.005541617050766945
+        },
+        "budget_64": {
+          "passkey_accuracy": 8.0,
+          "page_agreement": 0.943125,
+          "score_relative_error": 0.005541617050766945
+        }
+      },
+      "8192": {
+        "budget_16": {
+          "passkey_accuracy": 2.0,
+          "page_agreement": 0.89875,
+          "score_relative_error": 0.005643237382173538
+        },
+        "budget_32": {
+          "passkey_accuracy": 4.0,
+          "page_agreement": 0.91,
+          "score_relative_error": 0.005643237382173538
+        },
+        "budget_64": {
+          "passkey_accuracy": 6.0,
+          "page_agreement": 0.925625,
+          "score_relative_error": 0.005643237382173538
+        }
+      }
+    },
+    "E5M2": {
+      "2048": {
+        "budget_16": {
+          "passkey_accuracy": 8.0,
+          "page_agreement": 0.87,
+          "score_relative_error": 0.009146148338913918
+        },
+        "budget_32": {
+          "passkey_accuracy": 16.0,
+          "page_agreement": 0.905625,
+          "score_relative_error": 0.009146148338913918
+        },
+        "budget_64": {
+          "passkey_accuracy": 38.0,
+          "page_agreement": 0.9384375,
+          "score_relative_error": 0.009146148338913918
+        }
+      },
+      "4096": {
+        "budget_16": {
+          "passkey_accuracy": 2.0,
+          "page_agreement": 0.84875,
+          "score_relative_error": 0.010238565504550934
+        },
+        "budget_32": {
+          "passkey_accuracy": 2.0,
+          "page_agreement": 0.885,
+          "score_relative_error": 0.010238565504550934
+        },
+        "budget_64": {
+          "passkey_accuracy": 6.0,
+          "page_agreement": 0.9053125,
+          "score_relative_error": 0.010238565504550934
+        }
+      },
+      "8192": {
+        "budget_16": {
+          "passkey_accuracy": 4.0,
+          "page_agreement": 0.85,
+          "score_relative_error": 0.008754662238061428
+        },
+        "budget_32": {
+          "passkey_accuracy": 4.0,
+          "page_agreement": 0.8575,
+          "score_relative_error": 0.008754662238061428
+        },
+        "budget_64": {
+          "passkey_accuracy": 6.0,
+          "page_agreement": 0.87125,
+          "score_relative_error": 0.008754662238061428
+        }
+      }
+    },
+    "E2M3": {
+      "2048": {
+        "budget_16": {
+          "passkey_accuracy": 8.0,
+          "page_agreement": 0.93125,
+          "score_relative_error": 0.003845996456220746
+        },
+        "budget_32": {
+          "passkey_accuracy": 14.000000000000002,
+          "page_agreement": 0.95875,
+          "score_relative_error": 0.003845996456220746
+        },
+        "budget_64": {
+          "passkey_accuracy": 38.0,
+          "page_agreement": 0.9690625,
+          "score_relative_error": 0.003845996456220746
+        }
+      },
+      "4096": {
+        "budget_16": {
+          "passkey_accuracy": 2.0,
+          "page_agreement": 0.92625,
+          "score_relative_error": 0.003809576854109764
+        },
+        "budget_32": {
+          "passkey_accuracy": 2.0,
+          "page_agreement": 0.94375,
+          "score_relative_error": 0.003809576854109764
+        },
+        "budget_64": {
+          "passkey_accuracy": 8.0,
+          "page_agreement": 0.949375,
+          "score_relative_error": 0.003809576854109764
+        }
+      },
+      "8192": {
+        "budget_16": {
+          "passkey_accuracy": 2.0,
+          "page_agreement": 0.9125,
+          "score_relative_error": 0.004145618993788958
+        },
+        "budget_32": {
+          "passkey_accuracy": 4.0,
+          "page_agreement": 0.92625,
+          "score_relative_error": 0.004145618993788958
+        },
+        "budget_64": {
+          "passkey_accuracy": 6.0,
+          "page_agreement": 0.9378125,
+          "score_relative_error": 0.004145618993788958
+        }
+      }
+    },
+    "E3M2": {
+      "2048": {
+        "budget_16": {
+          "passkey_accuracy": 8.0,
+          "page_agreement": 0.87,
+          "score_relative_error": 0.009153109975159168
+        },
+        "budget_32": {
+          "passkey_accuracy": 16.0,
+          "page_agreement": 0.905,
+          "score_relative_error": 0.009153109975159168
+        },
+        "budget_64": {
+          "passkey_accuracy": 38.0,
+          "page_agreement": 0.9384375,
+          "score_relative_error": 0.009153109975159168
+        }
+      },
+      "4096": {
+        "budget_16": {
+          "passkey_accuracy": 2.0,
+          "page_agreement": 0.84875,
+          "score_relative_error": 0.010239866562187672
+        },
+        "budget_32": {
+          "passkey_accuracy": 2.0,
+          "page_agreement": 0.884375,
+          "score_relative_error": 0.010239866562187672
+        },
+        "budget_64": {
+          "passkey_accuracy": 6.0,
+          "page_agreement": 0.905,
+          "score_relative_error": 0.010239866562187672
+        }
+      },
+      "8192": {
+        "budget_16": {
+          "passkey_accuracy": 4.0,
+          "page_agreement": 0.84875,
+          "score_relative_error": 0.008748913183808327
+        },
+        "budget_32": {
+          "passkey_accuracy": 4.0,
+          "page_agreement": 0.8575,
+          "score_relative_error": 0.008748913183808327
+        },
+        "budget_64": {
+          "passkey_accuracy": 6.0,
+          "page_agreement": 0.8709375,
+          "score_relative_error": 0.008748913183808327
+        }
+      }
+    },
+    "E2M1": {
+      "2048": {
+        "budget_16": {
+          "passkey_accuracy": 12.0,
+          "page_agreement": 0.735,
+          "score_relative_error": 0.033694829791784286
+        },
+        "budget_32": {
+          "passkey_accuracy": 20.0,
+          "page_agreement": 0.795,
+          "score_relative_error": 0.033694829791784286
+        },
+        "budget_64": {
+          "passkey_accuracy": 42.0,
+          "page_agreement": 0.85625,
+          "score_relative_error": 0.033694829791784286
+        }
+      },
+      "4096": {
+        "budget_16": {
+          "passkey_accuracy": 2.0,
+          "page_agreement": 0.6975,
+          "score_relative_error": 0.028139812871813774
+        },
+        "budget_32": {
+          "passkey_accuracy": 2.0,
+          "page_agreement": 0.73625,
+          "score_relative_error": 0.028139812871813774
+        },
+        "budget_64": {
+          "passkey_accuracy": 8.0,
+          "page_agreement": 0.7996875,
+          "score_relative_error": 0.028139812871813774
+        }
+      },
+      "8192": {
+        "budget_16": {
+          "passkey_accuracy": 0.0,
+          "page_agreement": 0.67,
+          "score_relative_error": 0.028843309730291367
+        },
+        "budget_32": {
+          "passkey_accuracy": 2.0,
+          "page_agreement": 0.69125,
+          "score_relative_error": 0.028843309730291367
+        },
+        "budget_64": {
+          "passkey_accuracy": 2.0,
+          "page_agreement": 0.7309375,
+          "score_relative_error": 0.028843309730291367
+        }
+      }
+    },
+    "NVFP4": {
+      "2048": {
+        "budget_16": {
+          "passkey_accuracy": 6.0,
+          "page_agreement": 0.7675,
+          "score_relative_error": 0.022927243262529373
+        },
+        "budget_32": {
+          "passkey_accuracy": 16.0,
+          "page_agreement": 0.835,
+          "score_relative_error": 0.022927243262529373
+        },
+        "budget_64": {
+          "passkey_accuracy": 34.0,
+          "page_agreement": 0.890625,
+          "score_relative_error": 0.022927243262529373
+        }
+      },
+      "4096": {
+        "budget_16": {
+          "passkey_accuracy": 2.0,
+          "page_agreement": 0.7375,
+          "score_relative_error": 0.02269313484430313
+        },
+        "budget_32": {
+          "passkey_accuracy": 4.0,
+          "page_agreement": 0.769375,
+          "score_relative_error": 0.02269313484430313
+        },
+        "budget_64": {
+          "passkey_accuracy": 8.0,
+          "page_agreement": 0.8196875,
+          "score_relative_error": 0.02269313484430313
+        }
+      },
+      "8192": {
+        "budget_16": {
+          "passkey_accuracy": 0.0,
+          "page_agreement": 0.72625,
+          "score_relative_error": 0.020054176449775696
+        },
+        "budget_32": {
+          "passkey_accuracy": 4.0,
+          "page_agreement": 0.73875,
+          "score_relative_error": 0.020054176449775696
+        },
+        "budget_64": {
+          "passkey_accuracy": 6.0,
+          "page_agreement": 0.776875,
+          "score_relative_error": 0.020054176449775696
+        }
+      }
+    }
+  },
+  "perplexity_and_speedup": {
+    "dense": {
+      "context_length": 4096,
+      "dense_ppl": 94.77603108059621,
+      "dense_nll": 4.551516540589817,
+      "dense_cycles": 131072
+    },
+    "profiles": {
+      "BF16": {
+        "budget_16": {
+          "quest_ppl": 9.571423589729692,
+          "delta_ppl": -85.20460749086652,
+          "quest_cycles": 40960,
+          "speedup": 3.2,
+          "sparsity": 93.75
+        },
+        "budget_32": {
+          "quest_ppl": 16.127061576090693,
+          "delta_ppl": -78.64896950450552,
+          "quest_cycles": 49152,
+          "speedup": 2.6666666666666665,
+          "sparsity": 87.5
+        },
+        "budget_64": {
+          "quest_ppl": 28.771149307043434,
+          "delta_ppl": -66.00488177355278,
+          "quest_cycles": 65536,
+          "speedup": 2.0,
+          "sparsity": 75.0
+        }
+      },
+      "MXINT8": {
+        "budget_16": {
+          "quest_ppl": 9.601639531667848,
+          "delta_ppl": -85.17439154892837,
+          "quest_cycles": 32768,
+          "speedup": 4.0,
+          "sparsity": 93.75
+        },
+        "budget_32": {
+          "quest_ppl": 16.125747879960503,
+          "delta_ppl": -78.65028320063571,
+          "quest_cycles": 40960,
+          "speedup": 3.2,
+          "sparsity": 87.5
+        },
+        "budget_64": {
+          "quest_ppl": 28.574710123159473,
+          "delta_ppl": -66.20132095743674,
+          "quest_cycles": 57344,
+          "speedup": 2.2857142857142856,
+          "sparsity": 75.0
+        }
+      },
+      "E4M3": {
+        "budget_16": {
+          "quest_ppl": 9.575894421658129,
+          "delta_ppl": -85.20013665893808,
+          "quest_cycles": 32768,
+          "speedup": 4.0,
+          "sparsity": 93.75
+        },
+        "budget_32": {
+          "quest_ppl": 16.051681980922545,
+          "delta_ppl": -78.72434909967367,
+          "quest_cycles": 40960,
+          "speedup": 3.2,
+          "sparsity": 87.5
+        },
+        "budget_64": {
+          "quest_ppl": 28.522842195692494,
+          "delta_ppl": -66.25318888490372,
+          "quest_cycles": 57344,
+          "speedup": 2.2857142857142856,
+          "sparsity": 75.0
+        }
+      },
+      "E5M2": {
+        "budget_16": {
+          "quest_ppl": 9.673915210467436,
+          "delta_ppl": -85.10211587012877,
+          "quest_cycles": 32768,
+          "speedup": 4.0,
+          "sparsity": 93.75
+        },
+        "budget_32": {
+          "quest_ppl": 16.00844924557624,
+          "delta_ppl": -78.76758183501997,
+          "quest_cycles": 40960,
+          "speedup": 3.2,
+          "sparsity": 87.5
+        },
+        "budget_64": {
+          "quest_ppl": 28.441575328009687,
+          "delta_ppl": -66.33445575258652,
+          "quest_cycles": 57344,
+          "speedup": 2.2857142857142856,
+          "sparsity": 75.0
+        }
+      },
+      "E2M3": {
+        "budget_16": {
+          "quest_ppl": 9.575894421658129,
+          "delta_ppl": -85.20013665893808,
+          "quest_cycles": 30720,
+          "speedup": 4.266666666666667,
+          "sparsity": 93.75
+        },
+        "budget_32": {
+          "quest_ppl": 16.13995509187707,
+          "delta_ppl": -78.63607598871914,
+          "quest_cycles": 38912,
+          "speedup": 3.3684210526315788,
+          "sparsity": 87.5
+        },
+        "budget_64": {
+          "quest_ppl": 28.54685356643376,
+          "delta_ppl": -66.22917751416244,
+          "quest_cycles": 55296,
+          "speedup": 2.3703703703703702,
+          "sparsity": 75.0
+        }
+      },
+      "E3M2": {
+        "budget_16": {
+          "quest_ppl": 9.673915210467436,
+          "delta_ppl": -85.10211587012877,
+          "quest_cycles": 30720,
+          "speedup": 4.266666666666667,
+          "sparsity": 93.75
+        },
+        "budget_32": {
+          "quest_ppl": 16.00844924557624,
+          "delta_ppl": -78.76758183501997,
+          "quest_cycles": 38912,
+          "speedup": 3.3684210526315788,
+          "sparsity": 87.5
+        },
+        "budget_64": {
+          "quest_ppl": 28.441575328009687,
+          "delta_ppl": -66.33445575258652,
+          "quest_cycles": 55296,
+          "speedup": 2.3703703703703702,
+          "sparsity": 75.0
+        }
+      },
+      "E2M1": {
+        "budget_16": {
+          "quest_ppl": 9.549907829235478,
+          "delta_ppl": -85.22612325136073,
+          "quest_cycles": 28672,
+          "speedup": 4.571428571428571,
+          "sparsity": 93.75
+        },
+        "budget_32": {
+          "quest_ppl": 15.474345724548755,
+          "delta_ppl": -79.30168535604746,
+          "quest_cycles": 36864,
+          "speedup": 3.5555555555555554,
+          "sparsity": 87.5
+        },
+        "budget_64": {
+          "quest_ppl": 28.115496274560368,
+          "delta_ppl": -66.66053480603584,
+          "quest_cycles": 53248,
+          "speedup": 2.4615384615384617,
+          "sparsity": 75.0
+        }
+      },
+      "NVFP4": {
+        "budget_16": {
+          "quest_ppl": 9.93018037247611,
+          "delta_ppl": -84.8458507081201,
+          "quest_cycles": 28672,
+          "speedup": 4.571428571428571,
+          "sparsity": 93.75
+        },
+        "budget_32": {
+          "quest_ppl": 16.43669292353,
+          "delta_ppl": -78.33933815706621,
+          "quest_cycles": 36864,
+          "speedup": 3.5555555555555554,
+          "sparsity": 87.5
+        },
+        "budget_64": {
+          "quest_ppl": 28.3565280010665,
+          "delta_ppl": -66.4195030795297,
+          "quest_cycles": 53248,
+          "speedup": 2.4615384615384617,
+          "sparsity": 75.0
+        }
+      }
+    }
+  }
+}

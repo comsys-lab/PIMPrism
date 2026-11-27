@@ -1,0 +1,44 @@
+{
+  "device": "ndp_pim_hbm3_aim",
+  "config": "src/AiMulator/configs/ndp_pim_hbm3_aim.yaml",
+  "config_sha256": "25fd25de641f93eadaee41ab337bcafd8d8007448ad7ab1d3fec7af0048272fe",
+  "mapper": "ChRaBaRoCo",
+  "org": {
+    "channel": 16,
+    "rank": 2,
+    "bankgroup": 4,
+    "bank": 4,
+    "row": 32768,
+    "column": 512,
+    "dq": 32,
+    "channel_width": 32,
+    "density": 16384,
+    "prefetch_size": 8
+  },
+  "address_bits": 35,
+  "field_bits": {
+    "offset": 5,
+    "column": 6,
+    "row": 15,
+    "bank": 2,
+    "bankgroup": 2,
+    "rank": 1,
+    "channel": 4
+  },
+  "field_starts": {
+    "offset": 0,
+    "column": 5,
+    "row": 11,
+    "bank": 26,
+    "bankgroup": 28,
+    "rank": 30,
+    "channel": 31
+  },
+  "access_bytes": 32,
+  "columns_per_row": 64,
+  "row_bytes": 2048,
+  "capacity_bytes": 34359738368,
+  "tCK_ps": 625,
+  "element_bits": 16,
+  "lanes": 16
+}

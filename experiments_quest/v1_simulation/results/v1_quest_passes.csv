@@ -1,0 +1,13 @@
+device,pass,label,batches,COPY_BKGB,MAC_ABK,RD_MAC,copy_row_opens,mac_row_opens,cycles_noref,source
+LPDDR5-AiM,centre,Page Centre,512,256,4096,512,32,64,21293,Analytical
+LPDDR5-AiM,radius,Page Radius,512,256,4096,512,32,64,21312,Analytical
+LPDDR5-AiM,key_attention,Key Attention,512,256,4096,512,32,496,38592,Analytical
+LPDDR5-AiM,value_attention,Value Attention,256,512,4096,256,32,64,22338,Analytical
+HBM3-AiM,centre,Page Centre,512,256,4096,512,32,64,24254,Analytical
+HBM3-AiM,radius,Page Radius,512,256,4096,512,32,64,24288,Analytical
+HBM3-AiM,key_attention,Key Attention,512,256,4096,512,32,423,49059,Analytical
+HBM3-AiM,value_attention,Value Attention,256,512,4096,256,32,64,25314,Analytical
+GDDR6-AiM,centre,Page Centre,512,256,4096,512,32,64,18388,Analytical
+GDDR6-AiM,radius,Page Radius,512,256,4096,512,32,64,18432,Analytical
+GDDR6-AiM,key_attention,Key Attention,512,256,4096,512,32,423,53614,Analytical
+GDDR6-AiM,value_attention,Value Attention,256,512,4096,256,32,64,18946,Analytical

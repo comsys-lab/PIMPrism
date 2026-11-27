@@ -1,0 +1,8 @@
+build/pim-ndp-sim: OK
+src/AiMulator/configs/ndp_pim_lpddr5_aim.yaml: OK
+configs/riscv64_ndp_pim.cfg: OK
+configs/riscv64_ndp_pim_c.cfg: OK
+configs/riscv64_ndp_pim_c_nocache.cfg: OK
+tools/org_def.h: OK
+tests/c_full_lpddr5/lpddr5/org_def.h: OK
+tests/c_full_lpddr5/lpddr5/checks/c_fixture.json: OK

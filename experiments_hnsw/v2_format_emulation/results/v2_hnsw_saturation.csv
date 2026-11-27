@@ -1,0 +1,11 @@
+profile,format,sat_ef,sat_recall_at_1,sat_recall_at_10,source
+Exact,Exact (Unquantized),128,1.0,1.0,HNSW Exact
+BF16,BF16,128,0.99,0.986,Emulator
+INT8,INT8,128,0.98,0.979,Emulator
+MXINT8,MXINT8,128,0.96,0.981,Emulator
+E4M3,MXFP8-E4M3,128,0.79,0.885,Emulator
+E5M2,MXFP8-E5M2,64,0.77,0.861,Emulator
+E2M3,MXFP6-E2M3,128,0.85,0.915,Emulator
+E3M2,MXFP6-E3M2,64,0.77,0.861,Emulator
+E2M1,MXFP4-E2M1,64,0.57,0.699,Emulator
+NVFP4,NVFP4,128,0.68,0.834,Emulator

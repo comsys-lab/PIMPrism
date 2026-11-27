@@ -1,0 +1,171 @@
+# LPDDR5-AiM.  One complete file per device: nothing here is merged with or
+# inherited from another file, so reading this one file tells you the whole device.
+#
+# Notation:
+#   * t-prefixed entries are absolute times in nanoseconds; the loader converts them
+#     with this device's tCK using the JEDEC rounding rule.
+#   * n-prefixed entries are counts of CK cycles, because JEDEC defines them that way
+#     (mode-register settings, burst length, preamble) and a nanosecond figure would
+#     not survive a change of device.
+#   * The six entries JEDEC defines as "the larger of a cycle floor and an absolute
+#     time" are written as the larger value in nanoseconds; the cycle floor is recorded
+#     in the source column below.
+#
+# density is per channel, not per die.  The sanity check multiplies rank,
+# bankgroup, bank, row, column and DQ and leaves channel out.
+
+Frontend:
+  impl: AiMWrapper
+
+MemorySystem:
+  impl: AiMSystem
+
+  DRAM:
+    impl: AiM_Unified
+
+    # Where this device differs from the others in kind rather than in
+    # value.  LPDDR5-AiM sends a WCK2CK sync command before a column command that
+    # drives the DQ pins; GDDR6-AiM and HBM3-AiM do not.
+    model:
+      cas_sync: true
+
+    # the number format.  Bits per element.  tools/def.h used to divide the
+    # byte size of one column access by 2 to get the element count, and that 2 was
+    # the only place the element width was fixed at 2 bytes.  prefetch_size and dq
+    # under org set the byte size of one column access; this entry sets how many
+    # elements fit in it.
+    #
+    # The AiM compute unit is BF16, so 16 is this device's figure.  The MX element
+    # types are 8, 6 and 4 bits; 6 does not divide a 32-byte column access evenly
+    # and needs the padding rule,
+    # so the generator rejects a width that does not divide it.
+    format:
+      element_bits: 16
+      # the block scale.  block_size is the number of elements that share
+      # one scale and scale_bits is the width of that scale; both are 0 for a format
+      # without a shared scale, which is this device's figure.  The OCP MX formats
+      # use 32 and 8.  The guest fetches one scale column per block_size * (scales
+      # per column access) elements, so these two entries decide how many extra
+      # column accesses a MAC sequence needs.
+      block_size: 0
+      scale_bits: 0
+      # where the block scale lives:
+      #   1  in the same column access as its elements (needs room left by padding)
+      #   2  in a column of the same row as the elements
+      #   3  in a row of its own
+      # Ignored when scale_bits is 0.
+      scale_placement: 2
+      # the element's own fields and the rules for converting into it.
+      # Only the emulator reads these; the simulator never does, so two formats of the
+      # same width (E4M3 and E5M2, say) give identical simulation results and
+      # different numeric results.
+      #
+      # The three field widths must add up to element_bits, counting the sign bit:
+      # 1 + exponent_bits + mantissa_bits == element_bits.  An integer element type
+      # has exponent_bits 0.  This device's compute unit is BF16, so 8 and 7.
+      exponent_bits: 8
+      mantissa_bits: 7
+      # How a value that does not fit the element format is converted (OCP FP8
+      # specification, table 3).  1 saturates to the largest normal value, 2 produces
+      # an infinity or a NaN.  An implementation has to support both.
+      overflow_mode: 1
+      # Whether the block scale is a power of two.  MX uses an exponent-only scale, so
+      # applying it is a shift.  NVFP4 uses a floating-point scale, which needs a
+      # multiply.  0 when there is no block scale.
+      scale_is_power_of_two: 0
+      # cycles the compute command spends applying the block scale.
+      # The scale is a power of two for MX, so the hardware cost is one shift stage at
+      # the accumulator's input; no public source gives its length, so this is 0 until
+      # one does.  Read only when scale_bits is not 0.
+      scale_apply_cycles: 0
+      # where the activation side's block scales come from.  0 reads
+      # them out of a bank like the weight side does; 1 has the host write them into
+      # the global buffer, which is placement option 4 and costs no
+      # bank access.  Read only when scale_bits is not 0.
+      activation_scale_from_host: 0
+      # multipliers in one bank's compute unit.  The AiM paper gives
+      # sixteen, one per element of a column access at a 16-bit element width, and the
+      # decision is to keep that count rather than widen the unit, so a
+      # narrower element makes the compute command go round more than once.  The device
+      # model used to carry this as an internal default, which left the device file
+      # silent about a figure every format comparison depends on.
+      lanes: 16
+      # the accumulator's mantissa width, in bits.  Only the emulator
+      # reads it; the simulator never does.  A separate decision closed it
+      # at 24 bits, measured by varying the width from 8 to 24, and that decision was
+      # likewise only in the emulator's own default until now.
+      accumulator_mantissa_bits: 24
+    org:
+      channel: 16
+      rank: 1
+      bankgroup: 4
+      bank: 4
+      row: 131072
+      column: 1024
+      dq: 16
+      channel_width: 16
+      density: 32768          # Mb per channel = 1 * 4 * 4 * 131072 * 1024 * 16 / 2^20
+      prefetch_size: 16
+    timing:
+      rate: 6400              # MT/s
+      tCK_ps: 1250            # WCK:CK = 4:1, so this is not rate/2
+
+      # --- absolute times -----------------------------------------------------
+      tRCDRD: 18.75
+      tRCDWR: 18.75           # LPDDR5-AiM does not distinguish read from write here
+      tRPab: 21.25
+      tRPpb: 18.75
+      tRAS: 42.5
+      tRC: 61.25              # nRAS + nRPpb
+      tWR: 35
+      tRTPS: 5
+      tRTPL: 5                # LPDDR5-AiM does not distinguish the two bankgroup cases
+      tFAW: 20
+      tRFCab: 330             # was filled from the 32 Gb row of the refresh table
+      tRFCpb: 160             # "
+      tREFI: 3906             # "
+      tPBR2PBR: 90            # "
+      tPBR2ACT: 8             # "
+      tCCDS: 5                # larger of the 4-cycle floor and 5 ns
+      tCCDL: 5                # "
+      tRRDS: 5                # "
+      tRRDL: 5                # "
+      tWTRS: 6.25             # "
+      tWTRL: 12.5             # "
+
+      # AiM compute offsets: this device's tRCD plus the compute overhead of the
+      # command, the overhead carried in nanoseconds.
+      tRCDRDMAC: 28.75        # 18.75 + MAC 10
+      tRCDRDAF: 43.75         # 18.75 + AF 25
+      tRCDRDCP: 33.75         # 18.75 + bank->GB 15
+      tRCDWRCP: 28.75         # 18.75 + GB->bank 10
+      tRCDEWMUL: 12.5         # absolute, not tRCD plus anything
+
+      # --- cycle counts -------------------------------------------------------
+      nBL16: 2
+      nCL: 20
+      nCWL: 11
+      nPPD: 2
+      nCS: 2
+      nCLREG: 0
+      nCLGB: 1
+      nCWLREG: 1
+      nCWLGB: 1
+      nWPRE: 1
+      nBTA: 1                 # bus turnaround constant split out of RD -> WR
+
+      # --- entries this device does not have ------------------------
+      nREFISB: 0
+      nRREFD: 0
+      nRTW: 0
+
+  Controller:
+    impl: AiMController
+    Scheduler:
+      impl: FRFCFS
+    RefreshManager:
+      impl: AllBank
+    plugins:
+
+  AddrMapper:
+    impl: ChRaBaRoCo

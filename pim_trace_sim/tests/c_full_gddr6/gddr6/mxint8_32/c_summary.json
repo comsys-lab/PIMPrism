@@ -1,0 +1,146 @@
+{
+  "profile": 0,
+  "dimension": 32,
+  "output_rows": 16,
+  "reuse": 1,
+  "reconvert_weight": false,
+  "core_cycles": 679019,
+  "core_cycle_ns": 0.5,
+  "measurement_start_cycle": 2466,
+  "pim_completion_cycle": 678985,
+  "completion_cycles": 676519,
+  "completion_ns": 338259.5,
+  "measured_window_cycles": 679019,
+  "device_active_ticks": 158536,
+  "scratch_reserved_bytes": 34816,
+  "core_accesses": {
+    "block_scale_load_count": 17,
+    "block_scale_load_bytes": 17,
+    "element_load_count": 544,
+    "element_load_bytes": 544,
+    "bf16_store_count": 544,
+    "bf16_store_bytes": 1088
+  },
+  "source_element_bytes": 544,
+  "source_block_scale_bytes": 17,
+  "source_tensor_scale_bytes": 0,
+  "device_request_counts": {
+    "0": 561,
+    "1": 544,
+    "4": 64,
+    "10": 2,
+    "17": 1
+  },
+  "device_service_ticks": {
+    "0": 85269,
+    "1": 44730,
+    "4": 128,
+    "10": 102,
+    "17": 3
+  },
+  "pim_window_32byte_requests": {
+    "0": 1122,
+    "1": 1088
+  },
+  "system_regular_read_requests": 1668,
+  "system_regular_write_requests": 1088,
+  "issue_cycle_ranges": {
+    "block_scale": [
+      2466,
+      638444
+    ],
+    "element": [
+      3057,
+      675332
+    ],
+    "bf16_store": [
+      6009,
+      675985
+    ],
+    "pim": [
+      677357,
+      678907
+    ]
+  },
+  "issued_address_bounds": {
+    "block_scale": [
+      "0x7c0",
+      "0x1e000fc0"
+    ],
+    "element": [
+      "0x0",
+      "0x1e00081f"
+    ],
+    "bf16_store": [
+      "0x1000",
+      "0x1e00183e"
+    ],
+    "pim": [
+      "0x0",
+      "0x1820"
+    ]
+  },
+  "tensor_scale_loads": {},
+  "result_kind": "PIM request completion; arithmetic model is independent",
+  "interrupt_counts": {
+    "supervisor_timer_interrupt": 1,
+    "machine_timer_interrupt": 1
+  },
+  "timing_eligible": false,
+  "system_instructions": 7593,
+  "instruction_counts": {
+    "load_insn": 24875,
+    "store_insn": 15094,
+    "atomic_insn": 0,
+    "system_insn": 7593,
+    "aritmetic_insn": 119127,
+    "jal_insn": 8741,
+    "jalr_insn": 6081,
+    "int_mul_insn": 1119,
+    "int_div_insn": 3359,
+    "fp_load_insn": 6464,
+    "fp_store_insn": 3776,
+    "fp_add_insn": 34,
+    "fp_mul_insn": 0,
+    "fp_fma_insn": 0,
+    "fp_div_sqrt_insn": 0,
+    "fp_misc_insn": 26129,
+    "load_byte_insn": 564,
+    "load_half_word_insn": 0,
+    "load_word_insn": 6858,
+    "load_double_word_insn": 23918
+  },
+  "scratch_payload_bytes": 1088,
+  "scratch_allocator_reserved_bytes": 65536,
+  "total_allocator_reserved_bytes": 131072,
+  "pim_window_device_tick_range": [
+    2224,
+    158536
+  ],
+  "controller_cycle_ranges": {
+    "0": [
+      2468,
+      675494
+    ],
+    "1": [
+      6010,
+      676059
+    ],
+    "4": [
+      677358,
+      678563
+    ],
+    "10": [
+      678594,
+      678760
+    ],
+    "17": [
+      678980,
+      678985
+    ]
+  },
+  "independent_dot_reference": [
+    12044416,
+    -19
+  ]
+}

@@ -1,0 +1,8 @@
+# run_baseline.sh provenance
+date       : 2026-10-14 18:44:39 UTC
+host       : cpuplatinum
+kernel     : tools/run_02_GEMV_assumption_c_lpddr5  (mtime 2026-10-14 18:44:39)
+config     : configs/riscv64_ndp_pim.cfg
+binary     : ./build/pim-ndp-sim  (mtime 2026-10-14 14:58:03)
+parent     : 6534d8d DIRTY(23 modified)
+submodule  : 5198686 DIRTY(1 modified)

@@ -1,0 +1,4 @@
+device,theo_cycles,sim_cycles,error_pct,theo_copy_bkgb,sim_copy_bkgb,theo_mac_abk,sim_mac_abk,theo_rd_mac,sim_rd_mac,theo_refab,sim_refab,source_ref,source_sim
+GDDR6-AiM,33850,33764,0.25,128,128,8192,8192,1024,1024,10,10,Analytical,PIMPrism
+LPDDR5-AiM,43007,43021,0.03,128,128,8192,8192,1024,1024,13,13,Analytical,PIMPrism
+HBM3-AiM,48793,48835,0.09,128,128,8192,8192,1024,1024,14,14,Analytical,PIMPrism

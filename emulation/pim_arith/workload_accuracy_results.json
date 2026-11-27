@@ -1,0 +1,447 @@
+{
+  "trace_and_isa_checks": [
+    {
+      "workload": "05_InstCheck (SKIP_WR_AFLUT=0, all 17 ops)",
+      "device": "gddr6 (trace)",
+      "ops_verified": "17/17",
+      "total_issued": 153,
+      "kernel_stderr_match": true,
+      "sim_stats_match": true,
+      "note": "--allow-uninitialized-gb"
+    },
+    {
+      "workload": "05_InstCheck (SKIP_WR_AFLUT=1)",
+      "device": "gddr6",
+      "ops_verified": "16/17",
+      "total_issued": 150,
+      "kernel_stderr_match": true,
+      "sim_stats_match": true,
+      "note": "\ubbf8\ubc1c\ud589 1/17: WR_AFLUT"
+    },
+    {
+      "workload": "05_InstCheck (SKIP_WR_AFLUT=1)",
+      "device": "lpddr5",
+      "ops_verified": "16/17",
+      "total_issued": 150,
+      "kernel_stderr_match": true,
+      "sim_stats_match": true,
+      "note": "\ubbf8\ubc1c\ud589 1/17: WR_AFLUT"
+    },
+    {
+      "workload": "05_InstCheck (SKIP_WR_AFLUT=1)",
+      "device": "hbm3",
+      "ops_verified": "16/17",
+      "total_issued": 150,
+      "kernel_stderr_match": true,
+      "sim_stats_match": true,
+      "note": "\ubbf8\ubc1c\ud589 1/17: WR_AFLUT"
+    },
+    {
+      "workload": "08_VecSearch.bcmp0",
+      "device": "gddr6",
+      "ops_verified": "4/17",
+      "total_issued": 1008,
+      "kernel_stderr_match": true,
+      "sim_stats_match": true,
+      "note": "stderr issued_* match=True"
+    },
+    {
+      "workload": "08_VecSearch.bcmp1",
+      "device": "gddr6",
+      "ops_verified": "4/17",
+      "total_issued": 40000,
+      "kernel_stderr_match": true,
+      "sim_stats_match": true,
+      "note": "stderr issued_* match=True"
+    },
+    {
+      "workload": "08_VecSearch.bfull",
+      "device": "gddr6",
+      "ops_verified": "4/17",
+      "total_issued": 62508,
+      "kernel_stderr_match": true,
+      "sim_stats_match": true,
+      "note": "stderr issued_* match=True"
+    },
+    {
+      "workload": "08_VecSearch.l0m0",
+      "device": "gddr6",
+      "ops_verified": "3/17",
+      "total_issued": 19346,
+      "kernel_stderr_match": true,
+      "sim_stats_match": true,
+      "note": "stderr issued_* match=True"
+    },
+    {
+      "workload": "08_VecSearch.l0m1",
+      "device": "gddr6",
+      "ops_verified": "3/17",
+      "total_issued": 19130,
+      "kernel_stderr_match": true,
+      "sim_stats_match": true,
+      "note": "stderr issued_* match=True"
+    },
+    {
+      "workload": "08_VecSearch.l0m2",
+      "device": "gddr6",
+      "ops_verified": "4/17",
+      "total_issued": 21372,
+      "kernel_stderr_match": true,
+      "sim_stats_match": true,
+      "note": "stderr issued_* match=True"
+    },
+    {
+      "workload": "08_VecSearch.l1m2",
+      "device": "gddr6",
+      "ops_verified": "N/A (layout_fits=0)",
+      "total_issued": 0,
+      "kernel_stderr_match": true,
+      "sim_stats_match": true,
+      "note": "\uc81c\uc678: neighbour-major layout requires 25,000 rows > GDDR6 16,384 rows"
+    },
+    {
+      "workload": "09_Quest.base",
+      "device": "gddr6",
+      "ops_verified": "3/17",
+      "total_issued": 19456,
+      "kernel_stderr_match": true,
+      "sim_stats_match": true,
+      "note": "stderr issued_* match=True"
+    },
+    {
+      "workload": "10_EmbLookup.base",
+      "device": "gddr6",
+      "ops_verified": "3/17",
+      "total_issued": 18880,
+      "kernel_stderr_match": true,
+      "sim_stats_match": true,
+      "note": "stderr issued_* match=True"
+    },
+    {
+      "workload": "11_Elementwise.base",
+      "device": "gddr6",
+      "ops_verified": "2/17",
+      "total_issued": 1184,
+      "kernel_stderr_match": true,
+      "sim_stats_match": true,
+      "note": "stderr issued_* match=True"
+    },
+    {
+      "workload": "08_VecSearch.bcmp0",
+      "device": "lpddr5",
+      "ops_verified": "4/17",
+      "total_issued": 1008,
+      "kernel_stderr_match": true,
+      "sim_stats_match": true,
+      "note": "stderr issued_* match=True"
+    },
+    {
+      "workload": "08_VecSearch.bcmp1",
+      "device": "lpddr5",
+      "ops_verified": "4/17",
+      "total_issued": 40000,
+      "kernel_stderr_match": true,
+      "sim_stats_match": true,
+      "note": "stderr issued_* match=True"
+    },
+    {
+      "workload": "08_VecSearch.bfull",
+      "device": "lpddr5",
+      "ops_verified": "4/17",
+      "total_issued": 62508,
+      "kernel_stderr_match": true,
+      "sim_stats_match": true,
+      "note": "stderr issued_* match=True"
+    },
+    {
+      "workload": "08_VecSearch.l0m0",
+      "device": "lpddr5",
+      "ops_verified": "3/17",
+      "total_issued": 19346,
+      "kernel_stderr_match": true,
+      "sim_stats_match": true,
+      "note": "stderr issued_* match=True"
+    },
+    {
+      "workload": "08_VecSearch.l0m1",
+      "device": "lpddr5",
+      "ops_verified": "3/17",
+      "total_issued": 19130,
+      "kernel_stderr_match": true,
+      "sim_stats_match": true,
+      "note": "stderr issued_* match=True"
+    },
+    {
+      "workload": "08_VecSearch.l0m2",
+      "device": "lpddr5",
+      "ops_verified": "4/17",
+      "total_issued": 21372,
+      "kernel_stderr_match": true,
+      "sim_stats_match": true,
+      "note": "stderr issued_* match=True"
+    },
+    {
+      "workload": "08_VecSearch.l1m2",
+      "device": "lpddr5",
+      "ops_verified": "4/17",
+      "total_issued": 1992,
+      "kernel_stderr_match": true,
+      "sim_stats_match": true,
+      "note": "stderr issued_* match=True"
+    },
+    {
+      "workload": "09_Quest.base",
+      "device": "lpddr5",
+      "ops_verified": "3/17",
+      "total_issued": 19456,
+      "kernel_stderr_match": true,
+      "sim_stats_match": true,
+      "note": "stderr issued_* match=True"
+    },
+    {
+      "workload": "10_EmbLookup.base",
+      "device": "lpddr5",
+      "ops_verified": "3/17",
+      "total_issued": 18880,
+      "kernel_stderr_match": true,
+      "sim_stats_match": true,
+      "note": "stderr issued_* match=True"
+    },
+    {
+      "workload": "11_Elementwise.base",
+      "device": "lpddr5",
+      "ops_verified": "2/17",
+      "total_issued": 1184,
+      "kernel_stderr_match": true,
+      "sim_stats_match": true,
+      "note": "stderr issued_* match=True"
+    },
+    {
+      "workload": "08_VecSearch.bcmp0",
+      "device": "hbm3",
+      "ops_verified": "4/17",
+      "total_issued": 1008,
+      "kernel_stderr_match": true,
+      "sim_stats_match": true,
+      "note": "stderr issued_* match=True"
+    },
+    {
+      "workload": "08_VecSearch.bcmp1",
+      "device": "hbm3",
+      "ops_verified": "4/17",
+      "total_issued": 40000,
+      "kernel_stderr_match": true,
+      "sim_stats_match": true,
+      "note": "stderr issued_* match=True"
+    },
+    {
+      "workload": "08_VecSearch.bfull",
+      "device": "hbm3",
+      "ops_verified": "4/17",
+      "total_issued": 62508,
+      "kernel_stderr_match": true,
+      "sim_stats_match": true,
+      "note": "stderr issued_* match=True"
+    },
+    {
+      "workload": "08_VecSearch.l0m0",
+      "device": "hbm3",
+      "ops_verified": "3/17",
+      "total_issued": 19346,
+      "kernel_stderr_match": true,
+      "sim_stats_match": true,
+      "note": "stderr issued_* match=True"
+    },
+    {
+      "workload": "08_VecSearch.l0m1",
+      "device": "hbm3",
+      "ops_verified": "3/17",
+      "total_issued": 19130,
+      "kernel_stderr_match": true,
+      "sim_stats_match": true,
+      "note": "stderr issued_* match=True"
+    },
+    {
+      "workload": "08_VecSearch.l0m2",
+      "device": "hbm3",
+      "ops_verified": "4/17",
+      "total_issued": 21372,
+      "kernel_stderr_match": true,
+      "sim_stats_match": true,
+      "note": "stderr issued_* match=True"
+    },
+    {
+      "workload": "08_VecSearch.l1m2",
+      "device": "hbm3",
+      "ops_verified": "4/17",
+      "total_issued": 1992,
+      "kernel_stderr_match": true,
+      "sim_stats_match": true,
+      "note": "stderr issued_* match=True"
+    },
+    {
+      "workload": "09_Quest.base",
+      "device": "hbm3",
+      "ops_verified": "3/17",
+      "total_issued": 19456,
+      "kernel_stderr_match": true,
+      "sim_stats_match": true,
+      "note": "stderr issued_* match=True"
+    },
+    {
+      "workload": "10_EmbLookup.base",
+      "device": "hbm3",
+      "ops_verified": "3/17",
+      "total_issued": 18880,
+      "kernel_stderr_match": true,
+      "sim_stats_match": true,
+      "note": "stderr issued_* match=True"
+    },
+    {
+      "workload": "11_Elementwise.base",
+      "device": "hbm3",
+      "ops_verified": "2/17",
+      "total_issued": 1184,
+      "kernel_stderr_match": true,
+      "sim_stats_match": true,
+      "note": "stderr issued_* match=True"
+    }
+  ],
+  "manifest_fraction_equivalence": {
+    "pim_l2": {
+      "match": true,
+      "want_hex": "0x4179",
+      "got_hex": "0x4179"
+    },
+    "pim_l2_differences": {
+      "match": true,
+      "want_hex": "0x4302",
+      "got_hex": "0x4302"
+    },
+    "pim_page_score": {
+      "match": true,
+      "want_hex": "0xc22e",
+      "got_hex": "0xc22e"
+    },
+    "pim_pool_ewadd": {
+      "match": true,
+      "want_hex": "0x412c",
+      "got_hex": "0x412c"
+    },
+    "all_zero_mismatch": true
+  },
+  "format_workload_accuracy": {
+    "BF16": {
+      "label": "BF16",
+      "vecsearch_n_candidates": 1024,
+      "vecsearch_n_queries": 64,
+      "vecsearch_exp_recall_at_1": 1.0,
+      "vecsearch_exp_recall_at_10": 0.990625,
+      "vecsearch_diff_recall_at_1": 1.0,
+      "vecsearch_diff_recall_at_10": 0.996875,
+      "vecsearch_exp_rel_err": 0.0012237630056953532,
+      "vecsearch_diff_rel_err": 0.0014766095422206898,
+      "quest_top_k_agreement": 1.0,
+      "quest_score_rel_err": 0.007846594183278072,
+      "emblookup_pool_rel_err": 0.002877334575108283
+    },
+    "MXINT8": {
+      "label": "MXINT8",
+      "vecsearch_n_candidates": 1024,
+      "vecsearch_n_queries": 64,
+      "vecsearch_exp_recall_at_1": 1.0,
+      "vecsearch_exp_recall_at_10": 0.9828125,
+      "vecsearch_diff_recall_at_1": 1.0,
+      "vecsearch_diff_recall_at_10": 0.98125,
+      "vecsearch_exp_rel_err": 0.0027233695748124114,
+      "vecsearch_diff_rel_err": 0.0025812696144765406,
+      "quest_top_k_agreement": 1.0,
+      "quest_score_rel_err": 0.022112797264615198,
+      "emblookup_pool_rel_err": 0.004533188776844361
+    },
+    "E4M3": {
+      "label": "MXFP8-E4M3",
+      "vecsearch_n_candidates": 1024,
+      "vecsearch_n_queries": 64,
+      "vecsearch_exp_recall_at_1": 1.0,
+      "vecsearch_exp_recall_at_10": 0.959375,
+      "vecsearch_diff_recall_at_1": 1.0,
+      "vecsearch_diff_recall_at_10": 0.9609375,
+      "vecsearch_exp_rel_err": 0.01400442606404035,
+      "vecsearch_diff_rel_err": 0.013970796513915543,
+      "quest_top_k_agreement": 0.9375,
+      "quest_score_rel_err": 0.3155519945790825,
+      "emblookup_pool_rel_err": 0.04839782119060131
+    },
+    "E5M2": {
+      "label": "MXFP8-E5M2",
+      "vecsearch_n_candidates": 1024,
+      "vecsearch_n_queries": 64,
+      "vecsearch_exp_recall_at_1": 1.0,
+      "vecsearch_exp_recall_at_10": 0.9015625,
+      "vecsearch_diff_recall_at_1": 1.0,
+      "vecsearch_diff_recall_at_10": 0.9,
+      "vecsearch_exp_rel_err": 0.027344393783999037,
+      "vecsearch_diff_rel_err": 0.027320547117021924,
+      "quest_top_k_agreement": 0.9375,
+      "quest_score_rel_err": 0.1610151615310436,
+      "emblookup_pool_rel_err": 0.06450621021030829
+    },
+    "E2M3": {
+      "label": "MXFP6-E2M3",
+      "vecsearch_n_candidates": 1024,
+      "vecsearch_n_queries": 64,
+      "vecsearch_exp_recall_at_1": 1.0,
+      "vecsearch_exp_recall_at_10": 0.9578125,
+      "vecsearch_diff_recall_at_1": 1.0,
+      "vecsearch_diff_recall_at_10": 0.959375,
+      "vecsearch_exp_rel_err": 0.013727654367140173,
+      "vecsearch_diff_rel_err": 0.013679809992326172,
+      "quest_top_k_agreement": 0.9375,
+      "quest_score_rel_err": 0.24475839180668615,
+      "emblookup_pool_rel_err": 0.02718167347305872
+    },
+    "E3M2": {
+      "label": "MXFP6-E3M2",
+      "vecsearch_n_candidates": 1024,
+      "vecsearch_n_queries": 64,
+      "vecsearch_exp_recall_at_1": 1.0,
+      "vecsearch_exp_recall_at_10": 0.9015625,
+      "vecsearch_diff_recall_at_1": 1.0,
+      "vecsearch_diff_recall_at_10": 0.9,
+      "vecsearch_exp_rel_err": 0.02734424252468615,
+      "vecsearch_diff_rel_err": 0.027319627132715563,
+      "quest_top_k_agreement": 0.9375,
+      "quest_score_rel_err": 0.16101438643331195,
+      "emblookup_pool_rel_err": 0.06447451392986946
+    },
+    "E2M1": {
+      "label": "MXFP4-E2M1",
+      "vecsearch_n_candidates": 1024,
+      "vecsearch_n_queries": 64,
+      "vecsearch_exp_recall_at_1": 1.0,
+      "vecsearch_exp_recall_at_10": 0.84375,
+      "vecsearch_diff_recall_at_1": 1.0,
+      "vecsearch_diff_recall_at_10": 0.840625,
+      "vecsearch_exp_rel_err": 0.06725712316675808,
+      "vecsearch_diff_rel_err": 0.06723187830888683,
+      "quest_top_k_agreement": 0.890625,
+      "quest_score_rel_err": 0.32451364999883914,
+      "emblookup_pool_rel_err": 0.14455802164849468
+    },
+    "NVFP4": {
+      "label": "NVFP4",
+      "vecsearch_n_candidates": 1024,
+      "vecsearch_n_queries": 64,
+      "vecsearch_exp_recall_at_1": 1.0,
+      "vecsearch_exp_recall_at_10": 0.8578125,
+      "vecsearch_diff_recall_at_1": 1.0,
+      "vecsearch_diff_recall_at_10": 0.8515625,
+      "vecsearch_exp_rel_err": 0.04863705757152515,
+      "vecsearch_diff_rel_err": 0.048640653525637075,
+      "quest_top_k_agreement": 0.921875,
+      "quest_score_rel_err": 0.22379635065562967,
+      "emblookup_pool_rel_err": 0.10606187450123672
+    }
+  }
+}

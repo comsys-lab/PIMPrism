@@ -1,0 +1,38 @@
+Frontend:
+  impl: AiMWrapper
+  
+  # No Translation block: AiMWrapper/AiMSystem never look one up, so anything
+  # configured here is silently ignored. Addresses arrive already translated
+  # from the NDP core.
+  # AddrMapper:
+  #   impl: ChRaBaRoCo
+
+MemorySystem:
+  impl: AiMSystem
+
+  DRAM:
+    impl: LPDDR5
+    org:
+      preset: 16X_LPDDR5_AiM_32Gb_x16
+      # channel: 1
+      # rank: 1
+      # bankgroup: 4
+      # bank: 4
+      # row: 131072
+      # column: 1024
+    timing:
+      preset: LPDDR5_AiM
+  
+  Controller:
+    impl: AiMController
+    Scheduler:
+      impl: FRFCFS
+    RefreshManager:
+      impl: AllBank
+    # RowPolicy:
+    #   impl: ClosedRowPolicy
+    #   cap: 4
+    plugins:
+
+  AddrMapper:
+    impl: ChRaBaRoCo

@@ -1,0 +1,4 @@
+device,dense_MAC_ABK,quest_total_MAC_ABK,quest_scoring_MAC_ABK,quest_attn_only_MAC_ABK,saving_with_scoring_pct,saving_attn_only_pct,source
+LPDDR5-AiM,131072,16384,8192,8192,87.5,93.75,Analytical
+HBM3-AiM,131072,16384,8192,8192,87.5,93.75,Analytical
+GDDR6-AiM,131072,16384,8192,8192,87.5,93.75,Analytical

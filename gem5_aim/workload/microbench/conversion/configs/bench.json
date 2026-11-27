@@ -1,0 +1,5 @@
+{
+  "program": "conversion",
+  "sources": ["src/conversion.c"],
+  "speedups": []
+}

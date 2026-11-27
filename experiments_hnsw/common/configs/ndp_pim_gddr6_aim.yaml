@@ -1,0 +1,193 @@
+# GDDR6-AiM, as the repository's organization preset has it.  One complete file per device.
+#
+# The transfer rate is 2000 MT/s at tCK 500 ps.  Every absolute time below is the
+# GDDR6_AiM timing preset's cycle count times that tCK; all twenty-five convert back
+# to the same cycle count under the loader's JEDEC rounding.
+#
+# WHAT THIS DEVICE DOES NOT HAVE (written as 0):
+#   nPPD, nCS       LPDDR5-AiM only.  nCS feeds the sibling-rank constraints, which
+#                   do not apply at one rank.
+#   nREFISB, nRTW   HBM3 only.
+#   nPBR2PBR        GDDR6-AiM declares no REFpb -> REFpb interval.  0 states that,
+#                   rather than inventing one.
+#
+# WHERE THIS DEVICE DIFFERS IN KIND, not in value:
+#   act_phases 1    one ACT command, not LPDDR5-AiM's ACT-1 plus ACT-2
+#   cas_sync false  no WCK2CK sync command before a column command
+#
+# CAPACITY: 8 GB in total, 0.5 GB per channel, from the repository preset's own
+# row count of 2^14.  The 2^17 reading
+# that matched LPDDR5-AiM's 64 GB was dropped: that row count has no source, it was
+# raised to match another device.  Capacity reaches the cycle count through refresh
+# alone, and the three properties the structural check rests on -- a 2 KB row, a
+# 6-bit column address, a 32-byte column access -- hold at either row count.
+#
+# Guest kernels built against this file carry a 14-bit row and a 33-bit address
+# span.  The host window stays at 64 GB and backs the whole of it, and the
+# build-time check is an inequality, so a smaller device fits.
+
+Frontend:
+  impl: AiMWrapper
+
+MemorySystem:
+  impl: AiMSystem
+
+  DRAM:
+    impl: AiM_Unified
+
+    model:
+      act_phases: 1
+      cas_sync: false
+
+    # the number format.  Bits per element.  tools/def.h used to divide the
+    # byte size of one column access by 2 to get the element count, and that 2 was
+    # the only place the element width was fixed at 2 bytes.  prefetch_size and dq
+    # under org set the byte size of one column access; this entry sets how many
+    # elements fit in it.
+    #
+    # The AiM compute unit is BF16, so 16 is this device's figure.  The MX element
+    # types are 8, 6 and 4 bits; 6 does not divide a 32-byte column access evenly
+    # and needs the padding rule,
+    # so the generator rejects a width that does not divide it.
+    format:
+      element_bits: 16
+      # the block scale.  block_size is the number of elements that share
+      # one scale and scale_bits is the width of that scale; both are 0 for a format
+      # without a shared scale, which is this device's figure.  The OCP MX formats
+      # use 32 and 8.  The guest fetches one scale column per block_size * (scales
+      # per column access) elements, so these two entries decide how many extra
+      # column accesses a MAC sequence needs.
+      block_size: 0
+      scale_bits: 0
+      # where the block scale lives:
+      #   1  in the same column access as its elements (needs room left by padding)
+      #   2  in a column of the same row as the elements
+      #   3  in a row of its own
+      # Ignored when scale_bits is 0.
+      scale_placement: 2
+      # the element's own fields and the rules for converting into it.
+      # Only the emulator reads these; the simulator never does, so two formats of the
+      # same width (E4M3 and E5M2, say) give identical simulation results and
+      # different numeric results.
+      #
+      # The three field widths must add up to element_bits, counting the sign bit:
+      # 1 + exponent_bits + mantissa_bits == element_bits.  An integer element type
+      # has exponent_bits 0.  This device's compute unit is BF16, so 8 and 7.
+      exponent_bits: 8
+      mantissa_bits: 7
+      # How a value that does not fit the element format is converted (OCP FP8
+      # specification, table 3).  1 saturates to the largest normal value, 2 produces
+      # an infinity or a NaN.  An implementation has to support both.
+      overflow_mode: 1
+      # Whether the block scale is a power of two.  MX uses an exponent-only scale, so
+      # applying it is a shift.  NVFP4 uses a floating-point scale, which needs a
+      # multiply.  0 when there is no block scale.
+      scale_is_power_of_two: 0
+      # cycles the compute command spends applying the block scale.
+      # The scale is a power of two for MX, so the hardware cost is one shift stage at
+      # the accumulator's input; no public source gives its length, so this is 0 until
+      # one does.  Read only when scale_bits is not 0.
+      scale_apply_cycles: 0
+      # where the activation side's block scales come from.  0 reads
+      # them out of a bank like the weight side does; 1 has the host write them into
+      # the global buffer, which is placement option 4 and costs no
+      # bank access.  Read only when scale_bits is not 0.
+      activation_scale_from_host: 0
+      # multipliers in one bank's compute unit.  The AiM paper gives
+      # sixteen, one per element of a column access at a 16-bit element width, and the
+      # decision is to keep that count rather than widen the unit, so a
+      # narrower element makes the compute command go round more than once.  The device
+      # model used to carry this as an internal default, which left the device file
+      # silent about a figure every format comparison depends on.
+      lanes: 16
+      # the accumulator's mantissa width, in bits.  Only the emulator
+      # reads it; the simulator never does.  A separate decision closed it
+      # at 24 bits, measured by varying the width from 8 to 24, and that decision was
+      # likewise only in the emulator's own default until now.
+      accumulator_mantissa_bits: 24
+    org:
+      channel: 16
+      rank: 1                 # the unified hierarchy always has a rank
+      bankgroup: 4
+      bank: 4
+      row: 16384
+      column: 1024
+      dq: 16
+      channel_width: 16
+      density: 4096            # Mb per channel = 1 * 4 * 4 * 16384 * 1024 * 16 / 2^20
+      prefetch_size: 16
+    timing:
+      rate: 16000             # MT/s.  The inherited preset wrote 2000, which
+                              # does not hold with the two values below: rate x tCK_ps
+                              # gives 1 transfer per CK, and one BL16 burst would then
+                              # occupy 16 CK, not the 2 recorded in nBL16.  16000 is the
+                              # value at which all three agree -- 8 transfers per CK,
+                              # 16 / 8 = 2 -- and it is GDDR6's own per-pin rate at
+                              # WCK:CK = 4:1 with tCK 500 ps.  The entry feeds nothing
+                              # but the tCK_ps fallback, which this file does not use,
+                              # so no measured value moves.
+      tCK_ps: 500
+
+      # --- absolute times -----------------------------------------------------
+      tRCDRD: 18.0
+      tRCDWR: 14.0
+      tRPab: 16.0             # GDDR6-AiM has one nRP; both halves carry it
+      tRPpb: 16.0
+      tRAS: 27.0
+      tRC: 44.5
+      tWR: 16.5
+      tRTPS: 6.0              # GDDR6-AiM has one nRTP; both halves carry it
+      tRTPL: 6.0
+      tRFCab: 105.0
+      tRFCpb: 52.5
+      tREFI: 1666.5
+      tRREFD: 10.5
+      tFAW: 21.0
+      tCCDS: 1.0
+      tCCDL: 1.0
+      tRRDS: 5.5
+      tRRDL: 5.5
+      tWTRS: 4.5
+      tWTRL: 5.5
+      # LPDDR5-AiM's dedicated per-bank-refresh parameter was chosen for the
+      # ACT -> REFpb pair.  GDDR6-AiM covered that same pair with nRRDL, so its
+      # value moves into this slot rather than a new number being made up.
+      tPBR2ACT: 5.5
+
+      # AiM compute offsets: this device's tRCDRD/tRCDWR plus the compute overhead
+      # in nanoseconds.  The preset's cycle counts already follow that rule
+      # at this tCK -- 18 + MAC 10, 18 + AF 25, 18 + bank->GB 15, 14 + GB->bank 10.
+      tRCDRDMAC: 28.0
+      tRCDRDAF: 43.0
+      tRCDRDCP: 33.0
+      tRCDWRCP: 24.0
+      tRCDEWMUL: 12.5         # absolute, not tRCDRD plus anything
+
+      # --- cycle counts -------------------------------------------------------
+      nBL16: 2
+      nCL: 50
+      nCWL: 6
+      nCLREG: 0
+      nCLGB: 1
+      nCWLREG: 1
+      nCWLGB: 1
+      nWPRE: 1
+      nBTA: 3                 # this device's bus turnaround constant is 3
+
+      # --- entries this device does not have ----------------------------------
+      nPPD: 0
+      nCS: 0
+      nPBR2PBR: 0
+      nREFISB: 0
+      nRTW: 0
+
+  Controller:
+    impl: AiMController
+    Scheduler:
+      impl: FRFCFS
+    RefreshManager:
+      impl: AllBank
+    plugins:
+
+  AddrMapper:
+    impl: ChRaBaRoCo

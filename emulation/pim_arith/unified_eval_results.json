@@ -1,0 +1,1777 @@
+{
+  "tensor_source": "model",
+  "devices": {
+    "gddr6": {
+      "width_runs": {
+        "16": {
+          "org_hash": "4016d33b925f",
+          "gap0_cycles": 35478,
+          "all_gap_cycles": {
+            "gap0": 35478,
+            "gap1": 35478,
+            "gap2": 35478,
+            "gap4": 51198,
+            "gap8": 92154
+          },
+          "reqs": {
+            "COPY_BKGB": 1024,
+            "RD_MAC": 1024,
+            "MAC_ABK": 8192
+          },
+          "mem_cmds": {
+            "ACT": 0,
+            "PRE": 15,
+            "RD": 0,
+            "WR": 0,
+            "REFab": 160
+          },
+          "baseline_exists": true,
+          "baseline_match": true,
+          "bridge_byte_match": true,
+          "bridge_results_count": 1024,
+          "bridge_delta_cycles": 0,
+          "bridge_delta_reqs": 0,
+          "wuninitialized_warnings": 0
+        },
+        "8": {
+          "org_hash": "784d4c1bae61",
+          "gap0_cycles": 52030,
+          "all_gap_cycles": {
+            "gap0": 52030,
+            "gap1": 52030,
+            "gap2": 52030,
+            "gap4": 52055,
+            "gap8": 56586
+          },
+          "reqs": {
+            "COPY_BKGB": 1136,
+            "RD_MAC": 1024,
+            "WR_GB": 32,
+            "MAC_ABK": 4096
+          },
+          "mem_cmds": {
+            "ACT": 0,
+            "PRE": 142,
+            "RD": 0,
+            "WR": 0,
+            "REFab": 240
+          },
+          "baseline_exists": true,
+          "baseline_match": true,
+          "bridge_byte_match": true,
+          "bridge_results_count": 1024,
+          "bridge_delta_cycles": 0,
+          "bridge_delta_reqs": 0,
+          "wuninitialized_warnings": 0
+        },
+        "6": {
+          "org_hash": "87e6a6b6abba",
+          "gap0_cycles": 59858,
+          "all_gap_cycles": {
+            "gap0": 59858,
+            "gap1": 59858,
+            "gap2": 59860,
+            "gap4": 59929,
+            "gap8": 60560
+          },
+          "reqs": {
+            "COPY_BKGB": 1136,
+            "RD_MAC": 1024,
+            "WR_GB": 32,
+            "MAC_ABK": 4096
+          },
+          "mem_cmds": {
+            "ACT": 0,
+            "PRE": 143,
+            "RD": 0,
+            "WR": 0,
+            "REFab": 272
+          },
+          "baseline_exists": true,
+          "baseline_match": true,
+          "bridge_byte_match": true,
+          "bridge_results_count": 1024,
+          "bridge_delta_cycles": 0,
+          "bridge_delta_reqs": 0,
+          "wuninitialized_warnings": 0
+        },
+        "4": {
+          "org_hash": "c267df215201",
+          "gap0_cycles": 51447,
+          "all_gap_cycles": {
+            "gap0": 51447,
+            "gap1": 51447,
+            "gap2": 51447,
+            "gap4": 51680,
+            "gap8": 51971
+          },
+          "reqs": {
+            "COPY_BKGB": 1104,
+            "RD_MAC": 1024,
+            "WR_GB": 64,
+            "MAC_ABK": 2048
+          },
+          "mem_cmds": {
+            "ACT": 0,
+            "PRE": 143,
+            "RD": 0,
+            "WR": 0,
+            "REFab": 240
+          },
+          "baseline_exists": true,
+          "baseline_match": true,
+          "bridge_byte_match": true,
+          "bridge_results_count": 1024,
+          "bridge_delta_cycles": 0,
+          "bridge_delta_reqs": 0,
+          "wuninitialized_warnings": 0
+        }
+      },
+      "profiles": {
+        "BF16": {
+          "label": "BF16",
+          "element_bits": 16,
+          "org_hash": "4016d33b925f",
+          "gap0_cycles": 35478,
+          "all_gap_cycles": {
+            "gap0": 35478,
+            "gap1": 35478,
+            "gap2": 35478,
+            "gap4": 51198,
+            "gap8": 92154
+          },
+          "pim_requests": {
+            "COPY_BKGB": 1024,
+            "RD_MAC": 1024,
+            "MAC_ABK": 8192
+          },
+          "dram_commands": {
+            "ACT": 0,
+            "PRE": 15,
+            "RD": 0,
+            "WR": 0,
+            "REFab": 160
+          },
+          "baseline_exists": true,
+          "baseline_match": true,
+          "bridge_byte_match": true,
+          "bridge_delta_cycles": 0,
+          "delta_n_req": 0,
+          "bkgb_breakdown": {
+            "elem_loads": 1024,
+            "scale_loads": 0,
+            "weight_scale": 0,
+            "act_scale": 0
+          },
+          "trace_error_native_width": {
+            "profile": "BF16",
+            "path": "c",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.0003797,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.0003797,
+            "order_extra": 2.553e-08
+          },
+          "trace_error_path_c_e16": {
+            "profile": "BF16",
+            "path": "c",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.0003797,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.0003797,
+            "order_extra": 2.553e-08
+          }
+        },
+        "MXINT8": {
+          "label": "MXINT8",
+          "element_bits": 8,
+          "org_hash": "784d4c1bae61",
+          "gap0_cycles": 52030,
+          "all_gap_cycles": {
+            "gap0": 52030,
+            "gap1": 52030,
+            "gap2": 52030,
+            "gap4": 52055,
+            "gap8": 56586
+          },
+          "pim_requests": {
+            "COPY_BKGB": 1136,
+            "RD_MAC": 1024,
+            "WR_GB": 32,
+            "MAC_ABK": 4096
+          },
+          "dram_commands": {
+            "ACT": 0,
+            "PRE": 142,
+            "RD": 0,
+            "WR": 0,
+            "REFab": 240
+          },
+          "baseline_exists": true,
+          "baseline_match": true,
+          "bridge_byte_match": true,
+          "bridge_delta_cycles": 0,
+          "delta_n_req": 0,
+          "bkgb_breakdown": {
+            "elem_loads": 992,
+            "scale_loads": 144,
+            "weight_scale": 144,
+            "act_scale": 0
+          },
+          "trace_error_native_width": {
+            "profile": "MXINT8",
+            "path": "a",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.005077,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.005077,
+            "order_extra": 0.0
+          },
+          "trace_error_path_c_e16": {
+            "profile": "MXINT8",
+            "path": "c",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.003147,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.003147,
+            "order_extra": 0.0
+          }
+        },
+        "E4M3": {
+          "label": "MXFP8-E4M3",
+          "element_bits": 8,
+          "org_hash": "784d4c1bae61",
+          "gap0_cycles": 52030,
+          "all_gap_cycles": {
+            "gap0": 52030,
+            "gap1": 52030,
+            "gap2": 52030,
+            "gap4": 52055,
+            "gap8": 56586
+          },
+          "pim_requests": {
+            "COPY_BKGB": 1136,
+            "RD_MAC": 1024,
+            "WR_GB": 32,
+            "MAC_ABK": 4096
+          },
+          "dram_commands": {
+            "ACT": 0,
+            "PRE": 142,
+            "RD": 0,
+            "WR": 0,
+            "REFab": 240
+          },
+          "baseline_exists": true,
+          "baseline_match": true,
+          "bridge_byte_match": true,
+          "bridge_delta_cycles": 0,
+          "delta_n_req": 0,
+          "bkgb_breakdown": {
+            "elem_loads": 992,
+            "scale_loads": 144,
+            "weight_scale": 144,
+            "act_scale": 0
+          },
+          "trace_error_native_width": {
+            "profile": "E4M3",
+            "path": "a",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.01188,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.01188,
+            "order_extra": 1.06e-08
+          },
+          "trace_error_path_c_e16": {
+            "profile": "E4M3",
+            "path": "c",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.01396,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.01396,
+            "order_extra": 2.144e-08
+          }
+        },
+        "E5M2": {
+          "label": "MXFP8-E5M2",
+          "element_bits": 8,
+          "org_hash": "784d4c1bae61",
+          "gap0_cycles": 52030,
+          "all_gap_cycles": {
+            "gap0": 52030,
+            "gap1": 52030,
+            "gap2": 52030,
+            "gap4": 52055,
+            "gap8": 56586
+          },
+          "pim_requests": {
+            "COPY_BKGB": 1136,
+            "RD_MAC": 1024,
+            "WR_GB": 32,
+            "MAC_ABK": 4096
+          },
+          "dram_commands": {
+            "ACT": 0,
+            "PRE": 142,
+            "RD": 0,
+            "WR": 0,
+            "REFab": 240
+          },
+          "baseline_exists": true,
+          "baseline_match": true,
+          "bridge_byte_match": true,
+          "bridge_delta_cycles": 0,
+          "delta_n_req": 0,
+          "bkgb_breakdown": {
+            "elem_loads": 992,
+            "scale_loads": 144,
+            "weight_scale": 144,
+            "act_scale": 0
+          },
+          "trace_error_native_width": {
+            "profile": "E5M2",
+            "path": "a",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.0185,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.0185,
+            "order_extra": 1.059e-08
+          },
+          "trace_error_path_c_e16": {
+            "profile": "E5M2",
+            "path": "c",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.02074,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.02074,
+            "order_extra": 1.965e-08
+          }
+        },
+        "E2M3": {
+          "label": "MXFP6-E2M3",
+          "element_bits": 6,
+          "org_hash": "87e6a6b6abba",
+          "gap0_cycles": 59858,
+          "all_gap_cycles": {
+            "gap0": 59858,
+            "gap1": 59858,
+            "gap2": 59860,
+            "gap4": 59929,
+            "gap8": 60560
+          },
+          "pim_requests": {
+            "COPY_BKGB": 1136,
+            "RD_MAC": 1024,
+            "WR_GB": 32,
+            "MAC_ABK": 4096
+          },
+          "dram_commands": {
+            "ACT": 0,
+            "PRE": 143,
+            "RD": 0,
+            "WR": 0,
+            "REFab": 272
+          },
+          "baseline_exists": true,
+          "baseline_match": true,
+          "bridge_byte_match": true,
+          "bridge_delta_cycles": 0,
+          "delta_n_req": 0,
+          "bkgb_breakdown": {
+            "elem_loads": 992,
+            "scale_loads": 144,
+            "weight_scale": 144,
+            "act_scale": 0
+          },
+          "trace_error_native_width": {
+            "profile": "E2M3",
+            "path": "a",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.01485,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.01485,
+            "order_extra": 0.0
+          },
+          "trace_error_path_c_e16": {
+            "profile": "E2M3",
+            "path": "c",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.00986,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.00986,
+            "order_extra": 0.0
+          }
+        },
+        "E3M2": {
+          "label": "MXFP6-E3M2",
+          "element_bits": 6,
+          "org_hash": "87e6a6b6abba",
+          "gap0_cycles": 59858,
+          "all_gap_cycles": {
+            "gap0": 59858,
+            "gap1": 59858,
+            "gap2": 59860,
+            "gap4": 59929,
+            "gap8": 60560
+          },
+          "pim_requests": {
+            "COPY_BKGB": 1136,
+            "RD_MAC": 1024,
+            "WR_GB": 32,
+            "MAC_ABK": 4096
+          },
+          "dram_commands": {
+            "ACT": 0,
+            "PRE": 143,
+            "RD": 0,
+            "WR": 0,
+            "REFab": 272
+          },
+          "baseline_exists": true,
+          "baseline_match": true,
+          "bridge_byte_match": true,
+          "bridge_delta_cycles": 0,
+          "delta_n_req": 0,
+          "bkgb_breakdown": {
+            "elem_loads": 992,
+            "scale_loads": 144,
+            "weight_scale": 144,
+            "act_scale": 0
+          },
+          "trace_error_native_width": {
+            "profile": "E3M2",
+            "path": "a",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.01865,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.01865,
+            "order_extra": 0.0
+          },
+          "trace_error_path_c_e16": {
+            "profile": "E3M2",
+            "path": "c",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.02079,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.02079,
+            "order_extra": 0.0
+          }
+        },
+        "E2M1": {
+          "label": "MXFP4-E2M1",
+          "element_bits": 4,
+          "org_hash": "c267df215201",
+          "gap0_cycles": 51447,
+          "all_gap_cycles": {
+            "gap0": 51447,
+            "gap1": 51447,
+            "gap2": 51447,
+            "gap4": 51680,
+            "gap8": 51971
+          },
+          "pim_requests": {
+            "COPY_BKGB": 1104,
+            "RD_MAC": 1024,
+            "WR_GB": 64,
+            "MAC_ABK": 2048
+          },
+          "dram_commands": {
+            "ACT": 0,
+            "PRE": 143,
+            "RD": 0,
+            "WR": 0,
+            "REFab": 240
+          },
+          "baseline_exists": true,
+          "baseline_match": true,
+          "bridge_byte_match": true,
+          "bridge_delta_cycles": 0,
+          "delta_n_req": 0,
+          "bkgb_breakdown": {
+            "elem_loads": 960,
+            "scale_loads": 144,
+            "weight_scale": 144,
+            "act_scale": 0
+          },
+          "trace_error_native_width": {
+            "profile": "E2M1",
+            "path": "a",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.05426,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.05426,
+            "order_extra": 0.0
+          },
+          "trace_error_path_c_e16": {
+            "profile": "E2M1",
+            "path": "c",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.07143,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.07143,
+            "order_extra": 0.0
+          }
+        },
+        "NVFP4": {
+          "label": "NVFP4",
+          "element_bits": 4,
+          "org_hash": "c267df215201",
+          "gap0_cycles": 51447,
+          "all_gap_cycles": {
+            "gap0": 51447,
+            "gap1": 51447,
+            "gap2": 51447,
+            "gap4": 51680,
+            "gap8": 51971
+          },
+          "pim_requests": {
+            "COPY_BKGB": 1104,
+            "RD_MAC": 1024,
+            "WR_GB": 64,
+            "MAC_ABK": 2048
+          },
+          "dram_commands": {
+            "ACT": 0,
+            "PRE": 143,
+            "RD": 0,
+            "WR": 0,
+            "REFab": 240
+          },
+          "baseline_exists": true,
+          "baseline_match": true,
+          "bridge_byte_match": true,
+          "bridge_delta_cycles": 0,
+          "delta_n_req": 0,
+          "bkgb_breakdown": {
+            "elem_loads": 960,
+            "scale_loads": 144,
+            "weight_scale": 144,
+            "act_scale": 0
+          },
+          "trace_error_native_width": {
+            "profile": "NVFP4",
+            "path": "c",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.02874,
+            "bf16_E_norm": 0.0005998,
+            "total_E_norm": 0.02872,
+            "order_extra": 5.997e-09
+          },
+          "trace_error_path_c_e16": {
+            "profile": "NVFP4",
+            "path": "c",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.01575,
+            "bf16_E_norm": 0.0009222,
+            "total_E_norm": 0.01571,
+            "order_extra": 2.001e-08
+          }
+        }
+      }
+    },
+    "lpddr5": {
+      "width_runs": {
+        "16": {
+          "org_hash": "516c085d0020",
+          "gap0_cycles": 47216,
+          "all_gap_cycles": {
+            "gap0": 47216,
+            "gap1": 47216,
+            "gap2": 47216,
+            "gap4": 51273,
+            "gap8": 92155
+          },
+          "reqs": {
+            "COPY_BKGB": 1024,
+            "RD_MAC": 1024,
+            "MAC_ABK": 8192
+          },
+          "mem_cmds": {
+            "ACT": 0,
+            "PRE": 15,
+            "RD": 0,
+            "WR": 0,
+            "REFab": 240
+          },
+          "baseline_exists": true,
+          "baseline_match": true,
+          "bridge_byte_match": true,
+          "bridge_results_count": 1024,
+          "bridge_delta_cycles": 0,
+          "bridge_delta_reqs": 0,
+          "wuninitialized_warnings": 0
+        },
+        "8": {
+          "org_hash": "2efc45836219",
+          "gap0_cycles": 54031,
+          "all_gap_cycles": {
+            "gap0": 54031,
+            "gap1": 54031,
+            "gap2": 54031,
+            "gap4": 54031,
+            "gap8": 56830
+          },
+          "reqs": {
+            "COPY_BKGB": 1136,
+            "RD_MAC": 1024,
+            "WR_GB": 32,
+            "MAC_ABK": 4096
+          },
+          "mem_cmds": {
+            "ACT": 0,
+            "PRE": 143,
+            "RD": 0,
+            "WR": 0,
+            "REFab": 272
+          },
+          "baseline_exists": true,
+          "baseline_match": true,
+          "bridge_byte_match": true,
+          "bridge_results_count": 1024,
+          "bridge_delta_cycles": 0,
+          "bridge_delta_reqs": 0,
+          "wuninitialized_warnings": 0
+        },
+        "6": {
+          "org_hash": "69ef4af0ab3d",
+          "gap0_cycles": 71241,
+          "all_gap_cycles": {
+            "gap0": 71241,
+            "gap1": 71241,
+            "gap2": 71241,
+            "gap4": 71241,
+            "gap8": 71462
+          },
+          "reqs": {
+            "COPY_BKGB": 1136,
+            "RD_MAC": 1024,
+            "WR_GB": 32,
+            "MAC_ABK": 4096
+          },
+          "mem_cmds": {
+            "ACT": 0,
+            "PRE": 142,
+            "RD": 0,
+            "WR": 0,
+            "REFab": 352
+          },
+          "baseline_exists": true,
+          "baseline_match": true,
+          "bridge_byte_match": true,
+          "bridge_results_count": 1024,
+          "bridge_delta_cycles": 0,
+          "bridge_delta_reqs": 0,
+          "wuninitialized_warnings": 0
+        },
+        "4": {
+          "org_hash": "a48bebbcd053",
+          "gap0_cycles": 52283,
+          "all_gap_cycles": {
+            "gap0": 52283,
+            "gap1": 52283,
+            "gap2": 52283,
+            "gap4": 52435,
+            "gap8": 52568
+          },
+          "reqs": {
+            "COPY_BKGB": 1104,
+            "RD_MAC": 1024,
+            "WR_GB": 64,
+            "MAC_ABK": 2048
+          },
+          "mem_cmds": {
+            "ACT": 0,
+            "PRE": 142,
+            "RD": 0,
+            "WR": 0,
+            "REFab": 256
+          },
+          "baseline_exists": true,
+          "baseline_match": true,
+          "bridge_byte_match": true,
+          "bridge_results_count": 1024,
+          "bridge_delta_cycles": 0,
+          "bridge_delta_reqs": 0,
+          "wuninitialized_warnings": 0
+        }
+      },
+      "profiles": {
+        "BF16": {
+          "label": "BF16",
+          "element_bits": 16,
+          "org_hash": "516c085d0020",
+          "gap0_cycles": 47216,
+          "all_gap_cycles": {
+            "gap0": 47216,
+            "gap1": 47216,
+            "gap2": 47216,
+            "gap4": 51273,
+            "gap8": 92155
+          },
+          "pim_requests": {
+            "COPY_BKGB": 1024,
+            "RD_MAC": 1024,
+            "MAC_ABK": 8192
+          },
+          "dram_commands": {
+            "ACT": 0,
+            "PRE": 15,
+            "RD": 0,
+            "WR": 0,
+            "REFab": 240
+          },
+          "baseline_exists": true,
+          "baseline_match": true,
+          "bridge_byte_match": true,
+          "bridge_delta_cycles": 0,
+          "delta_n_req": 0,
+          "bkgb_breakdown": {
+            "elem_loads": 1024,
+            "scale_loads": 0,
+            "weight_scale": 0,
+            "act_scale": 0
+          },
+          "trace_error_native_width": {
+            "profile": "BF16",
+            "path": "c",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.0003797,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.0003797,
+            "order_extra": 2.553e-08
+          },
+          "trace_error_path_c_e16": {
+            "profile": "BF16",
+            "path": "c",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.0003797,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.0003797,
+            "order_extra": 2.553e-08
+          }
+        },
+        "MXINT8": {
+          "label": "MXINT8",
+          "element_bits": 8,
+          "org_hash": "2efc45836219",
+          "gap0_cycles": 54031,
+          "all_gap_cycles": {
+            "gap0": 54031,
+            "gap1": 54031,
+            "gap2": 54031,
+            "gap4": 54031,
+            "gap8": 56830
+          },
+          "pim_requests": {
+            "COPY_BKGB": 1136,
+            "RD_MAC": 1024,
+            "WR_GB": 32,
+            "MAC_ABK": 4096
+          },
+          "dram_commands": {
+            "ACT": 0,
+            "PRE": 143,
+            "RD": 0,
+            "WR": 0,
+            "REFab": 272
+          },
+          "baseline_exists": true,
+          "baseline_match": true,
+          "bridge_byte_match": true,
+          "bridge_delta_cycles": 0,
+          "delta_n_req": 0,
+          "bkgb_breakdown": {
+            "elem_loads": 992,
+            "scale_loads": 144,
+            "weight_scale": 144,
+            "act_scale": 0
+          },
+          "trace_error_native_width": {
+            "profile": "MXINT8",
+            "path": "a",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.005077,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.005077,
+            "order_extra": 0.0
+          },
+          "trace_error_path_c_e16": {
+            "profile": "MXINT8",
+            "path": "c",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.003147,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.003147,
+            "order_extra": 0.0
+          }
+        },
+        "E4M3": {
+          "label": "MXFP8-E4M3",
+          "element_bits": 8,
+          "org_hash": "2efc45836219",
+          "gap0_cycles": 54031,
+          "all_gap_cycles": {
+            "gap0": 54031,
+            "gap1": 54031,
+            "gap2": 54031,
+            "gap4": 54031,
+            "gap8": 56830
+          },
+          "pim_requests": {
+            "COPY_BKGB": 1136,
+            "RD_MAC": 1024,
+            "WR_GB": 32,
+            "MAC_ABK": 4096
+          },
+          "dram_commands": {
+            "ACT": 0,
+            "PRE": 143,
+            "RD": 0,
+            "WR": 0,
+            "REFab": 272
+          },
+          "baseline_exists": true,
+          "baseline_match": true,
+          "bridge_byte_match": true,
+          "bridge_delta_cycles": 0,
+          "delta_n_req": 0,
+          "bkgb_breakdown": {
+            "elem_loads": 992,
+            "scale_loads": 144,
+            "weight_scale": 144,
+            "act_scale": 0
+          },
+          "trace_error_native_width": {
+            "profile": "E4M3",
+            "path": "a",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.01188,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.01188,
+            "order_extra": 1.06e-08
+          },
+          "trace_error_path_c_e16": {
+            "profile": "E4M3",
+            "path": "c",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.01396,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.01396,
+            "order_extra": 2.144e-08
+          }
+        },
+        "E5M2": {
+          "label": "MXFP8-E5M2",
+          "element_bits": 8,
+          "org_hash": "2efc45836219",
+          "gap0_cycles": 54031,
+          "all_gap_cycles": {
+            "gap0": 54031,
+            "gap1": 54031,
+            "gap2": 54031,
+            "gap4": 54031,
+            "gap8": 56830
+          },
+          "pim_requests": {
+            "COPY_BKGB": 1136,
+            "RD_MAC": 1024,
+            "WR_GB": 32,
+            "MAC_ABK": 4096
+          },
+          "dram_commands": {
+            "ACT": 0,
+            "PRE": 143,
+            "RD": 0,
+            "WR": 0,
+            "REFab": 272
+          },
+          "baseline_exists": true,
+          "baseline_match": true,
+          "bridge_byte_match": true,
+          "bridge_delta_cycles": 0,
+          "delta_n_req": 0,
+          "bkgb_breakdown": {
+            "elem_loads": 992,
+            "scale_loads": 144,
+            "weight_scale": 144,
+            "act_scale": 0
+          },
+          "trace_error_native_width": {
+            "profile": "E5M2",
+            "path": "a",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.0185,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.0185,
+            "order_extra": 1.059e-08
+          },
+          "trace_error_path_c_e16": {
+            "profile": "E5M2",
+            "path": "c",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.02074,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.02074,
+            "order_extra": 1.965e-08
+          }
+        },
+        "E2M3": {
+          "label": "MXFP6-E2M3",
+          "element_bits": 6,
+          "org_hash": "69ef4af0ab3d",
+          "gap0_cycles": 71241,
+          "all_gap_cycles": {
+            "gap0": 71241,
+            "gap1": 71241,
+            "gap2": 71241,
+            "gap4": 71241,
+            "gap8": 71462
+          },
+          "pim_requests": {
+            "COPY_BKGB": 1136,
+            "RD_MAC": 1024,
+            "WR_GB": 32,
+            "MAC_ABK": 4096
+          },
+          "dram_commands": {
+            "ACT": 0,
+            "PRE": 142,
+            "RD": 0,
+            "WR": 0,
+            "REFab": 352
+          },
+          "baseline_exists": true,
+          "baseline_match": true,
+          "bridge_byte_match": true,
+          "bridge_delta_cycles": 0,
+          "delta_n_req": 0,
+          "bkgb_breakdown": {
+            "elem_loads": 992,
+            "scale_loads": 144,
+            "weight_scale": 144,
+            "act_scale": 0
+          },
+          "trace_error_native_width": {
+            "profile": "E2M3",
+            "path": "a",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.01485,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.01485,
+            "order_extra": 0.0
+          },
+          "trace_error_path_c_e16": {
+            "profile": "E2M3",
+            "path": "c",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.00986,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.00986,
+            "order_extra": 0.0
+          }
+        },
+        "E3M2": {
+          "label": "MXFP6-E3M2",
+          "element_bits": 6,
+          "org_hash": "69ef4af0ab3d",
+          "gap0_cycles": 71241,
+          "all_gap_cycles": {
+            "gap0": 71241,
+            "gap1": 71241,
+            "gap2": 71241,
+            "gap4": 71241,
+            "gap8": 71462
+          },
+          "pim_requests": {
+            "COPY_BKGB": 1136,
+            "RD_MAC": 1024,
+            "WR_GB": 32,
+            "MAC_ABK": 4096
+          },
+          "dram_commands": {
+            "ACT": 0,
+            "PRE": 142,
+            "RD": 0,
+            "WR": 0,
+            "REFab": 352
+          },
+          "baseline_exists": true,
+          "baseline_match": true,
+          "bridge_byte_match": true,
+          "bridge_delta_cycles": 0,
+          "delta_n_req": 0,
+          "bkgb_breakdown": {
+            "elem_loads": 992,
+            "scale_loads": 144,
+            "weight_scale": 144,
+            "act_scale": 0
+          },
+          "trace_error_native_width": {
+            "profile": "E3M2",
+            "path": "a",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.01865,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.01865,
+            "order_extra": 0.0
+          },
+          "trace_error_path_c_e16": {
+            "profile": "E3M2",
+            "path": "c",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.02079,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.02079,
+            "order_extra": 0.0
+          }
+        },
+        "E2M1": {
+          "label": "MXFP4-E2M1",
+          "element_bits": 4,
+          "org_hash": "a48bebbcd053",
+          "gap0_cycles": 52283,
+          "all_gap_cycles": {
+            "gap0": 52283,
+            "gap1": 52283,
+            "gap2": 52283,
+            "gap4": 52435,
+            "gap8": 52568
+          },
+          "pim_requests": {
+            "COPY_BKGB": 1104,
+            "RD_MAC": 1024,
+            "WR_GB": 64,
+            "MAC_ABK": 2048
+          },
+          "dram_commands": {
+            "ACT": 0,
+            "PRE": 142,
+            "RD": 0,
+            "WR": 0,
+            "REFab": 256
+          },
+          "baseline_exists": true,
+          "baseline_match": true,
+          "bridge_byte_match": true,
+          "bridge_delta_cycles": 0,
+          "delta_n_req": 0,
+          "bkgb_breakdown": {
+            "elem_loads": 960,
+            "scale_loads": 144,
+            "weight_scale": 144,
+            "act_scale": 0
+          },
+          "trace_error_native_width": {
+            "profile": "E2M1",
+            "path": "a",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.05426,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.05426,
+            "order_extra": 0.0
+          },
+          "trace_error_path_c_e16": {
+            "profile": "E2M1",
+            "path": "c",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.07143,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.07143,
+            "order_extra": 0.0
+          }
+        },
+        "NVFP4": {
+          "label": "NVFP4",
+          "element_bits": 4,
+          "org_hash": "a48bebbcd053",
+          "gap0_cycles": 52283,
+          "all_gap_cycles": {
+            "gap0": 52283,
+            "gap1": 52283,
+            "gap2": 52283,
+            "gap4": 52435,
+            "gap8": 52568
+          },
+          "pim_requests": {
+            "COPY_BKGB": 1104,
+            "RD_MAC": 1024,
+            "WR_GB": 64,
+            "MAC_ABK": 2048
+          },
+          "dram_commands": {
+            "ACT": 0,
+            "PRE": 142,
+            "RD": 0,
+            "WR": 0,
+            "REFab": 256
+          },
+          "baseline_exists": true,
+          "baseline_match": true,
+          "bridge_byte_match": true,
+          "bridge_delta_cycles": 0,
+          "delta_n_req": 0,
+          "bkgb_breakdown": {
+            "elem_loads": 960,
+            "scale_loads": 144,
+            "weight_scale": 144,
+            "act_scale": 0
+          },
+          "trace_error_native_width": {
+            "profile": "NVFP4",
+            "path": "c",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.02874,
+            "bf16_E_norm": 0.0005998,
+            "total_E_norm": 0.02872,
+            "order_extra": 5.997e-09
+          },
+          "trace_error_path_c_e16": {
+            "profile": "NVFP4",
+            "path": "c",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.01575,
+            "bf16_E_norm": 0.0009222,
+            "total_E_norm": 0.01571,
+            "order_extra": 2.001e-08
+          }
+        }
+      }
+    },
+    "hbm3": {
+      "width_runs": {
+        "16": {
+          "org_hash": "2b67cc82c7fe",
+          "gap0_cycles": 53216,
+          "all_gap_cycles": {
+            "gap0": 53216,
+            "gap1": 53216,
+            "gap2": 53216,
+            "gap4": 53601,
+            "gap8": 92154
+          },
+          "reqs": {
+            "COPY_BKGB": 1024,
+            "RD_MAC": 1024,
+            "MAC_ABK": 8192
+          },
+          "mem_cmds": {
+            "ACT": 0,
+            "PRE": 15,
+            "RD": 0,
+            "WR": 0,
+            "REFab": 256
+          },
+          "baseline_exists": true,
+          "baseline_match": true,
+          "bridge_byte_match": true,
+          "bridge_results_count": 1024,
+          "bridge_delta_cycles": 0,
+          "bridge_delta_reqs": 0,
+          "wuninitialized_warnings": 0
+        },
+        "8": {
+          "org_hash": "e748fbbf134c",
+          "gap0_cycles": 65257,
+          "all_gap_cycles": {
+            "gap0": 65257,
+            "gap1": 65257,
+            "gap2": 65257,
+            "gap4": 65403,
+            "gap8": 65668
+          },
+          "reqs": {
+            "COPY_BKGB": 1136,
+            "RD_MAC": 1024,
+            "WR_GB": 32,
+            "MAC_ABK": 4096
+          },
+          "mem_cmds": {
+            "ACT": 0,
+            "PRE": 142,
+            "RD": 0,
+            "WR": 0,
+            "REFab": 320
+          },
+          "baseline_exists": true,
+          "baseline_match": true,
+          "bridge_byte_match": true,
+          "bridge_results_count": 1024,
+          "bridge_delta_cycles": 0,
+          "bridge_delta_reqs": 0,
+          "wuninitialized_warnings": 0
+        },
+        "6": {
+          "org_hash": "b60ab74de383",
+          "gap0_cycles": 83396,
+          "all_gap_cycles": {
+            "gap0": 83396,
+            "gap1": 83396,
+            "gap2": 83396,
+            "gap4": 83502,
+            "gap8": 84010
+          },
+          "reqs": {
+            "COPY_BKGB": 1136,
+            "RD_MAC": 1024,
+            "WR_GB": 32,
+            "MAC_ABK": 4096
+          },
+          "mem_cmds": {
+            "ACT": 0,
+            "PRE": 142,
+            "RD": 0,
+            "WR": 0,
+            "REFab": 416
+          },
+          "baseline_exists": true,
+          "baseline_match": true,
+          "bridge_byte_match": true,
+          "bridge_results_count": 1024,
+          "bridge_delta_cycles": 0,
+          "bridge_delta_reqs": 0,
+          "wuninitialized_warnings": 0
+        },
+        "4": {
+          "org_hash": "621f169b0184",
+          "gap0_cycles": 64152,
+          "all_gap_cycles": {
+            "gap0": 64152,
+            "gap1": 64152,
+            "gap2": 64152,
+            "gap4": 64129,
+            "gap8": 64561
+          },
+          "reqs": {
+            "COPY_BKGB": 1104,
+            "RD_MAC": 1024,
+            "WR_GB": 64,
+            "MAC_ABK": 2048
+          },
+          "mem_cmds": {
+            "ACT": 0,
+            "PRE": 143,
+            "RD": 0,
+            "WR": 0,
+            "REFab": 320
+          },
+          "baseline_exists": true,
+          "baseline_match": true,
+          "bridge_byte_match": true,
+          "bridge_results_count": 1024,
+          "bridge_delta_cycles": 0,
+          "bridge_delta_reqs": 0,
+          "wuninitialized_warnings": 0
+        }
+      },
+      "profiles": {
+        "BF16": {
+          "label": "BF16",
+          "element_bits": 16,
+          "org_hash": "2b67cc82c7fe",
+          "gap0_cycles": 53216,
+          "all_gap_cycles": {
+            "gap0": 53216,
+            "gap1": 53216,
+            "gap2": 53216,
+            "gap4": 53601,
+            "gap8": 92154
+          },
+          "pim_requests": {
+            "COPY_BKGB": 1024,
+            "RD_MAC": 1024,
+            "MAC_ABK": 8192
+          },
+          "dram_commands": {
+            "ACT": 0,
+            "PRE": 15,
+            "RD": 0,
+            "WR": 0,
+            "REFab": 256
+          },
+          "baseline_exists": true,
+          "baseline_match": true,
+          "bridge_byte_match": true,
+          "bridge_delta_cycles": 0,
+          "delta_n_req": 0,
+          "bkgb_breakdown": {
+            "elem_loads": 1024,
+            "scale_loads": 0,
+            "weight_scale": 0,
+            "act_scale": 0
+          },
+          "trace_error_native_width": {
+            "profile": "BF16",
+            "path": "c",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.0003797,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.0003797,
+            "order_extra": 2.553e-08
+          },
+          "trace_error_path_c_e16": {
+            "profile": "BF16",
+            "path": "c",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.0003797,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.0003797,
+            "order_extra": 2.553e-08
+          }
+        },
+        "MXINT8": {
+          "label": "MXINT8",
+          "element_bits": 8,
+          "org_hash": "e748fbbf134c",
+          "gap0_cycles": 65257,
+          "all_gap_cycles": {
+            "gap0": 65257,
+            "gap1": 65257,
+            "gap2": 65257,
+            "gap4": 65403,
+            "gap8": 65668
+          },
+          "pim_requests": {
+            "COPY_BKGB": 1136,
+            "RD_MAC": 1024,
+            "WR_GB": 32,
+            "MAC_ABK": 4096
+          },
+          "dram_commands": {
+            "ACT": 0,
+            "PRE": 142,
+            "RD": 0,
+            "WR": 0,
+            "REFab": 320
+          },
+          "baseline_exists": true,
+          "baseline_match": true,
+          "bridge_byte_match": true,
+          "bridge_delta_cycles": 0,
+          "delta_n_req": 0,
+          "bkgb_breakdown": {
+            "elem_loads": 992,
+            "scale_loads": 144,
+            "weight_scale": 144,
+            "act_scale": 0
+          },
+          "trace_error_native_width": {
+            "profile": "MXINT8",
+            "path": "a",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.005077,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.005077,
+            "order_extra": 0.0
+          },
+          "trace_error_path_c_e16": {
+            "profile": "MXINT8",
+            "path": "c",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.003147,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.003147,
+            "order_extra": 0.0
+          }
+        },
+        "E4M3": {
+          "label": "MXFP8-E4M3",
+          "element_bits": 8,
+          "org_hash": "e748fbbf134c",
+          "gap0_cycles": 65257,
+          "all_gap_cycles": {
+            "gap0": 65257,
+            "gap1": 65257,
+            "gap2": 65257,
+            "gap4": 65403,
+            "gap8": 65668
+          },
+          "pim_requests": {
+            "COPY_BKGB": 1136,
+            "RD_MAC": 1024,
+            "WR_GB": 32,
+            "MAC_ABK": 4096
+          },
+          "dram_commands": {
+            "ACT": 0,
+            "PRE": 142,
+            "RD": 0,
+            "WR": 0,
+            "REFab": 320
+          },
+          "baseline_exists": true,
+          "baseline_match": true,
+          "bridge_byte_match": true,
+          "bridge_delta_cycles": 0,
+          "delta_n_req": 0,
+          "bkgb_breakdown": {
+            "elem_loads": 992,
+            "scale_loads": 144,
+            "weight_scale": 144,
+            "act_scale": 0
+          },
+          "trace_error_native_width": {
+            "profile": "E4M3",
+            "path": "a",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.01188,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.01188,
+            "order_extra": 1.06e-08
+          },
+          "trace_error_path_c_e16": {
+            "profile": "E4M3",
+            "path": "c",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.01396,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.01396,
+            "order_extra": 2.144e-08
+          }
+        },
+        "E5M2": {
+          "label": "MXFP8-E5M2",
+          "element_bits": 8,
+          "org_hash": "e748fbbf134c",
+          "gap0_cycles": 65257,
+          "all_gap_cycles": {
+            "gap0": 65257,
+            "gap1": 65257,
+            "gap2": 65257,
+            "gap4": 65403,
+            "gap8": 65668
+          },
+          "pim_requests": {
+            "COPY_BKGB": 1136,
+            "RD_MAC": 1024,
+            "WR_GB": 32,
+            "MAC_ABK": 4096
+          },
+          "dram_commands": {
+            "ACT": 0,
+            "PRE": 142,
+            "RD": 0,
+            "WR": 0,
+            "REFab": 320
+          },
+          "baseline_exists": true,
+          "baseline_match": true,
+          "bridge_byte_match": true,
+          "bridge_delta_cycles": 0,
+          "delta_n_req": 0,
+          "bkgb_breakdown": {
+            "elem_loads": 992,
+            "scale_loads": 144,
+            "weight_scale": 144,
+            "act_scale": 0
+          },
+          "trace_error_native_width": {
+            "profile": "E5M2",
+            "path": "a",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.0185,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.0185,
+            "order_extra": 1.059e-08
+          },
+          "trace_error_path_c_e16": {
+            "profile": "E5M2",
+            "path": "c",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.02074,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.02074,
+            "order_extra": 1.965e-08
+          }
+        },
+        "E2M3": {
+          "label": "MXFP6-E2M3",
+          "element_bits": 6,
+          "org_hash": "b60ab74de383",
+          "gap0_cycles": 83396,
+          "all_gap_cycles": {
+            "gap0": 83396,
+            "gap1": 83396,
+            "gap2": 83396,
+            "gap4": 83502,
+            "gap8": 84010
+          },
+          "pim_requests": {
+            "COPY_BKGB": 1136,
+            "RD_MAC": 1024,
+            "WR_GB": 32,
+            "MAC_ABK": 4096
+          },
+          "dram_commands": {
+            "ACT": 0,
+            "PRE": 142,
+            "RD": 0,
+            "WR": 0,
+            "REFab": 416
+          },
+          "baseline_exists": true,
+          "baseline_match": true,
+          "bridge_byte_match": true,
+          "bridge_delta_cycles": 0,
+          "delta_n_req": 0,
+          "bkgb_breakdown": {
+            "elem_loads": 992,
+            "scale_loads": 144,
+            "weight_scale": 144,
+            "act_scale": 0
+          },
+          "trace_error_native_width": {
+            "profile": "E2M3",
+            "path": "a",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.01485,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.01485,
+            "order_extra": 0.0
+          },
+          "trace_error_path_c_e16": {
+            "profile": "E2M3",
+            "path": "c",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.00986,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.00986,
+            "order_extra": 0.0
+          }
+        },
+        "E3M2": {
+          "label": "MXFP6-E3M2",
+          "element_bits": 6,
+          "org_hash": "b60ab74de383",
+          "gap0_cycles": 83396,
+          "all_gap_cycles": {
+            "gap0": 83396,
+            "gap1": 83396,
+            "gap2": 83396,
+            "gap4": 83502,
+            "gap8": 84010
+          },
+          "pim_requests": {
+            "COPY_BKGB": 1136,
+            "RD_MAC": 1024,
+            "WR_GB": 32,
+            "MAC_ABK": 4096
+          },
+          "dram_commands": {
+            "ACT": 0,
+            "PRE": 142,
+            "RD": 0,
+            "WR": 0,
+            "REFab": 416
+          },
+          "baseline_exists": true,
+          "baseline_match": true,
+          "bridge_byte_match": true,
+          "bridge_delta_cycles": 0,
+          "delta_n_req": 0,
+          "bkgb_breakdown": {
+            "elem_loads": 992,
+            "scale_loads": 144,
+            "weight_scale": 144,
+            "act_scale": 0
+          },
+          "trace_error_native_width": {
+            "profile": "E3M2",
+            "path": "a",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.01865,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.01865,
+            "order_extra": 0.0
+          },
+          "trace_error_path_c_e16": {
+            "profile": "E3M2",
+            "path": "c",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.02079,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.02079,
+            "order_extra": 0.0
+          }
+        },
+        "E2M1": {
+          "label": "MXFP4-E2M1",
+          "element_bits": 4,
+          "org_hash": "621f169b0184",
+          "gap0_cycles": 64152,
+          "all_gap_cycles": {
+            "gap0": 64152,
+            "gap1": 64152,
+            "gap2": 64152,
+            "gap4": 64129,
+            "gap8": 64561
+          },
+          "pim_requests": {
+            "COPY_BKGB": 1104,
+            "RD_MAC": 1024,
+            "WR_GB": 64,
+            "MAC_ABK": 2048
+          },
+          "dram_commands": {
+            "ACT": 0,
+            "PRE": 143,
+            "RD": 0,
+            "WR": 0,
+            "REFab": 320
+          },
+          "baseline_exists": true,
+          "baseline_match": true,
+          "bridge_byte_match": true,
+          "bridge_delta_cycles": 0,
+          "delta_n_req": 0,
+          "bkgb_breakdown": {
+            "elem_loads": 960,
+            "scale_loads": 144,
+            "weight_scale": 144,
+            "act_scale": 0
+          },
+          "trace_error_native_width": {
+            "profile": "E2M1",
+            "path": "a",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.05426,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.05426,
+            "order_extra": 0.0
+          },
+          "trace_error_path_c_e16": {
+            "profile": "E2M1",
+            "path": "c",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.07143,
+            "bf16_E_norm": 0.0,
+            "total_E_norm": 0.07143,
+            "order_extra": 0.0
+          }
+        },
+        "NVFP4": {
+          "label": "NVFP4",
+          "element_bits": 4,
+          "org_hash": "621f169b0184",
+          "gap0_cycles": 64152,
+          "all_gap_cycles": {
+            "gap0": 64152,
+            "gap1": 64152,
+            "gap2": 64152,
+            "gap4": 64129,
+            "gap8": 64561
+          },
+          "pim_requests": {
+            "COPY_BKGB": 1104,
+            "RD_MAC": 1024,
+            "WR_GB": 64,
+            "MAC_ABK": 2048
+          },
+          "dram_commands": {
+            "ACT": 0,
+            "PRE": 143,
+            "RD": 0,
+            "WR": 0,
+            "REFab": 320
+          },
+          "baseline_exists": true,
+          "baseline_match": true,
+          "bridge_byte_match": true,
+          "bridge_delta_cycles": 0,
+          "delta_n_req": 0,
+          "bkgb_breakdown": {
+            "elem_loads": 960,
+            "scale_loads": 144,
+            "weight_scale": 144,
+            "act_scale": 0
+          },
+          "trace_error_native_width": {
+            "profile": "NVFP4",
+            "path": "c",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.02874,
+            "bf16_E_norm": 0.0005998,
+            "total_E_norm": 0.02872,
+            "order_extra": 5.997e-09
+          },
+          "trace_error_path_c_e16": {
+            "profile": "NVFP4",
+            "path": "c",
+            "source": "model",
+            "outputs": 1024,
+            "store_E_norm": 0.01575,
+            "bf16_E_norm": 0.0009222,
+            "total_E_norm": 0.01571,
+            "order_extra": 2.001e-08
+          }
+        }
+      }
+    }
+  },
+  "model_ppl": {},
+  "item2_checks": {
+    "single_bank_fraction_exact_match": {
+      "MXINT8": true,
+      "E4M3": true,
+      "E5M2": true,
+      "E2M3": true,
+      "E3M2": true,
+      "E2M1": true,
+      "NVFP4": true
+    },
+    "single_bank_all_matched": true,
+    "nvfp4_distinct_e4m3_scale_codes_count": 56,
+    "nvfp4_scales_not_constant": true,
+    "fp4_path_a_pass_scale_len": 4,
+    "fp4_path_a_two_blocks_distinct": true,
+    "reject_path_a_nvfp4_rc": 1,
+    "reject_path_a_non_pot_rc": 1
+  },
+  "tools_org_def_untouched": true
+}

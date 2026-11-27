@@ -1,0 +1,46 @@
+# Exclude a specific file
+CLAUDE.md
+
+# Exclude all files ending in .log
+*.d
+*.o
+*.so
+# Build output and run artifacts (regenerable)
+build/
+tools/run_*
+# The trace build's binaries. Narrowed from tools/trace_* -- that also swallowed
+# tools/trace_to_packet.py, which is a source file and part of the main measurement
+# path (tests/run_trace_path.sh), so it was being left out of the repository.
+tools/trace_0*
+tools/trace_1*
+
+# Live run output.
+log/
+log_resource_check/
+
+# tests/run_trace_path.sh writes each run into its own directory, and an outdir can
+# be named on the command line.
+tests/last_trace_run*/
+tests/last_vector_search_run*/
+
+# --- Measurement output ---
+# Only the summary metrics and the inputs of a run are kept.  The console logs are 40 to
+# 60 MB per directory, which would add up to 335 MB that git would carry forever.  The
+# numbers and the settings that produced them remain, so a run can be repeated.
+tests/**/*.log
+tests/**/*.trace
+tests/**/*.hosttrace
+tests/**/*.out
+tests/**/*.console
+tests/**/run_0*
+tests/**/host_trace
+tests/**/done
+tests/**/*.e[0-9]
+tests/**/*.e[0-9][0-9]
+tests/**/*.base
+tests/**/*.bfull
+tests/**/*.bcmp[01]
+tests/**/*.l[01]m[0-9]
+
+# Python bytecode cache of the test scripts (regenerable).
+__pycache__/
